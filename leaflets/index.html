@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>עלונימייל — עלוני שבת</title>
+<meta name="description" content="מאגר עלוני שבת שבועיים: חיפוש, סינון לפי פרשה, שפה ומקור, בניית חבילת הורדות וארכיון לפי שנה, חומש ופרשה.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="appbar">
+  <div class="appbar-in">
+    <a class="brand" href="#top" aria-label="עלונימייל — דף הבית">
+      <img class="brand-logo" src="logo.png" alt="עלונימייל">
+    </a>
+    <nav aria-label="ניווט ראשי">
+      <a href="#leaflets">עלוני השבוע</a>
+      <a href="#archive">ארכיון</a>
+      <a href="#bundle">החבילה שלי <span class="nav-badge" id="bundleCount" hidden>0</span></a>
+      <a href="#publishers">אזור מפרסמים</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <p class="eyebrow">עלוני שבת שבועיים</p>
+    <h1 id="heroTitle">עלוני פרשת השבוע</h1>
+    <p class="lead">כל העלונים במקום אחד: מחפשים, מסננים לפי פרשה, שפה ומקור, בוחרים לחבילה ומורידים. בלי הרשמה ובלי חיפוש בעשרות אתרים.</p>
+    <div class="stats" id="stats" aria-label="נתוני המאגר"></div>
+  </section>
+
+  <section id="leaflets" class="panel" aria-labelledby="leafletsTitle">
+    <div class="panel-head">
+      <h2 id="leafletsTitle">העלונים</h2>
+      <p class="panel-sub" id="resultsInfo" aria-live="polite">טוען קטלוג…</p>
+    </div>
+
+    <form class="toolbar" id="toolbar" role="search">
+      <div class="field field-search">
+        <label for="searchInput">חיפוש</label>
+        <input type="search" id="searchInput" placeholder="שם עלון, פרשה או מקור…" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="parashaFilter">פרשה</label>
+        <select id="parashaFilter"><option value="">כל הפרשות</option></select>
+      </div>
+      <div class="field">
+        <label for="languageFilter">שפה</label>
+        <select id="languageFilter"><option value="">כל השפות</option></select>
+      </div>
+      <div class="field">
+        <label for="sourceFilter">מקור</label>
+        <select id="sourceFilter"><option value="">כל המקורות</option></select>
+      </div>
+      <div class="field">
+        <label for="sortSelect">מיון</label>
+        <select id="sortSelect">
+          <option value="default">ברירת מחדל</option>
+          <option value="title">שם (א–ת)</option>
+          <option value="pages-asc">דפים: מעט לרוב</option>
+          <option value="pages-desc">דפים: רוב למעט</option>
+          <option value="size-asc">משקל: קל לכבד</option>
+          <option value="size-desc">משקל: כבד לקל</option>
+        </select>
+      </div>
+      <div class="field field-action">
+        <button type="button" class="btn btn-ghost" id="clearFilters">ניקוי סינון</button>
+      </div>
+    </form>
+
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="emptyState" hidden>
+      <p class="empty-title">לא נמצאו עלונים</p>
+      <p>נסו לשנות את החיפוש או לנקות את הסינון.</p>
+      <button type="button" class="btn btn-ghost" id="emptyClear">ניקוי סינון</button>
+    </div>
+    <div class="empty empty-error" id="errorState" hidden>
+      <p class="empty-title">הקטלוג לא נטען</p>
+      <p>האתר טוען את <code>catalog.json</code> יחסית לדף, ולכן צריך להריץ אותו דרך שרת מקומי (למשל <code>python3 -m http.server</code>) ולא לפתוח כקובץ.</p>
+    </div>
+  </section>
+
+  <section id="bundle" class="panel" aria-labelledby="bundleTitle">
+    <div class="panel-head">
+      <h2 id="bundleTitle">החבילה שלי</h2>
+      <p class="panel-sub" id="bundleInfo">עדיין לא נבחרו עלונים. לחצו „הוספה לחבילה” על כרטיס עלון.</p>
+    </div>
+    <ul class="bundle-list" id="bundleList"></ul>
+    <div class="bundle-actions" id="bundleActions" hidden>
+      <button type="button" class="btn btn-primary" id="downloadAll">הורדת כל החבילה</button>
+      <button type="button" class="btn btn-ghost" id="exportList">הורדת רשימת קישורים</button>
+      <button type="button" class="btn btn-ghost btn-danger" id="clearBundle">ריקון החבילה</button>
+    </div>
+    <p class="hint">ההורדות נפתחות מהמקור הרשמי של כל עלון, אחת אחרי השנייה. אם הדפדפן חוסם חלונות קופצים, אשרו פתיחת חלונות לאתר זה או השתמשו ברשימת הקישורים. החבילה נשמרת במכשיר זה בלבד.</p>
+  </section>
+
+  <section id="archive" class="panel" aria-labelledby="archiveTitle">
+    <div class="panel-head">
+      <h2 id="archiveTitle">ארכיון</h2>
+      <p class="panel-sub">ניווט לפי שנה ← חומש ← פרשה. לחיצה על פרשה מסננת את רשימת העלונים.</p>
+    </div>
+    <div id="archiveTree"></div>
+  </section>
+
+  <section id="publishers" class="panel" aria-labelledby="publishersTitle">
+    <div class="panel-head">
+      <h2 id="publishersTitle">אזור אישי למפרסמים</h2>
+      <p class="panel-sub">מפרסמים עלון שבועי? שלחו אותו כאן והוא ייכנס לצנרת הבדיקה של עלונימייל.</p>
+    </div>
+
+    <ol class="pipeline">
+      <li><b>קליטה</b><span>הקובץ והפרטים נכנסים לתור ממתין.</span></li>
+      <li><b>בדיקת כפילויות</b><span>השוואת חתימת הקובץ מול המאגר, כדי שאותו עלון לא יעלה פעמיים ממקורות שונים.</span></li>
+      <li><b>בדיקת תוכן</b><span>פרשה נכונה, קובץ תקין וקריא, עמוד ראשון נקי.</span></li>
+      <li><b>פרסום</b><span>העלון מצטרף לקטלוג השבועי ולארכיון, עם קרדיט למקור.</span></li>
+    </ol>
+
+    <form id="uploadForm" novalidate>
+      <div class="form-grid">
+        <div class="field">
+          <label for="upTitle">שם העלון *</label>
+          <input type="text" id="upTitle" placeholder="למשל: הלכה בפרשה" maxlength="120">
+          <p class="field-error" data-error-for="upTitle" hidden></p>
+        </div>
+        <div class="field">
+          <label for="upParasha">פרשה *</label>
+          <select id="upParasha"><option value="">בחרו פרשה…</option></select>
+          <p class="field-error" data-error-for="upParasha" hidden></p>
+        </div>
+        <div class="field">
+          <label for="upLanguage">שפה *</label>
+          <select id="upLanguage">
+            <option value="">בחרו שפה…</option>
+            <option>עברית</option>
+            <option>לשון הקודש</option>
+            <option>אידיש</option>
+            <option>אנגלית</option>
+            <option>צרפתית</option>
+            <option>ספרדית</option>
+            <option>רוסית</option>
+          </select>
+          <p class="field-error" data-error-for="upLanguage" hidden></p>
+        </div>
+        <div class="field">
+          <label for="upEmail">מייל ליצירת קשר *</label>
+          <input type="email" id="upEmail" placeholder="name@example.com" dir="ltr" autocomplete="email">
+          <p class="field-error" data-error-for="upEmail" hidden></p>
+        </div>
+        <div class="field field-wide">
+          <label for="upFile">קובץ העלון (PDF) *</label>
+          <input type="file" id="upFile" accept="application/pdf,.pdf">
+          <p class="hint" id="fileInfo">PDF בלבד, עד 50MB.</p>
+          <p class="field-error" data-error-for="upFile" hidden></p>
+        </div>
+        <div class="field field-wide">
+          <label for="upNotes">הערות (לא חובה)</label>
+          <textarea id="upNotes" rows="2" maxlength="500" placeholder="משהו שכדאי שנדע על העלון…"></textarea>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary">שליחה לבדיקה</button>
+      <p class="hint">גרסת הדגמה מקומית: אין שרת ואין שליחה לשום מקום. הפרטים נשמרים כתור ממתין ב־localStorage של דפדפן זה בלבד (בלי תוכן הקובץ), כדי להמחיש את צנרת הבדיקה והכפילויות.</p>
+      <p class="form-success" id="uploadSuccess" role="status" hidden></p>
+    </form>
+
+    <div class="queue" id="queueWrap" hidden>
+      <h3>ההעלאות שלי — תור ממתין לבדיקה</h3>
+      <ul class="bundle-list" id="queueList"></ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <img class="footer-logo" src="logo.png" alt="">
+  <p>עלונימייל — עלוני שבת ושיעורים שבועיים, במקום אחד.</p>
+  <p class="hint" id="catalogMeta"></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
