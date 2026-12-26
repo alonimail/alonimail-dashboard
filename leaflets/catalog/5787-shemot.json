@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-26T23:57:09+02:00",
+ "generated_at": "2026-12-26T23:58:20+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 102,
+ "count": 104,
  "items": [
   {
    "id": "ladaat-29708",
@@ -406,6 +406,27 @@
    "source_url": "https://ladaat.co/gilyonot/view/30205",
    "first_seen": "2026-12-26T19:05:39+00:00",
    "file": "archive/5787/שמות/ladaat-30205.pdf"
+  },
+  {
+   "id": "shimonyosef-2085",
+   "title": "גליון על הצדיקים",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "shimonyosef",
+   "source_id": "2085",
+   "pages": 24,
+   "size_bytes": 872886,
+   "sha256": "91bcc32dc7797479788451cd17752554283a2bd6500de06690f6b3b4547b4554",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/shimonyosef-2085.pdf",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/shimonyosef-2085.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/shimonyosef-2085.jpg",
+   "source_url": "https://shimonyosef.co.il/aloni-shabbat/",
+   "first_seen": "2026-12-26T23:57:53+02:00",
+   "file": "archive/5787/שמות/shimonyosef-2085.pdf"
   },
   {
    "id": "tashma-106553",
@@ -1603,6 +1624,27 @@
    "source_url": "https://ladaat.co/gilyonot/view/30198",
    "first_seen": "2026-12-26T19:05:42+00:00",
    "file": "archive/5787/שמות/ladaat-30198.pdf"
+  },
+  {
+   "id": "ladaat-30224",
+   "title": "על הפרשה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30224",
+   "pages": 43,
+   "size_bytes": 392898,
+   "sha256": "cc6d5e23e3ae0ca76ef8ff5ab6f9bef56d4ce12e2d323e43d30c16a593ca2eac",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/ladaat-30224.pdf",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30224.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30224.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30224",
+   "first_seen": "2026-12-26T23:57:48+02:00",
+   "file": "archive/5787/שמות/ladaat-30224.pdf"
   },
   {
    "id": "ladaat-30157",
