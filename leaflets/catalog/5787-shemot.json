@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T00:29:52+02:00",
+ "generated_at": "2026-12-27T00:43:18+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 112,
+ "count": 113,
  "items": [
   {
    "id": "ladaat-30213",
@@ -2284,6 +2284,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30191",
    "first_seen": "2026-12-26T19:05:43+00:00",
    "file": "archive/5787/שמות/שואה ומלחמה - שמות תשפ״ז (ladaat-30191).pdf"
+  },
+  {
+   "id": "ladaat-30228",
+   "title": "שירת התורה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30228",
+   "pages": 52,
+   "size_bytes": 1130876,
+   "sha256": "89437acae5ce9cf31a8dc4c7963c390dd15872d1c5bbe244f46b1c4cefe88c5c",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A9%D7%99%D7%A8%D7%AA%20%D7%94%D7%AA%D7%95%D7%A8%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30228%29.pdf",
+   "title_status": "unverified",
+   "title_source": "שירת התורה",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30228.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30228.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30228",
+   "first_seen": "2026-12-27T00:42:48+02:00",
+   "file": "archive/5787/שמות/שירת התורה - שמות תשפ״ז (ladaat-30228).pdf"
   },
   {
    "id": "ladaat-30206",
