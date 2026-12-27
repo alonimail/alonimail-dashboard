@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T19:58:52+02:00",
+ "generated_at": "2026-12-27T20:13:51+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 231,
+ "count": 232,
  "items": [
   {
    "id": "tashma-106663",
@@ -4768,6 +4768,29 @@
    "source_url": "https://t.me/Alonim/54213",
    "first_seen": "2026-12-27T07:28:55+02:00",
    "file": "archive/5787/שמות/שבת - שמות תשפ״ז (telegram-Alonim_54213).pdf"
+  },
+  {
+   "id": "ladaat-30274",
+   "title": "שבת טיש",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30274",
+   "pages": 6,
+   "size_bytes": 2601800,
+   "sha256": "850e00d10287a864019ac0f341816f848f51d7d3a6c46d03032c7253a32361c8",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A9%D7%91%D7%AA%20%D7%98%D7%99%D7%A9%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30274-1110ad464b%29.pdf",
+   "title_status": "unverified",
+   "title_source": "שבת טיש",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30274-1110ad464b.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30274-1110ad464b.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30274",
+   "first_seen": "2026-12-27T20:12:50+02:00",
+   "file": "archive/5787/שמות/שבת טיש - שמות תשפ״ז (ladaat-30274-1110ad464b).pdf"
   },
   {
    "id": "ladaat-30262",
