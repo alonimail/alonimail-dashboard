@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T03:58:20+02:00",
+ "generated_at": "2026-12-27T04:13:21+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 134,
+ "count": 135,
  "items": [
   {
    "id": "ladaat-30235",
@@ -2169,6 +2169,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30226",
    "first_seen": "2026-12-27T00:13:45+02:00",
    "file": "archive/5787/שמות/נפשי גאלה - שמות תשפ״ז (ladaat-30226).pdf"
+  },
+  {
+   "id": "tashma-106642",
+   "title": "נפשי גאלה - כוונות קריאת שמע שעל המטה - מהדורה מתוקנת",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106642",
+   "pages": 80,
+   "size_bytes": 2899590,
+   "sha256": "7e7908e406d8bdb8c3d54dba2668377abca13bdc10d221f9a31e58cf66e38ba0",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A0%D7%A4%D7%A9%D7%99%20%D7%92%D7%90%D7%9C%D7%94%20-%20%D7%9B%D7%95%D7%95%D7%A0%D7%95%D7%AA%20%D7%A7%D7%A8%D7%99%D7%90%D7%AA%20%D7%A9%D7%9E%D7%A2%20%D7%A9%D7%A2%D7%9C%20%D7%94%D7%9E%D7%98%D7%94%20-%20%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%94%20%D7%9E%D7%AA%D7%95%D7%A7%D7%A0%D7%AA%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106642%29.pdf",
+   "title_status": "unverified",
+   "title_source": "נפשי גאלה - כוונות קריאת שמע שעל המטה - מהדורה מתוקנת",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106642.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106642.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-27T04:13:01+02:00",
+   "file": "archive/5787/שמות/נפשי גאלה - כוונות קריאת שמע שעל המטה - מהדורה מתוקנת - שמות תשפ״ז (tashma-106642).pdf"
   },
   {
    "id": "ladaat-30029",
