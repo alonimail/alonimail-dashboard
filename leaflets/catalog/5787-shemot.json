@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T17:43:24+02:00",
+ "generated_at": "2026-12-27T17:58:10+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 224,
+ "count": 225,
  "items": [
   {
    "id": "tashma-106663",
@@ -1939,6 +1939,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30249",
    "first_seen": "2026-12-27T09:43:28+02:00",
    "file": "archive/5787/שמות/זרע שמשון - שמות תשפ״ז (ladaat-30249-d53630c6f2).pdf"
+  },
+  {
+   "id": "ladaat-30271",
+   "title": "זרע שמשון המבואר",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30271",
+   "pages": 16,
+   "size_bytes": 1266064,
+   "sha256": "b82b32e2f185906dd4fc7292039c317eead99d849a3b267037464eb20d9d39d6",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%96%D7%A8%D7%A2%20%D7%A9%D7%9E%D7%A9%D7%95%D7%9F%20%D7%94%D7%9E%D7%91%D7%95%D7%90%D7%A8%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30271-989be7b18a%29.pdf",
+   "title_status": "unverified",
+   "title_source": "זרע שמשון המבואר",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30271-989be7b18a.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30271-989be7b18a.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30271",
+   "first_seen": "2026-12-27T17:57:48+02:00",
+   "file": "archive/5787/שמות/זרע שמשון המבואר - שמות תשפ״ז (ladaat-30271-989be7b18a).pdf"
   },
   {
    "id": "ladaat-30229",
