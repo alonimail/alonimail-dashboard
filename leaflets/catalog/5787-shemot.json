@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T10:58:46+02:00",
+ "generated_at": "2026-12-27T11:14:06+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 193,
+ "count": 194,
  "items": [
   {
    "id": "alonolam-semot1:562.pdf",
@@ -4170,6 +4170,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30206",
    "first_seen": "2026-12-26T19:05:39+00:00",
    "file": "archive/5787/שמות/תובנה לשלחן שבת - שמות תשפ״ז (ladaat-30206).pdf"
+  },
+  {
+   "id": "ladaat-30253",
+   "title": "תורה שבכתב",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30253",
+   "pages": 12,
+   "size_bytes": 1314233,
+   "sha256": "05da0817fb946e08612f443de783c9ba56437fe1a77e68a4fe0a4c265bfd537c",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%AA%D7%95%D7%A8%D7%94%20%D7%A9%D7%91%D7%9B%D7%AA%D7%91%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30253-d66518132f%29.pdf",
+   "title_status": "unverified",
+   "title_source": "תורה שבכתב",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30253-d66518132f.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30253-d66518132f.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30253",
+   "first_seen": "2026-12-27T11:12:57+02:00",
+   "file": "archive/5787/שמות/תורה שבכתב - שמות תשפ״ז (ladaat-30253-d66518132f).pdf"
   },
   {
    "id": "tashma-106621",
