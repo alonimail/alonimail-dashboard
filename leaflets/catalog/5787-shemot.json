@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T19:43:45+02:00",
+ "generated_at": "2026-12-27T19:58:52+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 230,
+ "count": 231,
  "items": [
   {
    "id": "tashma-106663",
@@ -651,6 +651,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30219",
    "first_seen": "2026-12-26T23:13:00+02:00",
    "file": "archive/5787/שמות/אוצר פניני גאוני הדורות והחסידות - שמות תשפ״ז (ladaat-30219).pdf"
+  },
+  {
+   "id": "yiddishevinkel-447250",
+   "title": "אוצר פניני החסידות",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "yiddishevinkel",
+   "source_id": "447250",
+   "pages": 15,
+   "size_bytes": 831616,
+   "sha256": "165adb81ab263808b62d6c86242f7a583e242e670f01b537c95f0a30ba03a800",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%90%D7%95%D7%A6%D7%A8%20%D7%A4%D7%A0%D7%99%D7%A0%D7%99%20%D7%94%D7%97%D7%A1%D7%99%D7%93%D7%95%D7%AA%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28yiddishevinkel-447250-06f4fe7376%29.pdf",
+   "title_status": "unverified",
+   "title_source": "אוצר פניני החסידות",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/yiddishevinkel-447250-06f4fe7376.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/yiddishevinkel-447250-06f4fe7376.jpg",
+   "source_url": "https://yiddishevinkel.com/archives/weekly_newsletters/%d7%90%d7%95%d7%a6%d7%a8-%d7%a4%d7%a0%d7%99%d7%a0%d7%99-%d7%94%d7%97%d7%a1%d7%99%d7%93%d7%95%d7%aa-6",
+   "first_seen": "2026-12-27T19:57:53+02:00",
+   "file": "archive/5787/שמות/אוצר פניני החסידות - שמות תשפ״ז (yiddishevinkel-447250-06f4fe7376).pdf"
   },
   {
    "id": "telegram-Alonim:54217",
