@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T09:14:02+02:00",
+ "generated_at": "2026-12-27T09:28:22+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 187,
+ "count": 188,
  "items": [
   {
    "id": "alonolam-semot1:562.pdf",
@@ -1571,6 +1571,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30229",
    "first_seen": "2026-12-27T00:58:01+02:00",
    "file": "archive/5787/שמות/זרע שמשון מנוקד - שמות תשפ״ז (ladaat-30229).pdf"
+  },
+  {
+   "id": "tashma-106652",
+   "title": "חוברת - שמות תשעט",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106652",
+   "pages": 16,
+   "size_bytes": 945685,
+   "sha256": "3748b8ebb134cf79fc20d9c906946d273bd497126815c064ca84b747b9353361",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%97%D7%95%D7%91%D7%A8%D7%AA%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A2%D7%98%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106652-597aae4a86%29.pdf",
+   "title_status": "unverified",
+   "title_source": "חוברת - שמות תשעט",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106652-597aae4a86.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106652-597aae4a86.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-27T09:27:55+02:00",
+   "file": "archive/5787/שמות/חוברת - שמות תשעט - שמות תשפ״ז (tashma-106652-597aae4a86).pdf"
   },
   {
    "id": "ladaat-30221",
