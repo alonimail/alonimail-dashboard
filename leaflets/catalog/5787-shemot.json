@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T15:43:48+02:00",
+ "generated_at": "2026-12-27T15:58:39+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 212,
+ "count": 213,
  "items": [
   {
    "id": "alonolam-semot1:562.pdf",
@@ -1640,6 +1640,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30223",
    "first_seen": "2026-12-26T23:42:51+02:00",
    "file": "archive/5787/שמות/וטהר לבנו - שמות תשפ״ז (ladaat-30223).pdf"
+  },
+  {
+   "id": "telegram-alonim_le_shabat:11444",
+   "title": "ותתענג_בדשן_303_טבילה_בקופסאות_שימורים_וצנצנות_ג_חיזוקים_במצ",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "telegram",
+   "source_id": "alonim_le_shabat:11444",
+   "pages": 4,
+   "size_bytes": 524380,
+   "sha256": "b6556b715da1dd205988cb5cb27fa2ffd4db13ecabaf843341cbbf0692444c4f",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%95%D7%AA%D7%AA%D7%A2%D7%A0%D7%92_%D7%91%D7%93%D7%A9%D7%9F_303_%D7%98%D7%91%D7%99%D7%9C%D7%94_%D7%91%D7%A7%D7%95%D7%A4%D7%A1%D7%90%D7%95%D7%AA_%D7%A9%D7%99%D7%9E%D7%95%D7%A8%D7%99%D7%9D_%D7%95%D7%A6%D7%A0%D7%A6%D7%A0%D7%95%D7%AA_%D7%92_%D7%97%D7%99%D7%96%D7%95%D7%A7%D7%99%D7%9D_%D7%91%D7%9E%D7%A6%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28telegram-alonim_le_shabat_11444-792c0ecde5%29.pdf",
+   "title_status": "unverified",
+   "title_source": "ותתענג_בדשן_303_טבילה_בקופסאות_שימורים_וצנצנות_ג_חיזוקים_במצ",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/telegram-alonim_le_shabat_11444-792c0ecde5.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/telegram-alonim_le_shabat_11444-792c0ecde5.jpg",
+   "source_url": "https://t.me/alonim_le_shabat/11444",
+   "first_seen": "2026-12-27T15:58:35+02:00",
+   "file": "archive/5787/שמות/ותתענג_בדשן_303_טבילה_בקופסאות_שימורים_וצנצנות_ג_חיזוקים_במצ - שמות תשפ״ז (telegram-alonim_le_shabat_11444-792c0ecde5).pdf"
   },
   {
    "id": "ladaat-28991",
