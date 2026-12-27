@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T10:29:35+02:00",
+ "generated_at": "2026-12-27T10:44:08+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 190,
+ "count": 191,
  "items": [
   {
    "id": "alonolam-semot1:562.pdf",
@@ -605,6 +605,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/29099",
    "first_seen": "2026-12-26T19:05:51+00:00",
    "file": "archive/5787/שמות/בהיכלו - שמות תשפ״ז (ladaat-29099).pdf"
+  },
+  {
+   "id": "tashma-106653",
+   "title": "בענינא דיומא",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106653",
+   "pages": 2,
+   "size_bytes": 1224925,
+   "sha256": "647cba0bc946e28e82d06cdcb770e4bdf3d5b2f2d51ce1383bd3cda96e5653c7",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%91%D7%A2%D7%A0%D7%99%D7%A0%D7%90%20%D7%93%D7%99%D7%95%D7%9E%D7%90%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106653-8e41a2ac7a%29.pdf",
+   "title_status": "verified",
+   "title_source": "בענינא דיומא גליון 438",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106653-8e41a2ac7a.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106653-8e41a2ac7a.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-27T10:43:10+02:00",
+   "file": "archive/5787/שמות/בענינא דיומא - שמות תשפ״ז (tashma-106653-8e41a2ac7a).pdf"
   },
   {
    "id": "ladaat-30183",
