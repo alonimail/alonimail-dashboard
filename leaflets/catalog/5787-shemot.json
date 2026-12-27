@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T23:43:53+02:00",
+ "generated_at": "2026-12-27T23:59:34+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 246,
+ "count": 247,
  "items": [
   {
    "id": "tashma-106663",
@@ -1617,6 +1617,29 @@
    "source_url": "https://tashma.co.il/gilyonot/new",
    "first_seen": "2026-12-27T01:28:04+02:00",
    "file": "archive/5787/שמות/החיזוק היומי פרשת שמות תשפו - שמות תשפ״ז (tashma-106631).pdf"
+  },
+  {
+   "id": "yiddishevinkel-447276",
+   "title": "היכל החתם סופר",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "yiddishevinkel",
+   "source_id": "447276",
+   "pages": 4,
+   "size_bytes": 5411347,
+   "sha256": "32dc503fae582ab337f7dc6a830c1b6c2de8ff5348209a635c57aecebdc79d05",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%94%D7%99%D7%9B%D7%9C%20%D7%94%D7%97%D7%AA%D7%9D%20%D7%A1%D7%95%D7%A4%D7%A8%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28yiddishevinkel-447276-eaa9acb358%29.pdf",
+   "title_status": "unverified",
+   "title_source": "היכל החתם סופר",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/yiddishevinkel-447276-eaa9acb358.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/yiddishevinkel-447276-eaa9acb358.jpg",
+   "source_url": "https://yiddishevinkel.com/archives/weekly_newsletters/%d7%94%d7%99%d7%9b%d7%9c-%d7%94%d7%97%d7%aa%d7%9d-%d7%a1%d7%95%d7%a4%d7%a8-6",
+   "first_seen": "2026-12-27T23:57:57+02:00",
+   "file": "archive/5787/שמות/היכל החתם סופר - שמות תשפ״ז (yiddishevinkel-447276-eaa9acb358).pdf"
   },
   {
    "id": "yiddishevinkel-446699",
