@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T13:13:53+02:00",
+ "generated_at": "2026-12-27T13:28:51+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 201,
+ "count": 202,
  "items": [
   {
    "id": "alonolam-semot1:562.pdf",
@@ -2675,6 +2675,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30201",
    "first_seen": "2026-12-26T19:05:42+00:00",
    "file": "archive/5787/שמות/מסורת אבות - שמות תשפ״ז (ladaat-30201).pdf"
+  },
+  {
+   "id": "telegram-Alonim:54219",
+   "title": "מסילות אל נפש שמות",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "telegram",
+   "source_id": "Alonim:54219",
+   "pages": 32,
+   "size_bytes": 9744743,
+   "sha256": "89419ec1142e081e62f8736c6f417b33f283df843619d8b85839568ad60a6733",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9E%D7%A1%D7%99%D7%9C%D7%95%D7%AA%20%D7%90%D7%9C%20%D7%A0%D7%A4%D7%A9%20%D7%A9%D7%9E%D7%95%D7%AA%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28telegram-Alonim_54219-d5426ff4a1%29.pdf",
+   "title_status": "unverified",
+   "title_source": "מסילות אל נפש שמות",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/telegram-Alonim_54219-d5426ff4a1.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/telegram-Alonim_54219-d5426ff4a1.jpg",
+   "source_url": "https://t.me/Alonim/54219",
+   "first_seen": "2026-12-27T13:28:40+02:00",
+   "file": "archive/5787/שמות/מסילות אל נפש שמות - שמות תשפ״ז (telegram-Alonim_54219-d5426ff4a1).pdf"
   },
   {
    "id": "ladaat-28508",
