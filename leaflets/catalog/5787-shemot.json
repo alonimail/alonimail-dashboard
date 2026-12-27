@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T08:43:55+02:00",
+ "generated_at": "2026-12-27T08:58:47+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 186,
+ "count": 187,
  "items": [
   {
    "id": "alonolam-semot1:562.pdf",
@@ -812,6 +812,29 @@
    "source_url": "https://tashma.co.il/gilyonot/new",
    "first_seen": "2026-12-27T08:13:04+02:00",
    "file": "archive/5787/שמות/דברי חיזוק שמות תשפ_ז - A5 באקליט - שמות תשפ״ז (tashma-106649).pdf"
+  },
+  {
+   "id": "ladaat-30248",
+   "title": "דברי תורה שי צבי",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30248",
+   "pages": 1,
+   "size_bytes": 172138,
+   "sha256": "d7642fa4ce07309ae7319d361603433a604d2f61275ab70fa07837676574e33e",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%93%D7%91%D7%A8%D7%99%20%D7%AA%D7%95%D7%A8%D7%94%20%D7%A9%D7%99%20%D7%A6%D7%91%D7%99%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30248-c59cfdeeba%29.pdf",
+   "title_status": "unverified",
+   "title_source": "דברי תורה שי צבי",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30248-c59cfdeeba.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30248-c59cfdeeba.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30248",
+   "first_seen": "2026-12-27T08:57:54+02:00",
+   "file": "archive/5787/שמות/דברי תורה שי צבי - שמות תשפ״ז (ladaat-30248-c59cfdeeba).pdf"
   },
   {
    "id": "yiddishevinkel-446398",
