@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T14:14:31+02:00",
+ "generated_at": "2026-12-27T14:28:56+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 205,
+ "count": 206,
  "items": [
   {
    "id": "alonolam-semot1:562.pdf",
@@ -1318,6 +1318,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30259",
    "first_seen": "2026-12-27T14:12:56+02:00",
    "file": "archive/5787/שמות/העולה מהסוגיא - סיכומי דף היומי גפת - שמות תשפ״ז (ladaat-30259-63fa85c146).pdf"
+  },
+  {
+   "id": "tashma-106658",
+   "title": "העולה מהסוגיא 171 - פרשת שמות ה'תשפ\"ו - מקוצר",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106658",
+   "pages": 6,
+   "size_bytes": 640501,
+   "sha256": "1f5e76203e59a80974ac4ff85dccbcbdf727e0e36d3af53f4a2cefd8f9f3a915",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%94%D7%A2%D7%95%D7%9C%D7%94%20%D7%9E%D7%94%D7%A1%D7%95%D7%92%D7%99%D7%90%20171%20-%20%D7%A4%D7%A8%D7%A9%D7%AA%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%94%27%D7%AA%D7%A9%D7%A4%D7%95%20-%20%D7%9E%D7%A7%D7%95%D7%A6%D7%A8%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106658-ba740d6bff%29.pdf",
+   "title_status": "unverified",
+   "title_source": "העולה מהסוגיא 171 - פרשת שמות ה'תשפ''ו - מקוצר",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106658-ba740d6bff.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106658-ba740d6bff.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-27T14:27:57+02:00",
+   "file": "archive/5787/שמות/העולה מהסוגיא 171 - פרשת שמות ה'תשפו - מקוצר - שמות תשפ״ז (tashma-106658-ba740d6bff).pdf"
   },
   {
    "id": "tashma-106646",
