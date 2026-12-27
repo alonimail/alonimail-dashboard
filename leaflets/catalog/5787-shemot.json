@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T19:29:02+02:00",
+ "generated_at": "2026-12-27T19:43:45+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 229,
+ "count": 230,
  "items": [
   {
    "id": "tashma-106663",
@@ -2399,6 +2399,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30268",
    "first_seen": "2026-12-27T17:12:49+02:00",
    "file": "archive/5787/שמות/כתרה של תורה - שמות תשפ״ז (ladaat-30268-3d3357c168).pdf"
+  },
+  {
+   "id": "ladaat-30273",
+   "title": "להאיר",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30273",
+   "pages": 2,
+   "size_bytes": 208080,
+   "sha256": "8ad3fb7627de2cc2f5e8d4e634e32aa2c50a795c94b64a617cd262ed9fe66bf5",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9C%D7%94%D7%90%D7%99%D7%A8%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30273-5ff36bab12%29.pdf",
+   "title_status": "unverified",
+   "title_source": "להאיר",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30273-5ff36bab12.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30273-5ff36bab12.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30273",
+   "first_seen": "2026-12-27T19:42:47+02:00",
+   "file": "archive/5787/שמות/להאיר - שמות תשפ״ז (ladaat-30273-5ff36bab12).pdf"
   },
   {
    "id": "ladaat-30089",
