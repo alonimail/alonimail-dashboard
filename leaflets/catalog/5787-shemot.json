@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T12:58:48+02:00",
+ "generated_at": "2026-12-27T13:13:53+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 200,
+ "count": 201,
  "items": [
   {
    "id": "alonolam-semot1:562.pdf",
@@ -2077,6 +2077,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30232",
    "first_seen": "2026-12-27T00:57:53+02:00",
    "file": "archive/5787/שמות/ליקוטי שחואל - מועדים - שמות תשפ״ז (ladaat-30232).pdf"
+  },
+  {
+   "id": "ladaat-30258",
+   "title": "ליקוטי שמואל",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30258",
+   "pages": 48,
+   "size_bytes": 1015117,
+   "sha256": "4fda119e2ae182b78c8a8af3df69310b34d454a6dee6a291ddb3e03087c78448",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9C%D7%99%D7%A7%D7%95%D7%98%D7%99%20%D7%A9%D7%9E%D7%95%D7%90%D7%9C%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30258-cb365d79a8%29.pdf",
+   "title_status": "unverified",
+   "title_source": "ליקוטי שמואל",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30258-cb365d79a8.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30258-cb365d79a8.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30258",
+   "first_seen": "2026-12-27T13:12:50+02:00",
+   "file": "archive/5787/שמות/ליקוטי שמואל - שמות תשפ״ז (ladaat-30258-cb365d79a8).pdf"
   },
   {
    "id": "ladaat-30164",
