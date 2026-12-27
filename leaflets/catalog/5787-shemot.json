@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T01:28:46+02:00",
+ "generated_at": "2026-12-28T01:44:12+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 267,
+ "count": 268,
  "items": [
   {
    "id": "tashma-106663",
@@ -3618,6 +3618,29 @@
    "source_url": "https://tashma.co.il/gilyonot/new",
    "first_seen": "2026-12-27T00:28:51+02:00",
    "file": "archive/5787/שמות/מלכותו בכל משלה - הגביע של האביר יעקב - שמות תשפ״ז (tashma-106627).pdf"
+  },
+  {
+   "id": "tashma-106683",
+   "title": "מלכותו בכל משלה - תיקון שובבים לילדים",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106683",
+   "pages": 36,
+   "size_bytes": 5579701,
+   "sha256": "d0d42868500e050099ac7173c9ebb08e3895627a9fc0a0bd25a0780d4ac77a26",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9E%D7%9C%D7%9B%D7%95%D7%AA%D7%95%20%D7%91%D7%9B%D7%9C%20%D7%9E%D7%A9%D7%9C%D7%94%20-%20%D7%AA%D7%99%D7%A7%D7%95%D7%9F%20%D7%A9%D7%95%D7%91%D7%91%D7%99%D7%9D%20%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106683-11ed3f6d93%29.pdf",
+   "title_status": "unverified",
+   "title_source": "מלכותו בכל משלה - תיקון שובבים לילדים",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106683-11ed3f6d93.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106683-11ed3f6d93.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-28T01:43:04+02:00",
+   "file": "archive/5787/שמות/מלכותו בכל משלה - תיקון שובבים לילדים - שמות תשפ״ז (tashma-106683-11ed3f6d93).pdf"
   },
   {
    "id": "alonolam-semot1:ממעיין ויחי פז למייל.pdf",
