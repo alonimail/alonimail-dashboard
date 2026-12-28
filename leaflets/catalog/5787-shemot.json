@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T18:34:49+02:00",
+ "generated_at": "2026-12-28T18:44:54+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 342,
+ "count": 343,
  "items": [
   {
    "id": "tashma-106663",
@@ -3733,6 +3733,29 @@
    "source_url": "",
    "first_seen": "2026-12-28T09:20:59+02:00",
    "file": "archive/5787/שמות/לא נפסיק את השמחה - שמות תשפ״ז (email-a05832349-385-vayechi-shemot-5256661b0c).pdf"
+  },
+  {
+   "id": "ladaat-30332",
+   "title": "לאור הנר",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30332",
+   "pages": 2,
+   "size_bytes": 279560,
+   "sha256": "a72350d1a88c4ec039cbba86ea59b26b3d18facd1ef622bb767614a0dbefe110",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9C%D7%90%D7%95%D7%A8%20%D7%94%D7%A0%D7%A8%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30332-23ad860643%29.pdf",
+   "title_status": "unverified",
+   "title_source": "לאור הנר",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30332-23ad860643.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30332-23ad860643.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30332",
+   "first_seen": "2026-12-28T18:42:55+02:00",
+   "file": "archive/5787/שמות/לאור הנר - שמות תשפ״ז (ladaat-30332-23ad860643).pdf"
   },
   {
    "id": "tashma-106691",
