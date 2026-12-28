@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-28T14:09:18+00:00",
+ "count": 8,
+ "current_week_key": "shemot-5787",
+ "catalog_url": "https://alonimail.github.io/alonimail-dashboard/lessons.json",
+ "weeks": [
+  {
+   "week_key": "shemot-5787",
+   "count": 8,
+   "url": "https://alonimail.github.io/alonimail-dashboard/lessons/shemot-5787.json"
+  }
+ ],
+ "note": "lessons.json holds the full catalog; lessons/<week_key>.json shards keep the site fast as the archive grows."
+}
