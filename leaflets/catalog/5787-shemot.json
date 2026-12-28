@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T21:14:34+02:00",
+ "generated_at": "2026-12-28T21:29:16+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 349,
+ "count": 350,
  "items": [
   {
    "id": "tashma-106663",
@@ -3342,6 +3342,29 @@
    "source_url": "https://tashma.co.il/gilyonot/new",
    "first_seen": "2026-12-27T09:27:55+02:00",
    "file": "archive/5787/שמות/חוברת - שמות תשעט - שמות תשפ״ז (tashma-106652-597aae4a86).pdf"
+  },
+  {
+   "id": "tashma-106723",
+   "title": "חוברת - שמות תשפז",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106723",
+   "pages": 17,
+   "size_bytes": 1312938,
+   "sha256": "adf681aee0c54dcebf7b3cf49007838bb46b3ad16afbe6688305565cd3b31d17",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%97%D7%95%D7%91%D7%A8%D7%AA%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%96%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106723-4dbaad4685%29.pdf",
+   "title_status": "unverified",
+   "title_source": "חוברת - שמות תשפז",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106723-4dbaad4685.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106723-4dbaad4685.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-28T21:27:55+02:00",
+   "file": "archive/5787/שמות/חוברת - שמות תשפז - שמות תשפ״ז (tashma-106723-4dbaad4685).pdf"
   },
   {
    "id": "alonolam-semot2:חזק ואמץ 28.pdf",
