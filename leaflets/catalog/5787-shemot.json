@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T13:29:39+02:00",
+ "generated_at": "2026-12-28T13:44:52+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 314,
+ "count": 315,
  "items": [
   {
    "id": "tashma-106663",
@@ -674,6 +674,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/29178",
    "first_seen": "2026-12-26T19:05:50+00:00",
    "file": "archive/5787/שמות/The Zutshka Parsha Blettel - שמות תשפ״ז (ladaat-29178).pdf"
+  },
+  {
+   "id": "ladaat-30311",
+   "title": "With God's help",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "אנגלית",
+   "source": "ladaat",
+   "source_id": "30311",
+   "pages": 24,
+   "size_bytes": 635787,
+   "sha256": "1029f95fba6087b5a3f418d9cbd373c2688acb4fb73e48459860d35886b6d2ab",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/With%20God%27s%20help%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30311-ee9767b7e5%29.pdf",
+   "title_status": "corrected",
+   "title_source": "likutei shmuel - Stories",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30311-ee9767b7e5.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30311-ee9767b7e5.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30311",
+   "first_seen": "2026-12-28T13:42:49+02:00",
+   "file": "archive/5787/שמות/With God's help - שמות תשפ״ז (ladaat-30311-ee9767b7e5).pdf"
   },
   {
    "id": "ladaat-30193",
