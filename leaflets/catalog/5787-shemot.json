@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T01:43:59+02:00",
+ "generated_at": "2026-12-29T01:58:43+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 374,
+ "count": 375,
  "items": [
   {
    "id": "tashma-106663",
@@ -5297,6 +5297,29 @@
    "source_url": "https://yiddishevinkel.com/archives/weekly_newsletters/%d7%9e%d7%9c%d7%99%d7%a6%d7%99-%d7%99%d7%95%d7%a9%d7%a8",
    "first_seen": "2026-12-26T19:07:02+00:00",
    "file": "archive/5787/שמות/מליצי יושר - שמות תשפ״ז (yiddishevinkel-442508).pdf"
+  },
+  {
+   "id": "tashma-106736",
+   "title": "מלכותו בכל משלה - בידך",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106736",
+   "pages": 40,
+   "size_bytes": 5486466,
+   "sha256": "8aff2a2f8f4e10e23b51915694bf5d8e310db617ee99effe10f4fc60b6bffe5e",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9E%D7%9C%D7%9B%D7%95%D7%AA%D7%95%20%D7%91%D7%9B%D7%9C%20%D7%9E%D7%A9%D7%9C%D7%94%20-%20%D7%91%D7%99%D7%93%D7%9A%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106736-7d0f5b9530%29.pdf",
+   "title_status": "unverified",
+   "title_source": "מלכותו בכל משלה - בידך",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106736-7d0f5b9530.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106736-7d0f5b9530.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-29T01:57:57+02:00",
+   "file": "archive/5787/שמות/מלכותו בכל משלה - בידך - שמות תשפ״ז (tashma-106736-7d0f5b9530).pdf"
   },
   {
    "id": "tashma-106627",
