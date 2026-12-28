@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T22:33:30+02:00",
+ "generated_at": "2026-12-28T22:44:50+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 356,
+ "count": 357,
  "items": [
   {
    "id": "tashma-106663",
@@ -5826,6 +5826,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30196",
    "first_seen": "2026-12-26T19:05:43+00:00",
    "file": "archive/5787/שמות/נועם נשמה - שמות תשפ״ז (ladaat-30196).pdf"
+  },
+  {
+   "id": "ladaat-30345",
+   "title": "נועם נשמה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30345",
+   "pages": 10,
+   "size_bytes": 101092,
+   "sha256": "89df4d9a19ce426251e59c39e29191b1bc10bf598494a9001e672cc30aa05486",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A0%D7%95%D7%A2%D7%9D%20%D7%A0%D7%A9%D7%9E%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30345-65c1ffcb20%29.pdf",
+   "title_status": "verified",
+   "title_source": "נועם נשמה",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30345-65c1ffcb20.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30345-65c1ffcb20.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30345",
+   "first_seen": "2026-12-28T22:42:51+02:00",
+   "file": "archive/5787/שמות/נועם נשמה - שמות תשפ״ז (ladaat-30345-65c1ffcb20).pdf"
   },
   {
    "id": "ladaat-29631",
