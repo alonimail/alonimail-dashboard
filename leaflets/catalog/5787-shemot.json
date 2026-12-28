@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T12:33:35+02:00",
+ "generated_at": "2026-12-28T12:44:16+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 310,
+ "count": 311,
  "items": [
   {
    "id": "tashma-106663",
@@ -5573,6 +5573,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/28499",
    "first_seen": "2026-12-26T19:05:52+00:00",
    "file": "archive/5787/שמות/עונג שבת - שמות תשפ״ז (ladaat-28499).pdf"
+  },
+  {
+   "id": "ladaat-30309",
+   "title": "עיני הכהן - מאת הרב קוק שליט\"א",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30309",
+   "pages": 2,
+   "size_bytes": 517542,
+   "sha256": "dea78439e172080a04485eac561c36d6b7039f4a489028049b0e8911126ffba2",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A2%D7%99%D7%A0%D7%99%20%D7%94%D7%9B%D7%94%D7%9F%20-%20%D7%9E%D7%90%D7%AA%20%D7%94%D7%A8%D7%91%20%D7%A7%D7%95%D7%A7%20%D7%A9%D7%9C%D7%99%D7%98%D7%90%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30309-2222a11936%29.pdf",
+   "title_status": "unverified",
+   "title_source": "עיני הכהן - מאת הרב קוק שליט\"א",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30309-2222a11936.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30309-2222a11936.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30309",
+   "first_seen": "2026-12-28T12:42:54+02:00",
+   "file": "archive/5787/שמות/עיני הכהן - מאת הרב קוק שליטא - שמות תשפ״ז (ladaat-30309-2222a11936).pdf"
   },
   {
    "id": "ladaat-30224",
