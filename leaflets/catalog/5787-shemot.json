@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T20:29:48+02:00",
+ "generated_at": "2026-12-28T20:33:15+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 346,
+ "count": 347,
  "items": [
   {
    "id": "tashma-106663",
@@ -1525,6 +1525,29 @@
    "source_url": "https://tashma.co.il/gilyonot/new",
    "first_seen": "2026-12-27T15:28:14+02:00",
    "file": "archive/5787/שמות/בסד אוצר חמד - שמות תשפ״ז (tashma-106660-44804e1dd8).pdf"
+  },
+  {
+   "id": "email-1a2bdd14d55db38a-besod-shemot-5787",
+   "title": "בסוד עבדיך",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "email",
+   "source_id": "1a2bdd14d55db38a-besod-shemot-5787",
+   "pages": 2,
+   "size_bytes": 323974,
+   "sha256": "b97877ac4f9b16d3b8c5a80bc15914de4b0ca113f4f73c74b80ae382504d30c9",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%91%D7%A1%D7%95%D7%93%20%D7%A2%D7%91%D7%93%D7%99%D7%9A%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-1a2bdd14d55db38a-besod-shemot-5787-4b9b4f4f9b%29.pdf",
+   "title_status": "unverified",
+   "title_source": "בסוד עבדיך",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2bdd14d55db38a-besod-shemot-5787-4b9b4f4f9b.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2bdd14d55db38a-besod-shemot-5787-4b9b4f4f9b.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-28T20:33:07+02:00",
+   "file": "archive/5787/שמות/בסוד עבדיך - שמות תשפ״ז (email-1a2bdd14d55db38a-besod-shemot-5787-4b9b4f4f9b).pdf"
   },
   {
    "id": "ladaat-30301",
