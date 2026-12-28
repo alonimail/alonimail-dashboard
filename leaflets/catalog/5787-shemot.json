@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T14:00:33+02:00",
+ "generated_at": "2026-12-28T14:14:19+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 321,
+ "count": 322,
  "items": [
   {
    "id": "tashma-106663",
@@ -4331,6 +4331,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/28989",
    "first_seen": "2026-12-26T19:05:51+00:00",
    "file": "archive/5787/שמות/מטעם רמזים - שמות תשפ״ז (ladaat-28989).pdf"
+  },
+  {
+   "id": "ladaat-30316",
+   "title": "מטעמי תורת חיים",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30316",
+   "pages": 4,
+   "size_bytes": 463573,
+   "sha256": "fb724a1767b0a7f1243a036528db2425413c94bf714a271966582b79af4a17eb",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9E%D7%98%D7%A2%D7%9E%D7%99%20%D7%AA%D7%95%D7%A8%D7%AA%20%D7%97%D7%99%D7%99%D7%9D%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30316-ea9eabe49d%29.pdf",
+   "title_status": "unverified",
+   "title_source": "מטעמי תורת חיים",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30316-ea9eabe49d.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30316-ea9eabe49d.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30316",
+   "first_seen": "2026-12-28T14:12:51+02:00",
+   "file": "archive/5787/שמות/מטעמי תורת חיים - שמות תשפ״ז (ladaat-30316-ea9eabe49d).pdf"
   },
   {
    "id": "ladaat-30215",
