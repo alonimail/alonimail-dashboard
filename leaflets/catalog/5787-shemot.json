@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T07:13:21+02:00",
+ "generated_at": "2026-12-28T07:28:38+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 277,
+ "count": 278,
  "items": [
   {
    "id": "tashma-106663",
@@ -4653,6 +4653,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30029",
    "first_seen": "2026-12-26T19:05:46+00:00",
    "file": "archive/5787/שמות/נפשי ישובב - שמות תשפ״ז (ladaat-30029).pdf"
+  },
+  {
+   "id": "tashma-106688",
+   "title": "נר לשולחן שבת- פרשת שמות תשפ\"ז",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106688",
+   "pages": 2,
+   "size_bytes": 227610,
+   "sha256": "6070174f21bad9208597f7b56c0c2eb4b10421a778713c2a9db65479cfa0cc53",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A0%D7%A8%20%D7%9C%D7%A9%D7%95%D7%9C%D7%97%D7%9F%20%D7%A9%D7%91%D7%AA-%20%D7%A4%D7%A8%D7%A9%D7%AA%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%96%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106688-d46fec1177%29.pdf",
+   "title_status": "unverified",
+   "title_source": "נר לשולחן שבת- פרשת שמות תשפ''ז",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106688-d46fec1177.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106688-d46fec1177.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-28T07:28:02+02:00",
+   "file": "archive/5787/שמות/נר לשולחן שבת- פרשת שמות תשפז - שמות תשפ״ז (tashma-106688-d46fec1177).pdf"
   },
   {
    "id": "yiddishevinkel-447287",
