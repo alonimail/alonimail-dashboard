@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T10:29:54+02:00",
+ "generated_at": "2026-12-28T10:51:58+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 306,
+ "count": 307,
  "items": [
   {
    "id": "tashma-106663",
@@ -5412,6 +5412,29 @@
    "source_url": "https://tashma.co.il/gilyonot/new",
    "first_seen": "2026-12-27T00:14:54+02:00",
    "file": "archive/5787/שמות/ספר נר משה דוד - על רבי משה דוד ואלי - יוצא לכבוד החתונה של בתי תחי' ליל יח טבת תשפז - שמות תשפ״ז (tashma-106620).pdf"
+  },
+  {
+   "id": "tashma-106695",
+   "title": "ע יונים",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106695",
+   "pages": 2,
+   "size_bytes": 131424,
+   "sha256": "d93307dd39d222910563bb909a40d4f24cc6a58413647464d4cc6a6f32b667e0",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A2%20%D7%99%D7%95%D7%A0%D7%99%D7%9D%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106695-4ededafc23%29.pdf",
+   "title_status": "corrected",
+   "title_source": "135עיונים שמות תשפז",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106695-4ededafc23.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106695-4ededafc23.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-28T10:50:26+02:00",
+   "file": "archive/5787/שמות/ע יונים - שמות תשפ״ז (tashma-106695-4ededafc23).pdf"
   },
   {
    "id": "ladaat-29657",
