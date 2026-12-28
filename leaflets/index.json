@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T17:29:19+02:00",
+ "generated_at": "2026-12-28T17:33:25+02:00",
  "count": 340,
  "catalog_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/catalog.json",
  "parashot": [
@@ -13,11 +13,11 @@
    "count": 340,
    "url": "https://alonimail.github.io/alonimail-dashboard/leaflets/catalog/5787-shemot.json",
    "sources": {
-    "tashma": 70,
+    "tashma": 69,
     "alonolam": 50,
-    "ladaat": 167,
+    "ladaat": 164,
     "yiddishevinkel": 24,
-    "email": 13,
+    "email": 17,
     "telegram": 12,
     "shimonyosef": 4
    },
@@ -33,11 +33,11 @@
   }
  ],
  "sources": {
-  "tashma": 70,
+  "tashma": 69,
   "alonolam": 50,
-  "ladaat": 167,
+  "ladaat": 164,
   "yiddishevinkel": 24,
-  "email": 13,
+  "email": 17,
   "telegram": 12,
   "shimonyosef": 4
  },
