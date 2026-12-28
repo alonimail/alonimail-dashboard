@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T23:33:46+02:00",
+ "generated_at": "2026-12-28T23:44:03+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 364,
+ "count": 365,
  "items": [
   {
    "id": "tashma-106663",
@@ -1870,6 +1870,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30205",
    "first_seen": "2026-12-26T19:05:39+00:00",
    "file": "archive/5787/שמות/ברית אבות - שמות תשפ״ז (ladaat-30205).pdf"
+  },
+  {
+   "id": "tashma-106732",
+   "title": "בריתי יצחק - מעט מעט אגרשנו מפניך עד אשר תפרה ונחלת את הארץ",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106732",
+   "pages": 7,
+   "size_bytes": 1746569,
+   "sha256": "fd37bbdaba334046d311aa44a85a8dcfb5b546e709507d28d4cff91ec33ff3bc",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%91%D7%A8%D7%99%D7%AA%D7%99%20%D7%99%D7%A6%D7%97%D7%A7%20-%20%D7%9E%D7%A2%D7%98%20%D7%9E%D7%A2%D7%98%20%D7%90%D7%92%D7%A8%D7%A9%D7%A0%D7%95%20%D7%9E%D7%A4%D7%A0%D7%99%D7%9A%20%D7%A2%D7%93%20%D7%90%D7%A9%D7%A8%20%D7%AA%D7%A4%D7%A8%D7%94%20%D7%95%D7%A0%D7%97%D7%9C%D7%AA%20%D7%90%D7%AA%20%D7%94%D7%90%D7%A8%D7%A5%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106732-2c497681bb%29.pdf",
+   "title_status": "unverified",
+   "title_source": "בריתי יצחק - מעט מעט אגרשנו מפניך עד אשר תפרה ונחלת את הארץ",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106732-2c497681bb.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106732-2c497681bb.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-28T23:42:58+02:00",
+   "file": "archive/5787/שמות/בריתי יצחק - מעט מעט אגרשנו מפניך עד אשר תפרה ונחלת את הארץ - שמות תשפ״ז (tashma-106732-2c497681bb).pdf"
   },
   {
    "id": "tashma-106703",
