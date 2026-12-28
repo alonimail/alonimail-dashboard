@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T21:44:52+02:00",
+ "generated_at": "2026-12-28T21:59:27+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 353,
+ "count": 354,
  "items": [
   {
    "id": "tashma-106663",
@@ -6953,6 +6953,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30325",
    "first_seen": "2026-12-28T16:12:59+02:00",
    "file": "archive/5787/שמות/פרפראות פאר - שמות תשפ״ז (ladaat-30325-15c2df0893).pdf"
+  },
+  {
+   "id": "ladaat-30343",
+   "title": "פרשיית השבוע",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30343",
+   "pages": 4,
+   "size_bytes": 688757,
+   "sha256": "0543f785e3d3e912c55c229ea24e18506a6d8b9661cdc4805df4cbf765f39f31",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A4%D7%A8%D7%A9%D7%99%D7%99%D7%AA%20%D7%94%D7%A9%D7%91%D7%95%D7%A2%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30343-5b9f2afca2%29.pdf",
+   "title_status": "unverified",
+   "title_source": "פרשיית השבוע",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30343-5b9f2afca2.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30343-5b9f2afca2.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30343",
+   "first_seen": "2026-12-28T21:57:52+02:00",
+   "file": "archive/5787/שמות/פרשיית השבוע - שמות תשפ״ז (ladaat-30343-5b9f2afca2).pdf"
   },
   {
    "id": "ladaat-30275",
