@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T14:29:54+02:00",
+ "generated_at": "2026-12-28T14:34:08+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 323,
+ "count": 324,
  "items": [
   {
    "id": "tashma-106663",
@@ -720,6 +720,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30193",
    "first_seen": "2026-12-26T19:05:43+00:00",
    "file": "archive/5787/שמות/World of Our Fathers - שמות תשפ״ז (ladaat-30193).pdf"
+  },
+  {
+   "id": "email-zichru-toras-moshe-287-shemos-5787",
+   "title": "Zichru Toras Moshe",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "אנגלית",
+   "source": "email",
+   "source_id": "zichru-toras-moshe-287-shemos-5787",
+   "pages": 2,
+   "size_bytes": 688598,
+   "sha256": "48e924641bd2683035d442a1fbe13d478ff9f45759502259778e8d0fabdf7212",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/Zichru%20Toras%20Moshe%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-zichru-toras-moshe-287-shemos-5787-522346c377%29.pdf",
+   "title_status": "unverified",
+   "title_source": "Zichru Toras Moshe",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-zichru-toras-moshe-287-shemos-5787-522346c377.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-zichru-toras-moshe-287-shemos-5787-522346c377.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-28T14:33:56+02:00",
+   "file": "archive/5787/שמות/Zichru Toras Moshe - שמות תשפ״ז (email-zichru-toras-moshe-287-shemos-5787-522346c377).pdf"
   },
   {
    "id": "ladaat-30276",
