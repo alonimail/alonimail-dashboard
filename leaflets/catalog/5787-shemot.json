@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T09:14:40+02:00",
+ "generated_at": "2026-12-28T09:21:00+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 303,
+ "count": 304,
  "items": [
   {
    "id": "tashma-106663",
@@ -3204,6 +3204,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30268",
    "first_seen": "2026-12-27T17:12:49+02:00",
    "file": "archive/5787/שמות/כתרה של תורה - שמות תשפ״ז (ladaat-30268-3d3357c168).pdf"
+  },
+  {
+   "id": "email-a05832349-385-vayechi-shemot",
+   "title": "לא נפסיק את השמחה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "a05832349-385-vayechi-shemot",
+   "pages": 4,
+   "size_bytes": 1353081,
+   "sha256": "fa21970f82dfb594f323822619de506f43fd6124061443909e8734cea0b13219",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9C%D7%90%20%D7%A0%D7%A4%D7%A1%D7%99%D7%A7%20%D7%90%D7%AA%20%D7%94%D7%A9%D7%9E%D7%97%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-a05832349-385-vayechi-shemot-5256661b0c%29.pdf",
+   "title_status": "unverified",
+   "title_source": "לא נפסיק את השמחה",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-a05832349-385-vayechi-shemot-5256661b0c.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-a05832349-385-vayechi-shemot-5256661b0c.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-28T09:20:59+02:00",
+   "file": "archive/5787/שמות/לא נפסיק את השמחה - שמות תשפ״ז (email-a05832349-385-vayechi-shemot-5256661b0c).pdf"
   },
   {
    "id": "tashma-106691",
