@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T21:08:30+00:00",
+ "generated_at": "2026-12-28T22:24:01+00:00",
  "week_key": "shemot-5787",
- "count": 8,
+ "count": 9,
  "lessons": [
   {
    "id": "BeOlvTuxuCU",
@@ -115,7 +115,7 @@
    "views": 79,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-28T21:08:03+00:00",
+   "stats_updated_at": "2026-12-28T22:23:45+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 1
   },
@@ -262,10 +262,10 @@
     "Hidabroot",
     "Parashat Shemot 2027"
    ],
-   "views": 70,
+   "views": 73,
    "likes": 3,
    "comments": 0,
-   "stats_updated_at": "2026-12-28T21:08:03+00:00",
+   "stats_updated_at": "2026-12-28T22:23:45+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 2
   },
@@ -393,10 +393,10 @@
     "פרשת השבוע",
     "עלונימייל"
    ],
-   "views": 16,
+   "views": 17,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-28T21:08:03+00:00",
+   "stats_updated_at": "2026-12-28T22:23:45+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 5
   },
@@ -537,7 +537,7 @@
    "views": 14,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-28T21:08:03+00:00",
+   "stats_updated_at": "2026-12-28T22:23:45+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 6
   },
@@ -693,7 +693,7 @@
    "views": 14,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-28T21:08:03+00:00",
+   "stats_updated_at": "2026-12-28T22:23:45+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 3
   },
@@ -809,7 +809,7 @@
    "views": 26,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-28T21:08:03+00:00",
+   "stats_updated_at": "2026-12-28T22:23:45+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 4
   },
@@ -940,7 +940,7 @@
    "views": 16,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-28T21:08:03+00:00",
+   "stats_updated_at": "2026-12-28T22:23:45+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 7
   },
@@ -1062,12 +1062,121 @@
     "נהר שלום",
     "עלונימייל"
    ],
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-28T21:08:03+00:00",
+   "stats_updated_at": "2026-12-28T22:23:45+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 8
+  },
+  {
+   "id": "PsElNE6iapw",
+   "video_id": "PsElNE6iapw",
+   "title": "מה הוא ידע? חידוש בית הלוי על אונס ורצון 👀 הרב אשר וייס • פרשת שמות תשפ״ז (2027) | עלונימייל",
+   "rabbi": "הרב אשר וייס",
+   "parasha": "שמות",
+   "year_hebrew": "תשפ״ז",
+   "year_civil": 2027,
+   "week_key": "shemot-5787",
+   "status": "private",
+   "premiere_at": "2026-12-29T08:00:00+02:00",
+   "published_date": "2026-12-29",
+   "source_published_at": "2026-12-28T21:19:12+00:00",
+   "duration_seconds": 2880,
+   "description_short": "בשיעור זה הרב אשר וייס מביא את חידושו של בית הלוי על הפסוק מפרשת שמות, וממנו פותח בירור עמוק ומרתק: מה ההבדל בין אונס לרצון, בין אונס לפיקוח נפש, ומה קובעת הכוונה כשמצילים חיים בשבת - עם דוגמאות חיות של אקדח וצלחת וסטייק כשר, ועד ייחוד נבואת משה, משה הרועה וימי השובבי\"ם.",
+   "thumbnail_url": "https://i.ytimg.com/vi/PsElNE6iapw/maxresdefault.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/PsElNE6iapw/hqdefault.jpg",
+   "watch_url": "https://www.youtube.com/watch?v=PsElNE6iapw",
+   "embed_url": "https://www.youtube.com/embed/PsElNE6iapw",
+   "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/asher-weiss-shemot-5787.pdf",
+   "source_credit": "הרב אשר וייס - Rav Asher Weiss Clips",
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "\"וידע אלוקים\" - השאלה שפותחת הכול",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "בית הלוי",
+     "title": "חידוש על הפסוק - מה הוא ידע?",
+     "timestamp": "01:10",
+     "start_seconds": 70
+    },
+    {
+     "label": "אונס ורצון",
+     "title": "מתי מעשה נחשב באונס?",
+     "timestamp": "03:30",
+     "start_seconds": 210
+    },
+    {
+     "label": "פיקוח נפש",
+     "title": "ההבחנה בין אונס לפיקוח נפש",
+     "timestamp": "15:30",
+     "start_seconds": 930
+    },
+    {
+     "label": "כוונה בהצלה",
+     "title": "תינוק בים, דגים ועצים בשבת",
+     "timestamp": "19:30",
+     "start_seconds": 1170
+    },
+    {
+     "label": "נבואת משה",
+     "title": "במה נתייחדה נבואתו מכל הנביאים?",
+     "timestamp": "39:30",
+     "start_seconds": 2370
+    },
+    {
+     "label": "הרועה הנאמן",
+     "title": "משה הרועה - כך נבחר מנהיג",
+     "timestamp": "43:00",
+     "start_seconds": 2580
+    },
+    {
+     "label": "שובבי\"ם",
+     "title": "ימי התיקון - איך חוזרים באמת?",
+     "timestamp": "47:00",
+     "start_seconds": 2820
+    }
+   ],
+   "hashtags": [
+    "#הרב_אשר_וייס",
+    "#פרשת_שמות",
+    "#שיעורי_תורה",
+    "#בית_הלוי",
+    "#פיקוח_נפש",
+    "#פרשת_השבוע",
+    "#עלונימייל"
+   ],
+   "tags": [
+    "הרב אשר וייס",
+    "אשר וייס",
+    "פרשת שמות",
+    "פרשת שמות תשפז",
+    "הרב אשר וייס פרשת שמות",
+    "שיעור לפרשת שמות",
+    "בית הלוי",
+    "וידע אלוקים",
+    "אונס ורצון",
+    "פיקוח נפש",
+    "כוונה בהצלה",
+    "נבואת משה",
+    "משה הרועה",
+    "שובבים",
+    "שיעורי תורה",
+    "פרשת השבוע",
+    "חיזוק",
+    "אמונה",
+    "יהדות",
+    "עלונימייל"
+   ],
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "stats_updated_at": "2026-12-28T22:23:45+00:00",
+   "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
+   "sort_order": 19
   }
  ]
 }
