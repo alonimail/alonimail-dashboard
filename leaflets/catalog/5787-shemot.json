@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T08:33:08+02:00",
+ "generated_at": "2026-12-28T08:44:50+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 298,
+ "count": 299,
  "items": [
   {
    "id": "tashma-106663",
@@ -1686,6 +1686,29 @@
    "source_url": "https://yiddishevinkel.com/archives/weekly_newsletters/%d7%93%d7%a8%d7%9a-%d7%90%d7%9e%d7%95%d7%a0%d7%94-14",
    "first_seen": "2026-12-26T19:06:59+00:00",
    "file": "archive/5787/שמות/דרך אמונה - שמות תשפ״ז (yiddishevinkel-446395).pdf"
+  },
+  {
+   "id": "yiddishevinkel-447311",
+   "title": "דרך הישר – אידיש",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "אידיש",
+   "source": "yiddishevinkel",
+   "source_id": "447311",
+   "pages": 2,
+   "size_bytes": 1307422,
+   "sha256": "96b1049c5c79335b39eafc1e7ed7b5cc451a8c7e324229b318657cd73d54a5b5",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%93%D7%A8%D7%9A%20%D7%94%D7%99%D7%A9%D7%A8%20%E2%80%93%20%D7%90%D7%99%D7%93%D7%99%D7%A9%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28yiddishevinkel-447311-5d7d39ef51%29.pdf",
+   "title_status": "unverified",
+   "title_source": "דרך הישר – אידיש",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/yiddishevinkel-447311-5d7d39ef51.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/yiddishevinkel-447311-5d7d39ef51.jpg",
+   "source_url": "https://yiddishevinkel.com/archives/weekly_newsletters/%d7%93%d7%a8%d7%9a-%d7%94%d7%99%d7%a9%d7%a8-%d7%90%d7%99%d7%93%d7%99%d7%a9-4",
+   "first_seen": "2026-12-28T08:43:10+02:00",
+   "file": "archive/5787/שמות/דרך הישר – אידיש - שמות תשפ״ז (yiddishevinkel-447311-5d7d39ef51).pdf"
   },
   {
    "id": "ladaat-30246",
