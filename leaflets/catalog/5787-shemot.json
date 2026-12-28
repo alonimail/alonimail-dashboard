@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T18:59:10+02:00",
+ "generated_at": "2026-12-28T19:14:55+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 343,
+ "count": 344,
  "items": [
   {
    "id": "tashma-106663",
@@ -3043,6 +3043,29 @@
    "source_url": "https://yiddishevinkel.com/archives/weekly_newsletters/%d7%96%d7%9b%d7%a8%d7%95-%d7%aa%d7%95%d7%a8%d7%aa-%d7%9e%d7%a9%d7%94-15",
    "first_seen": "2026-12-27T22:13:04+02:00",
    "file": "archive/5787/שמות/זכרו תורת משה - שמות תשפ״ז (yiddishevinkel-447264-278d33c134).pdf"
+  },
+  {
+   "id": "yiddishevinkel-447365",
+   "title": "זכרו תורת משה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "אנגלית",
+   "source": "yiddishevinkel",
+   "source_id": "447365",
+   "pages": 2,
+   "size_bytes": 688478,
+   "sha256": "1bb391668ce5938515a91e4da91a7c0f3b647ef1987a8db6b3342f53a39f9cd4",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%96%D7%9B%D7%A8%D7%95%20%D7%AA%D7%95%D7%A8%D7%AA%20%D7%9E%D7%A9%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28yiddishevinkel-447365-fb5a92fcb4%29.pdf",
+   "title_status": "unverified",
+   "title_source": "זכרו תורת משה",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/yiddishevinkel-447365-fb5a92fcb4.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/yiddishevinkel-447365-fb5a92fcb4.jpg",
+   "source_url": "https://yiddishevinkel.com/archives/weekly_newsletters/%d7%96%d7%9b%d7%a8%d7%95-%d7%aa%d7%95%d7%a8%d7%aa-%d7%9e%d7%a9%d7%94-16",
+   "first_seen": "2026-12-28T19:13:04+02:00",
+   "file": "archive/5787/שמות/זכרו תורת משה - שמות תשפ״ז (yiddishevinkel-447365-fb5a92fcb4).pdf"
   },
   {
    "id": "ladaat-29844",
