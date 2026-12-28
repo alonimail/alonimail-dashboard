@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T17:44:47+02:00",
+ "generated_at": "2026-12-28T17:59:31+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 340,
+ "count": 341,
  "items": [
   {
    "id": "tashma-106663",
@@ -6194,6 +6194,29 @@
    "source_url": "https://shimonyosef.co.il/aloni-shabbat/",
    "first_seen": "2026-12-26T23:57:53+02:00",
    "file": "archive/5787/שמות/על הצדיקים ועל החסידים - שמות תשפ״ז (shimonyosef-2085).pdf"
+  },
+  {
+   "id": "tashma-106721",
+   "title": "עלה לתרופה פרשת שמות תשפז",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106721",
+   "pages": 6,
+   "size_bytes": 1605766,
+   "sha256": "8710e9c468584a934e5147a4fcddc7226363c8c6b5ca949a07645ab5bfa79566",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A2%D7%9C%D7%94%20%D7%9C%D7%AA%D7%A8%D7%95%D7%A4%D7%94%20%D7%A4%D7%A8%D7%A9%D7%AA%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%96%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106721-dad0502443%29.pdf",
+   "title_status": "unverified",
+   "title_source": "עלה לתרופה פרשת שמות תשפז",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106721-dad0502443.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106721-dad0502443.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-28T17:57:58+02:00",
+   "file": "archive/5787/שמות/עלה לתרופה פרשת שמות תשפז - שמות תשפ״ז (tashma-106721-dad0502443).pdf"
   },
   {
    "id": "alonolam-semot1:עלון המשגיח לשבת פרשת שמות רבי אלימלך ויסבלום מרודניק זצל יט טבת תשפז.pdf",
