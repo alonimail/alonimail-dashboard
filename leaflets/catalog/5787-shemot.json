@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T09:03:48+02:00",
+ "generated_at": "2026-12-28T09:14:40+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 302,
+ "count": 303,
  "items": [
   {
    "id": "tashma-106663",
@@ -3940,6 +3940,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30233",
    "first_seen": "2026-12-27T00:57:53+02:00",
    "file": "archive/5787/שמות/מדשן ביתך - שמות תשפ״ז (ladaat-30233).pdf"
+  },
+  {
+   "id": "ladaat-30304",
+   "title": "מה אשיב",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30304",
+   "pages": 2,
+   "size_bytes": 2029542,
+   "sha256": "db8e8ac84491051e9388ff36f98f8a6711bd7195040433d84e869d8c29601642",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9E%D7%94%20%D7%90%D7%A9%D7%99%D7%91%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30304-e8ae29c5ca%29.pdf",
+   "title_status": "unverified",
+   "title_source": "מה אשיב",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30304-e8ae29c5ca.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30304-e8ae29c5ca.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30304",
+   "first_seen": "2026-12-28T09:12:57+02:00",
+   "file": "archive/5787/שמות/מה אשיב - שמות תשפ״ז (ladaat-30304-e8ae29c5ca).pdf"
   },
   {
    "id": "alonolam-semot2:מהדורת העדכונים יום ראשון י״ז טבת.pdf",
