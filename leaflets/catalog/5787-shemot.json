@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T14:59:52+02:00",
+ "generated_at": "2026-12-28T15:15:58+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 325,
+ "count": 326,
  "items": [
   {
    "id": "tashma-106663",
@@ -3296,6 +3296,29 @@
    "source_url": "",
    "first_seen": "2026-12-28T12:33:33+02:00",
    "file": "archive/5787/שמות/טמונה בפרשה - שמות תשפ״ז (email-temunabaparashah-shemot-937-d35e8bf005).pdf"
+  },
+  {
+   "id": "ladaat-30320",
+   "title": "יביע אומר",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30320",
+   "pages": 4,
+   "size_bytes": 706314,
+   "sha256": "98dd116a3af0830eeec26cdd6d4c069a2addfdea6aba8b1b95b0f2d0f3bc6e5e",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%99%D7%91%D7%99%D7%A2%20%D7%90%D7%95%D7%9E%D7%A8%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30320-83f1a3b870%29.pdf",
+   "title_status": "unverified",
+   "title_source": "יביע אומר",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30320-83f1a3b870.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30320-83f1a3b870.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30320",
+   "first_seen": "2026-12-28T15:12:54+02:00",
+   "file": "archive/5787/שמות/יביע אומר - שמות תשפ״ז (ladaat-30320-83f1a3b870).pdf"
   },
   {
    "id": "email-1a2b615c72ba7f30-1",
