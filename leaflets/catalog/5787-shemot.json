@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T02:43:39+02:00",
+ "generated_at": "2026-12-28T02:58:44+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 274,
+ "count": 275,
  "items": [
   {
    "id": "tashma-106663",
@@ -5941,6 +5941,29 @@
    "source_url": "https://tashma.co.il/gilyonot/new",
    "first_seen": "2026-12-27T02:13:44+02:00",
    "file": "archive/5787/שמות/שמות אידיש-תשפז-1 - שמות תשפ״ז (tashma-106640).pdf"
+  },
+  {
+   "id": "tashma-106685",
+   "title": "שמות תשחצים ותפזורות",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106685",
+   "pages": 40,
+   "size_bytes": 8592562,
+   "sha256": "6c440f11243ae93838da2a016beb4fba9a11e6d3f350b2b4352d2e8d0981503d",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%97%D7%A6%D7%99%D7%9D%20%D7%95%D7%AA%D7%A4%D7%96%D7%95%D7%A8%D7%95%D7%AA%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106685-8441eca60d%29.pdf",
+   "title_status": "unverified",
+   "title_source": "שמות תשחצים ותפזורות",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106685-8441eca60d.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106685-8441eca60d.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-28T02:57:57+02:00",
+   "file": "archive/5787/שמות/שמות תשחצים ותפזורות - שמות תשפ״ז (tashma-106685-8441eca60d).pdf"
   },
   {
    "id": "tashma-106669",
