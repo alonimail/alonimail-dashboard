@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T22:44:50+02:00",
+ "generated_at": "2026-12-28T22:59:32+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 357,
+ "count": 358,
  "items": [
   {
    "id": "tashma-106663",
@@ -1985,6 +1985,29 @@
    "source_url": "https://tashma.co.il/gilyonot/new",
    "first_seen": "2026-12-27T08:13:04+02:00",
    "file": "archive/5787/שמות/דברי חיזוק שמות תשפ_ז - A5 באקליט - שמות תשפ״ז (tashma-106649).pdf"
+  },
+  {
+   "id": "ladaat-30346",
+   "title": "דברי תורה לפרשת השבוע חוץ לארץ",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30346",
+   "pages": 12,
+   "size_bytes": 1953428,
+   "sha256": "c8abf59361e41a2606233e8505085c50d4b13e79f565af1f5ef91ae318afcb7d",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%93%D7%91%D7%A8%D7%99%20%D7%AA%D7%95%D7%A8%D7%94%20%D7%9C%D7%A4%D7%A8%D7%A9%D7%AA%20%D7%94%D7%A9%D7%91%D7%95%D7%A2%20%D7%97%D7%95%D7%A5%20%D7%9C%D7%90%D7%A8%D7%A5%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30346-fcbba01dbc%29.pdf",
+   "title_status": "unverified",
+   "title_source": "דברי תורה לפרשת השבוע חוץ לארץ",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30346-fcbba01dbc.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30346-fcbba01dbc.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30346",
+   "first_seen": "2026-12-28T22:57:55+02:00",
+   "file": "archive/5787/שמות/דברי תורה לפרשת השבוע חוץ לארץ - שמות תשפ״ז (ladaat-30346-fcbba01dbc).pdf"
   },
   {
    "id": "ladaat-30248",
