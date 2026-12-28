@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T11:28:51+02:00",
+ "generated_at": "2026-12-28T11:44:40+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 308,
+ "count": 309,
  "items": [
   {
    "id": "tashma-106663",
@@ -1640,6 +1640,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30296",
    "first_seen": "2026-12-28T02:27:50+02:00",
    "file": "archive/5787/שמות/דעת גדולים - שמות תשפ״ז (ladaat-30296-b1a0b9304a).pdf"
+  },
+  {
+   "id": "ladaat-30307",
+   "title": "דעת שלום",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30307",
+   "pages": 4,
+   "size_bytes": 841333,
+   "sha256": "943ee025f19c12835930c6555d6398c188d3d96892b4dc812740afc95e2b80a1",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%93%D7%A2%D7%AA%20%D7%A9%D7%9C%D7%95%D7%9D%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30307-83c9d6833f%29.pdf",
+   "title_status": "unverified",
+   "title_source": "דעת שלום",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30307-83c9d6833f.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30307-83c9d6833f.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30307",
+   "first_seen": "2026-12-28T11:42:51+02:00",
+   "file": "archive/5787/שמות/דעת שלום - שמות תשפ״ז (ladaat-30307-83c9d6833f).pdf"
   },
   {
    "id": "ladaat-30122",
