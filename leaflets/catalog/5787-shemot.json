@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T14:34:08+02:00",
+ "generated_at": "2026-12-28T14:44:51+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 324,
+ "count": 325,
  "items": [
   {
    "id": "tashma-106663",
@@ -3388,6 +3388,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/29770",
    "first_seen": "2026-12-26T19:05:47+00:00",
    "file": "archive/5787/שמות/ישיבת המתמידים מאור שרגא - שמות תשפ״ז (ladaat-29770).pdf"
+  },
+  {
+   "id": "shimonyosef-2114",
+   "title": "ישרים דרכי השם",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "shimonyosef",
+   "source_id": "2114",
+   "pages": 4,
+   "size_bytes": 286954,
+   "sha256": "54e5f05543c553e301f383807d3e7c38f2a59e97d1e8ee6ac0c948f46329f5a3",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%99%D7%A9%D7%A8%D7%99%D7%9D%20%D7%93%D7%A8%D7%9B%D7%99%20%D7%94%D7%A9%D7%9D%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28shimonyosef-2114-82555dabb5%29.pdf",
+   "title_status": "unverified",
+   "title_source": "ישרים דרכי השם",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/shimonyosef-2114-82555dabb5.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/shimonyosef-2114-82555dabb5.jpg",
+   "source_url": "https://shimonyosef.co.il/aloni-shabbat/",
+   "first_seen": "2026-12-28T14:43:03+02:00",
+   "file": "archive/5787/שמות/ישרים דרכי השם - שמות תשפ״ז (shimonyosef-2114-82555dabb5).pdf"
   },
   {
    "id": "alonolam-semot1:כוונות קריאת שמע שעל המטה לדפוס.pdf",
