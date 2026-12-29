@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T04:44:15+02:00",
+ "generated_at": "2026-12-29T04:58:50+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 533,
+ "count": 534,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -7045,6 +7045,29 @@
    "source_url": "https://gilyoines.com/gilyon/163059-mechiburim-oiz-vehudar",
    "first_seen": "2026-12-29T02:19:42+02:00",
    "file": "archive/5787/שמות/מחוברים - עוז והדר · Mechiburim - Oiz Vehudar - שמות תשפ״ז (gilyoines-163059-c9a157a151).pdf"
+  },
+  {
+   "id": "gilyoines-162392",
+   "title": "מחודדין · Mechidudin",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "gilyoines",
+   "source_id": "162392",
+   "pages": 3,
+   "size_bytes": 319473,
+   "sha256": "69b1232282faca23240958e45ec774bbbd499c745f3750b2d32e3d66b364f034",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9E%D7%97%D7%95%D7%93%D7%93%D7%99%D7%9F%20%C2%B7%20Mechidudin%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28gilyoines-162392-bde1ee8156%29.pdf",
+   "title_status": "unverified",
+   "title_source": "מחודדין · Mechidudin",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/gilyoines-162392-bde1ee8156.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/gilyoines-162392-bde1ee8156.jpg",
+   "source_url": "https://gilyoines.com/gilyon/162392-mechidudin",
+   "first_seen": "2026-12-29T04:57:59+02:00",
+   "file": "archive/5787/שמות/מחודדין · Mechidudin - שמות תשפ״ז (gilyoines-162392-bde1ee8156).pdf"
   },
   {
    "id": "tashma-106672",
