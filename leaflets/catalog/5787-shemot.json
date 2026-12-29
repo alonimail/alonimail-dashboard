@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T09:59:53+02:00",
+ "generated_at": "2026-12-29T10:15:42+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 594,
+ "count": 595,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -1755,6 +1755,29 @@
    "source_url": "https://gilyoines.com/gilyon/169816-ohr-hatorah-avraham-hakohen-padover",
    "first_seen": "2026-12-29T02:20:12+02:00",
    "file": "archive/5787/שמות/אברהם הכהן פאדאווער- אור התורה מאמרי חיזוק ומוסר · Ohr Hatorah - Avraham Hakohen Padover - שמות תשפ״ז (gilyoines-169816-9c644652a0).pdf"
+  },
+  {
+   "id": "ladaat-30372",
+   "title": "אברהם יגל",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30372",
+   "pages": 4,
+   "size_bytes": 999500,
+   "sha256": "bc68fcd33cf76a34e3a4e5104ed49f8712a1c5c78368831070998fabcd6416e7",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%90%D7%91%D7%A8%D7%94%D7%9D%20%D7%99%D7%92%D7%9C%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30372-ab1b0a67a4%29.pdf",
+   "title_status": "unverified",
+   "title_source": "אברהם יגל",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30372-ab1b0a67a4.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30372-ab1b0a67a4.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30372",
+   "first_seen": "2026-12-29T10:12:58+02:00",
+   "file": "archive/5787/שמות/אברהם יגל - שמות תשפ״ז (ladaat-30372-ab1b0a67a4).pdf"
   },
   {
    "id": "ladaat-30179",
