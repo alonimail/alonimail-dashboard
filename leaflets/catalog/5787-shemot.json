@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T15:19:31+02:00",
+ "generated_at": "2026-12-29T15:33:29+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 648,
+ "count": 649,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -674,6 +674,29 @@
    "source_url": "",
    "first_seen": "2026-12-28T23:33:31+02:00",
    "file": "archive/5787/שמות/HASHGACHAH PRATIS - שמות תשפ״ז (email-1a2be664c6eafac4-6544312924).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2c1c92438d0a2e",
+   "title": "HaRav Moshe Sternbuch",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "אנגלית",
+   "source": "email",
+   "source_id": "hamaggid-1a2c1c92438d0a2e",
+   "pages": 8,
+   "size_bytes": 632400,
+   "sha256": "f53ae5863cb970b7c035e02b9be83fcbb2e481eb00edf2fccc3a94f003a4bfe8",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/HaRav%20Moshe%20Sternbuch%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2c1c92438d0a2e-25ab71721e%29.pdf",
+   "title_status": "unverified",
+   "title_source": "HaRav Moshe Sternbuch",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c1c92438d0a2e-25ab71721e.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c1c92438d0a2e-25ab71721e.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-29T15:33:21+02:00",
+   "file": "archive/5787/שמות/HaRav Moshe Sternbuch - שמות תשפ״ז (email-hamaggid-1a2c1c92438d0a2e-25ab71721e).pdf"
   },
   {
    "id": "gilyoines-162074",
