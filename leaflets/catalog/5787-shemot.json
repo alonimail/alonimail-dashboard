@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T11:44:42+02:00",
+ "generated_at": "2026-12-29T11:59:30+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 608,
+ "count": 609,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -3526,6 +3526,29 @@
    "source_url": "https://t.me/alonim_le_shabat/11458",
    "first_seen": "2026-12-29T10:59:31+02:00",
    "file": "archive/5787/שמות/גליון 128 משנת רמה פרשת שמות תשפז - שמות תשפ״ז (telegram-alonim_le_shabat_11458-1cfc7c1c4c).pdf"
+  },
+  {
+   "id": "telegram-alonim_le_shabat:11460",
+   "title": "גליון 613 - שמות",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "telegram",
+   "source_id": "alonim_le_shabat:11460",
+   "pages": 2,
+   "size_bytes": 196805,
+   "sha256": "5d4971f78febcd7100095612e0a5c94a8425173b43d280d218672e75d3dd0609",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%92%D7%9C%D7%99%D7%95%D7%9F%20613%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28telegram-alonim_le_shabat_11460-6964c07931%29.pdf",
+   "title_status": "verified",
+   "title_source": "גליון 613 - שמות",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/telegram-alonim_le_shabat_11460-6964c07931.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/telegram-alonim_le_shabat_11460-6964c07931.jpg",
+   "source_url": "https://t.me/alonim_le_shabat/11460",
+   "first_seen": "2026-12-29T11:59:21+02:00",
+   "file": "archive/5787/שמות/גליון 613 - שמות - שמות תשפ״ז (telegram-alonim_le_shabat_11460-6964c07931).pdf"
   },
   {
    "id": "alonolam-semot3:גליון טערעפי 105.pdf",
