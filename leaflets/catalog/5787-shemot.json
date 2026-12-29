@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T07:58:55+02:00",
+ "generated_at": "2026-12-29T08:13:45+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 550,
+ "count": 551,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -10725,6 +10725,29 @@
    "source_url": "https://gilyoines.com/gilyon/162232-kol-beramah",
    "first_seen": "2026-12-29T02:17:29+02:00",
    "file": "archive/5787/שמות/קול ברמה · Kol Beramah - שמות תשפ״ז (gilyoines-162232-4bb291ed7e).pdf"
+  },
+  {
+   "id": "tashma-106743",
+   "title": "קולמוס הישיבה טבת התשפז. מתוקן",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106743",
+   "pages": 4,
+   "size_bytes": 2978327,
+   "sha256": "0c9b4e36c7a7ce677dd9a49e4849f6e4055e6ae770f0f29aa69d4f45dd9c7fbd",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A7%D7%95%D7%9C%D7%9E%D7%95%D7%A1%20%D7%94%D7%99%D7%A9%D7%99%D7%91%D7%94%20%D7%98%D7%91%D7%AA%20%D7%94%D7%AA%D7%A9%D7%A4%D7%96.%20%D7%9E%D7%AA%D7%95%D7%A7%D7%9F%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106743-765b74311b%29.pdf",
+   "title_status": "unverified",
+   "title_source": "קולמוס הישיבה טבת התשפז. מתוקן",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106743-765b74311b.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106743-765b74311b.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-29T08:13:04+02:00",
+   "file": "archive/5787/שמות/קולמוס הישיבה טבת התשפז. מתוקן - שמות תשפ״ז (tashma-106743-765b74311b).pdf"
   },
   {
    "id": "ladaat-30227",
