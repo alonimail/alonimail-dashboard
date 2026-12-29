@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T17:50:13+02:00",
+ "generated_at": "2026-12-29T18:19:36+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 684,
+ "count": 685,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -6286,6 +6286,29 @@
    "source_url": "https://gilyoines.com/gilyon/162891-al-hatzadikim",
    "first_seen": "2026-12-29T02:18:44+02:00",
    "file": "archive/5787/שמות/ועל החסידים - שמות תשפ״ז (gilyoines-162891-2a4b4865ca).pdf"
+  },
+  {
+   "id": "shimonyosef-2150",
+   "title": "וקראת לבית עונג",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "shimonyosef",
+   "source_id": "2150",
+   "pages": 2,
+   "size_bytes": 678363,
+   "sha256": "b956acfee918d4c8834377e74d1400d6d95e5c5e211f26412d5b28760833357f",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%95%D7%A7%D7%A8%D7%90%D7%AA%20%D7%9C%D7%91%D7%99%D7%AA%20%D7%A2%D7%95%D7%A0%D7%92%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28shimonyosef-2150-81b187544e%29.pdf",
+   "title_status": "unverified",
+   "title_source": "וקראת לבית עונג",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/shimonyosef-2150-81b187544e.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/shimonyosef-2150-81b187544e.jpg",
+   "source_url": "https://shimonyosef.co.il/aloni-shabbat/",
+   "first_seen": "2026-12-29T18:17:06+02:00",
+   "file": "archive/5787/שמות/וקראת לבית עונג - שמות תשפ״ז (shimonyosef-2150-81b187544e).pdf"
   },
   {
    "id": "ladaat-30267",
