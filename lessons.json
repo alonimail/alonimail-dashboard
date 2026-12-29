@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T16:03:12+00:00",
+ "generated_at": "2026-12-29T17:04:14+00:00",
  "source": "alonimail-muse-catalog",
  "channel": {
   "name": "עלונימייל | Alonimail",
@@ -8,9 +8,9 @@
   "url": "https://www.youtube.com/channel/UCHeAxJacbDyieXvrPhordDw/"
  },
  "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
- "count": 9,
+ "count": 10,
  "current_week_key": "shemot-5787",
- "current_week_count": 9,
+ "current_week_count": 10,
  "facets": {
   "rabbis": [
    "הרב אלימלך בידרמן",
@@ -20,6 +20,7 @@
    "הרב זמיר כהן",
    "הרב יצחק יוסף",
    "הרב מאיר אבוחצירא",
+   "הרב מיכאל לסרי",
    "הרב מרדכי נויגרשל",
    "הרב שניר גואטה"
   ],
@@ -33,7 +34,7 @@
   "weeks": [
    {
     "week_key": "shemot-5787",
-    "count": 9,
+    "count": 10,
     "url": "https://alonimail.github.io/alonimail-dashboard/lessons/shemot-5787.json"
    }
   ]
@@ -107,7 +108,7 @@
    "views": 87,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T16:02:21+00:00",
+   "stats_updated_at": "2026-12-29T17:04:07+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 1
   },
@@ -178,7 +179,7 @@
    "views": 97,
    "likes": 3,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T16:02:21+00:00",
+   "stats_updated_at": "2026-12-29T17:04:07+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 2
   },
@@ -224,7 +225,7 @@
    "views": 19,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T16:02:21+00:00",
+   "stats_updated_at": "2026-12-29T17:04:07+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 5
   },
@@ -274,7 +275,7 @@
    "views": 14,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T16:02:21+00:00",
+   "stats_updated_at": "2026-12-29T17:04:07+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 6
   },
@@ -330,10 +331,10 @@
     "אמונה",
     "עלונימייל"
    ],
-   "views": 28,
+   "views": 38,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T16:02:21+00:00",
+   "stats_updated_at": "2026-12-29T17:04:07+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 3
   },
@@ -376,7 +377,7 @@
    "views": 28,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T16:02:21+00:00",
+   "stats_updated_at": "2026-12-29T17:04:07+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 4
   },
@@ -434,7 +435,7 @@
    "views": 24,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T16:02:21+00:00",
+   "stats_updated_at": "2026-12-29T17:04:07+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 7
   },
@@ -486,7 +487,7 @@
    "views": 11,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T16:02:21+00:00",
+   "stats_updated_at": "2026-12-29T17:04:07+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 8
   },
@@ -546,9 +547,61 @@
    "views": 8,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T16:02:21+00:00",
+   "stats_updated_at": "2026-12-29T17:04:07+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 19
+  },
+  {
+   "id": "KMpwTxeSvXE",
+   "video_id": "KMpwTxeSvXE",
+   "title": "למה המצה מתקנת את חטא אדם הראשון? 🌾 הרב מיכאל לסרי • פרשת שמות תשפ״ז (2027) | עלונימייל",
+   "rabbi": "הרב מיכאל לסרי",
+   "parasha": "שמות",
+   "year_hebrew": "תשפ״ז",
+   "year_civil": 2027,
+   "week_key": "shemot-5787",
+   "status": "private",
+   "premiere_at": "2026-12-30T08:00:00+02:00",
+   "published_date": "2026-12-30",
+   "source_published_at": "2026-12-27T21:48:47+00:00",
+   "duration_seconds": 2270,
+   "description_short": "בשיעור זה הרב מיכאל לסרי פותח את ספר שמות, ספר הבנים, ומראה איך עם ישראל נזרע במצרים כדי לצמוח, איך חמץ ומצה נוגעים לעץ החיים ולמערכת הזמן, ואיך עשר המכות מגלות מחדש שיש בורא לעולם.",
+   "thumbnail_url": "https://i.ytimg.com/vi/KMpwTxeSvXE/maxresdefault.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/KMpwTxeSvXE/hqdefault.jpg",
+   "watch_url": "https://www.youtube.com/watch?v=KMpwTxeSvXE",
+   "embed_url": "https://www.youtube.com/embed/KMpwTxeSvXE",
+   "summary_pdf_url": null,
+   "source_credit": "קו ההלכה הספרדי",
+   "chapters": [],
+   "hashtags": [
+    "#הרב_מיכאל_לסרי",
+    "#פרשת_שמות",
+    "#יציאת_מצרים",
+    "#מצה",
+    "#עץ_החיים",
+    "#שיעורי_תורה",
+    "#עלונימייל"
+   ],
+   "tags": [
+    "הרב מיכאל לסרי",
+    "מיכאל לסרי",
+    "פרשת שמות",
+    "ספר שמות",
+    "יציאת מצרים",
+    "מצה וחמץ",
+    "עץ החיים",
+    "אדם הראשון",
+    "עשר המכות",
+    "שיעורי תורה",
+    "פרשת השבוע",
+    "עלונימייל"
+   ],
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "stats_updated_at": "2026-12-29T17:04:07+00:00",
+   "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
+   "sort_order": 11
   }
  ]
 }
