@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T00:21:48+02:00",
+ "generated_at": "2026-12-30T00:29:45+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 770,
+ "count": 771,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -5803,6 +5803,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30401",
    "first_seen": "2026-12-29T16:17:08+02:00",
    "file": "archive/5787/שמות/הואיל משה - שמות תשפ״ז (ladaat-30401-31bc75271f).pdf"
+  },
+  {
+   "id": "email-horeinuorg@gmail.com:1a2c3e52953840b5",
+   "title": "הורינו",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "email",
+   "source_id": "horeinuorg@gmail.com:1a2c3e52953840b5",
+   "pages": 4,
+   "size_bytes": 532736,
+   "sha256": "0234c881b44454a62dade367a67aab342aeb068488b56f0f8d90a00a5728fa8f",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%94%D7%95%D7%A8%D7%99%D7%A0%D7%95%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-horeinuorg_gmail.com_1a2c3e52953840b5-82d44b3d4a%29.pdf",
+   "title_status": "verified",
+   "title_source": "הורינו",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-horeinuorg_gmail.com_1a2c3e52953840b5-82d44b3d4a.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-horeinuorg_gmail.com_1a2c3e52953840b5-82d44b3d4a.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-30T00:29:13+02:00",
+   "file": "archive/5787/שמות/הורינו - שמות תשפ״ז (email-horeinuorg_gmail.com_1a2c3e52953840b5-82d44b3d4a).pdf"
   },
   {
    "id": "tashma-106636",
