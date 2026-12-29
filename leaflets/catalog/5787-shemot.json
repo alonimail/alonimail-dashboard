@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T02:22:12+02:00",
+ "generated_at": "2026-12-29T02:33:03+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 527,
+ "count": 528,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -9207,6 +9207,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/28499",
    "first_seen": "2026-12-26T19:05:52+00:00",
    "file": "archive/5787/שמות/עונג שבת - שמות תשפ״ז (ladaat-28499).pdf"
+  },
+  {
+   "id": "email-alonimail2:1a2bf2f8d0b242c3",
+   "title": "עטרת צבי",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "alonimail2:1a2bf2f8d0b242c3",
+   "pages": 2,
+   "size_bytes": 462057,
+   "sha256": "03f6c0452d32dd77a177a4aae8a6897177f4a349a40913c67e45994b06900f8c",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A2%D7%98%D7%A8%D7%AA%20%D7%A6%D7%91%D7%99%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-alonimail2_1a2bf2f8d0b242c3-7789436aa8%29.pdf",
+   "title_status": "unverified",
+   "title_source": "עטרת צבי",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-alonimail2_1a2bf2f8d0b242c3-7789436aa8.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-alonimail2_1a2bf2f8d0b242c3-7789436aa8.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/g/%D7%A2%D7%98%D7%A8%D7%AA%20%D7%A6%D7%91%D7%99",
+   "first_seen": "2026-12-29T02:32:44+02:00",
+   "file": "archive/5787/שמות/עטרת צבי - שמות תשפ״ז (email-alonimail2_1a2bf2f8d0b242c3-7789436aa8).pdf"
   },
   {
    "id": "ladaat-30309",
