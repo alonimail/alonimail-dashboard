@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T17:04:14+00:00",
+ "generated_at": "2026-12-29T19:09:34+00:00",
  "source": "alonimail-muse-catalog",
  "channel": {
   "name": "עלונימייל | Alonimail",
@@ -8,9 +8,9 @@
   "url": "https://www.youtube.com/channel/UCHeAxJacbDyieXvrPhordDw/"
  },
  "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
- "count": 10,
+ "count": 11,
  "current_week_key": "shemot-5787",
- "current_week_count": 10,
+ "current_week_count": 11,
  "facets": {
   "rabbis": [
    "הרב אלימלך בידרמן",
@@ -18,6 +18,7 @@
    "הרב בניהו שמואלי",
    "הרב דוד יוסף",
    "הרב זמיר כהן",
+   "הרב יהודה עמית",
    "הרב יצחק יוסף",
    "הרב מאיר אבוחצירא",
    "הרב מיכאל לסרי",
@@ -34,7 +35,7 @@
   "weeks": [
    {
     "week_key": "shemot-5787",
-    "count": 10,
+    "count": 11,
     "url": "https://alonimail.github.io/alonimail-dashboard/lessons/shemot-5787.json"
    }
   ]
@@ -105,10 +106,10 @@
     "faith and trust",
     "Parashat Shemot 2027"
    ],
-   "views": 87,
+   "views": 91,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T17:04:07+00:00",
+   "stats_updated_at": "2026-12-29T19:02:23+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 1
   },
@@ -176,10 +177,10 @@
     "Hidabroot",
     "Parashat Shemot 2027"
    ],
-   "views": 97,
+   "views": 98,
    "likes": 3,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T17:04:07+00:00",
+   "stats_updated_at": "2026-12-29T19:02:23+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 2
   },
@@ -225,7 +226,7 @@
    "views": 19,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T17:04:07+00:00",
+   "stats_updated_at": "2026-12-29T19:02:23+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 5
   },
@@ -272,10 +273,10 @@
     "פרשת השבוע",
     "עלונימייל"
    ],
-   "views": 14,
+   "views": 13,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T17:04:07+00:00",
+   "stats_updated_at": "2026-12-29T19:02:23+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 6
   },
@@ -334,7 +335,7 @@
    "views": 38,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T17:04:07+00:00",
+   "stats_updated_at": "2026-12-29T19:02:23+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 3
   },
@@ -374,10 +375,10 @@
     "חיזוק",
     "עלונימייל"
    ],
-   "views": 28,
+   "views": 29,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T17:04:07+00:00",
+   "stats_updated_at": "2026-12-29T19:02:23+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 4
   },
@@ -432,10 +433,10 @@
     "חיזוק",
     "עלונימייל"
    ],
-   "views": 24,
+   "views": 25,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T17:04:07+00:00",
+   "stats_updated_at": "2026-12-29T19:02:23+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 7
   },
@@ -487,7 +488,7 @@
    "views": 11,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T17:04:07+00:00",
+   "stats_updated_at": "2026-12-29T19:02:23+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 8
   },
@@ -544,12 +545,66 @@
     "יהדות",
     "עלונימייל"
    ],
-   "views": 8,
+   "views": 10,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T17:04:07+00:00",
+   "stats_updated_at": "2026-12-29T19:02:23+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 19
+  },
+  {
+   "id": "GRmi5t29F-U",
+   "video_id": "GRmi5t29F-U",
+   "title": "פרעה ויתר על הכסא בשביל היהודים? 👑 הרב יהודה עמית • פרשת שמות תשפ״ז (2027) | עלונימייל",
+   "rabbi": "הרב יהודה עמית",
+   "parasha": "שמות",
+   "year_hebrew": "תשפ״ז",
+   "year_civil": 2027,
+   "week_key": "shemot-5787",
+   "status": "public",
+   "premiere_at": "2026-12-29T23:00:00+02:00",
+   "published_date": "2026-12-29",
+   "source_published_at": "2026-12-29T17:00:07+00:00",
+   "duration_seconds": 2534,
+   "description_short": "בשיעור זה הרב יהודה עמית פותח את ספר שמות ומראה איך עם ישראל הפך ממשפחה לעם בכור ההיתוך של מצרים, איך פרעה שסירב לגזור על ישראל והורד מכסאו מוכיח שכל אדם יכול להשתנות, ולמה רצון ה' אי אפשר לעקוף - לא יונה, לא פרעה ולא אנחנו. ובסוף: כוחו העצום של חיוך ומילה טובה שמחזיקים אדם.",
+   "thumbnail_url": "https://i.ytimg.com/vi/GRmi5t29F-U/maxresdefault.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/GRmi5t29F-U/hqdefault.jpg",
+   "watch_url": "https://www.youtube.com/watch?v=GRmi5t29F-U",
+   "embed_url": "https://www.youtube.com/embed/GRmi5t29F-U",
+   "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/yehuda-amit-shemot-5787.pdf",
+   "source_credit": "ישיבת קרית מלאכי - מערכת השיעורים",
+   "chapters": [],
+   "hashtags": [
+    "#הרב_יהודה_עמית",
+    "#פרשת_שמות",
+    "#יציאת_מצרים",
+    "#שובבים",
+    "#מילה_טובה",
+    "#שיעורי_תורה",
+    "#עלונימייל"
+   ],
+   "tags": [
+    "הרב יהודה עמית",
+    "יהודה עמית",
+    "פרשת שמות",
+    "ספר שמות",
+    "יציאת מצרים",
+    "ימי השובבים",
+    "שובבים",
+    "פרעה",
+    "משה רבינו",
+    "מילה טובה",
+    "חיוך",
+    "שיעורי תורה",
+    "פרשת השבוע",
+    "עלונימייל"
+   ],
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "stats_updated_at": "2026-12-29T19:02:23+00:00",
+   "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
+   "sort_order": 13
   },
   {
    "id": "KMpwTxeSvXE",
@@ -560,7 +615,7 @@
    "year_hebrew": "תשפ״ז",
    "year_civil": 2027,
    "week_key": "shemot-5787",
-   "status": "private",
+   "status": "public",
    "premiere_at": "2026-12-30T08:00:00+02:00",
    "published_date": "2026-12-30",
    "source_published_at": "2026-12-27T21:48:47+00:00",
@@ -570,7 +625,7 @@
    "thumbnail_fallback_url": "https://i.ytimg.com/vi/KMpwTxeSvXE/hqdefault.jpg",
    "watch_url": "https://www.youtube.com/watch?v=KMpwTxeSvXE",
    "embed_url": "https://www.youtube.com/embed/KMpwTxeSvXE",
-   "summary_pdf_url": null,
+   "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/michael-lasri-shemot-5787.pdf",
    "source_credit": "קו ההלכה הספרדי",
    "chapters": [],
    "hashtags": [
@@ -599,7 +654,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-29T17:04:07+00:00",
+   "stats_updated_at": "2026-12-29T19:02:23+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 11
   }
