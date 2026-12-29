@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T04:13:37+02:00",
+ "generated_at": "2026-12-29T04:29:00+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 531,
+ "count": 532,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -1548,6 +1548,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30290",
    "first_seen": "2026-12-28T00:42:48+02:00",
    "file": "archive/5787/שמות/אוצר הפרשה - שמות תשפ״ז (ladaat-30290-15ad78f5cb).pdf"
+  },
+  {
+   "id": "ladaat-30362",
+   "title": "אוצר הפרשה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30362",
+   "pages": 3,
+   "size_bytes": 294584,
+   "sha256": "4b1de7dc8cc8de708df15370fb8c5f70d5f7748e331207becbf1971e79ac6915",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%90%D7%95%D7%A6%D7%A8%20%D7%94%D7%A4%D7%A8%D7%A9%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30362-8d3169e911%29.pdf",
+   "title_status": "unverified",
+   "title_source": "אוצר הפרשה",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30362-8d3169e911.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30362-8d3169e911.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30362",
+   "first_seen": "2026-12-29T04:27:51+02:00",
+   "file": "archive/5787/שמות/אוצר הפרשה - שמות תשפ״ז (ladaat-30362-8d3169e911).pdf"
   },
   {
    "id": "ladaat-30240",
