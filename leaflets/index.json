@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T11:32:53+02:00",
- "count": 606,
+ "generated_at": "2026-12-29T11:44:42+02:00",
+ "count": 608,
  "catalog_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/catalog.json",
  "parashot": [
   {
@@ -10,10 +10,10 @@
    "parasha": "שמות",
    "parasha_slug": "shemot",
    "chumash": "שמות",
-   "count": 606,
+   "count": 608,
    "url": "https://alonimail.github.io/alonimail-dashboard/leaflets/catalog/5787-shemot.json",
    "sources": {
-    "gilyoines": 164,
+    "gilyoines": 166,
     "tashma": 82,
     "alonolam": 88,
     "ladaat": 184,
@@ -23,8 +23,8 @@
     "telegram": 14
    },
    "languages": {
-    "עברית": 521,
-    "אנגלית": 39,
+    "עברית": 522,
+    "אנגלית": 40,
     "צרפתית": 5,
     "אידיש": 32,
     "רוסית": 2,
@@ -34,7 +34,7 @@
   }
  ],
  "sources": {
-  "gilyoines": 164,
+  "gilyoines": 166,
   "tashma": 82,
   "alonolam": 88,
   "ladaat": 184,
@@ -44,8 +44,8 @@
   "telegram": 14
  },
  "languages": {
-  "עברית": 521,
-  "אנגלית": 39,
+  "עברית": 522,
+  "אנגלית": 40,
   "צרפתית": 5,
   "אידיש": 32,
   "רוסית": 2,
