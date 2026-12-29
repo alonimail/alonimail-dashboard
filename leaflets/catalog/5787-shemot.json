@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T03:15:38+02:00",
+ "generated_at": "2026-12-29T03:28:50+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 530,
+ "count": 531,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -2054,6 +2054,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/29574",
    "first_seen": "2026-12-26T19:05:49+00:00",
    "file": "archive/5787/שמות/אמרי שפר - שמות תשפ״ז (ladaat-29574).pdf"
+  },
+  {
+   "id": "gilyoines-163042",
+   "title": "אמרים נעימים · Amorim Ne'imim",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "gilyoines",
+   "source_id": "163042",
+   "pages": 4,
+   "size_bytes": 4010926,
+   "sha256": "6261e588765567b144cc824235677d9fecb7404d6e25bca3fb87358dab418f44",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%90%D7%9E%D7%A8%D7%99%D7%9D%20%D7%A0%D7%A2%D7%99%D7%9E%D7%99%D7%9D%20%C2%B7%20Amorim%20Ne%27imim%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28gilyoines-163042-365c91eedb%29.pdf",
+   "title_status": "unverified",
+   "title_source": "אמרים נעימים · Amorim Ne'imim",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/gilyoines-163042-365c91eedb.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/gilyoines-163042-365c91eedb.jpg",
+   "source_url": "https://gilyoines.com/gilyon/163042-amorim-neimim",
+   "first_seen": "2026-12-29T03:28:04+02:00",
+   "file": "archive/5787/שמות/אמרים נעימים · Amorim Ne'imim - שמות תשפ״ז (gilyoines-163042-365c91eedb).pdf"
   },
   {
    "id": "gilyoines-162400",
