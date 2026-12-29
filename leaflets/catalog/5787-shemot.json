@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T16:50:21+02:00",
+ "generated_at": "2026-12-29T17:14:06+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 674,
+ "count": 675,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -12795,6 +12795,29 @@
    "source_url": "",
    "first_seen": "2026-12-29T09:33:51+02:00",
    "file": "archive/5787/שמות/פרי עמלנו - שמות תשפ״ז (email-alonimail2-1a2c0aa88b691575-1-d93d749c73).pdf"
+  },
+  {
+   "id": "email-bastara2691-210-shemot-5787",
+   "title": "פרסמתי ונושעתי",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "bastara2691-210-shemot-5787",
+   "pages": 1,
+   "size_bytes": 1058865,
+   "sha256": "14496b48c3c155ad7f330476a434664a2abe27d7d2ce55f1e07cbada01f6468b",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A4%D7%A8%D7%A1%D7%9E%D7%AA%D7%99%20%D7%95%D7%A0%D7%95%D7%A9%D7%A2%D7%AA%D7%99%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-bastara2691-210-shemot-5787-0e4b0a4caf%29.pdf",
+   "title_status": "verified",
+   "title_source": "פרסמתי ונושעתי",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-bastara2691-210-shemot-5787-0e4b0a4caf.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-bastara2691-210-shemot-5787-0e4b0a4caf.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-29T17:13:51+02:00",
+   "file": "archive/5787/שמות/פרסמתי ונושעתי - שמות תשפ״ז (email-bastara2691-210-shemot-5787-0e4b0a4caf).pdf"
   },
   {
    "id": "gilyoines-162911",
