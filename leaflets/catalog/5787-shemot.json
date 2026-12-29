@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T14:19:04+02:00",
+ "generated_at": "2026-12-29T14:43:46+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 633,
+ "count": 634,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -10817,6 +10817,29 @@
    "source_url": "https://tashma.co.il/gilyonot/g/%D7%A2%D7%98%D7%A8%D7%AA%20%D7%A6%D7%91%D7%99",
    "first_seen": "2026-12-29T02:32:44+02:00",
    "file": "archive/5787/שמות/עטרת צבי - שמות תשפ״ז (email-alonimail2_1a2bf2f8d0b242c3-7789436aa8).pdf"
+  },
+  {
+   "id": "email-1a2c1c5aef3349e2-ateret-tiferet-shemot-382",
+   "title": "עטרת תפארת",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "email",
+   "source_id": "1a2c1c5aef3349e2-ateret-tiferet-shemot-382",
+   "pages": 2,
+   "size_bytes": 228534,
+   "sha256": "7499008f6171716517f6da33258c49e7494b26f4e61f05a6211452e99e33d4fc",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A2%D7%98%D7%A8%D7%AA%20%D7%AA%D7%A4%D7%90%D7%A8%D7%AA%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-1a2c1c5aef3349e2-ateret-tiferet-shemot-382-401fa632a6%29.pdf",
+   "title_status": "verified-visual",
+   "title_source": "עטרת תפארת",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2c1c5aef3349e2-ateret-tiferet-shemot-382-401fa632a6.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2c1c5aef3349e2-ateret-tiferet-shemot-382-401fa632a6.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-29T14:43:21+02:00",
+   "file": "archive/5787/שמות/עטרת תפארת - שמות תשפ״ז (email-1a2c1c5aef3349e2-ateret-tiferet-shemot-382-401fa632a6).pdf"
   },
   {
    "id": "ladaat-30309",
