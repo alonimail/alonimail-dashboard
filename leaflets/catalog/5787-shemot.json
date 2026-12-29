@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T13:30:37+02:00",
+ "generated_at": "2026-12-29T13:32:52+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
@@ -2884,7 +2884,7 @@
    "file": "archive/5787/שמות/באשטימט פרישע קאמיסיע צו - שמות תשפ״ז (alonolam-semot2_.pdf-326c0e7bf6).pdf"
   },
   {
-   "id": "ladaat-30365",
+   "id": "email-1a2c176e418d40c2-bedarko-emuna-shemot-379",
    "title": "בדרכו אמונה",
    "parasha": "שמות",
    "parasha_slug": "shemot",
@@ -2892,19 +2892,19 @@
    "year": "תשפ״ז",
    "year_num": 5787,
    "language": "עברית",
-   "source": "ladaat",
-   "source_id": "30365",
+   "source": "email",
+   "source_id": "1a2c176e418d40c2-bedarko-emuna-shemot-379",
    "pages": 2,
    "size_bytes": 1377122,
    "sha256": "5609991af283f8b8d07ca470e0ad16a9254b978f22b8eb352dc229e299d0d579",
-   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%91%D7%93%D7%A8%D7%9B%D7%95%20%D7%90%D7%9E%D7%95%D7%A0%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30365-b83326ef53%29.pdf",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%91%D7%93%D7%A8%D7%9B%D7%95%20%D7%90%D7%9E%D7%95%D7%A0%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-1a2c176e418d40c2-bedarko-emuna-shemot-379-699c17c454%29.pdf",
    "title_status": "unverified",
    "title_source": "בדרכו אמונה",
-   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30365-b83326ef53.jpg",
-   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30365-b83326ef53.jpg",
-   "source_url": "https://ladaat.co/gilyonot/view/30365",
-   "first_seen": "2026-12-29T06:12:53+02:00",
-   "file": "archive/5787/שמות/בדרכו אמונה - שמות תשפ״ז (ladaat-30365-b83326ef53).pdf"
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2c176e418d40c2-bedarko-emuna-shemot-379-699c17c454.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2c176e418d40c2-bedarko-emuna-shemot-379-699c17c454.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-29T13:32:40+02:00",
+   "file": "archive/5787/שמות/בדרכו אמונה - שמות תשפ״ז (email-1a2c176e418d40c2-bedarko-emuna-shemot-379-699c17c454).pdf"
   },
   {
    "id": "ladaat-29099",
