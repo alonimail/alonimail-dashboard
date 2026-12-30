@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T10:20:57+02:00",
+ "generated_at": "2026-12-30T10:43:55+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 945,
+ "count": 946,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -15670,6 +15670,29 @@
    "source_url": "https://gilyoines.com/gilyon/162500-nekidu-toivu",
    "first_seen": "2026-12-29T14:48:45+02:00",
    "file": "archive/5787/שמות/נקודה טובה · Nekidu Toivu - שמות תשפ״ז (gilyoines-162500-588536f7e2).pdf"
+  },
+  {
+   "id": "email-neraharon1@gmail.com:1a2c61a5edbfe143",
+   "title": "נר אהרן",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "neraharon1@gmail.com:1a2c61a5edbfe143",
+   "pages": 2,
+   "size_bytes": 1882383,
+   "sha256": "8a8508d404f17b6c6cc9879cdc611af20041912f28eb435d7de100be34763142",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A0%D7%A8%20%D7%90%D7%94%D7%A8%D7%9F%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-neraharon1_gmail.com_1a2c61a5edbfe143-0e0dd4481b%29.pdf",
+   "title_status": "unverified",
+   "title_source": "נר אהרן",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-neraharon1_gmail.com_1a2c61a5edbfe143-0e0dd4481b.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-neraharon1_gmail.com_1a2c61a5edbfe143-0e0dd4481b.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-30T10:43:42+02:00",
+   "file": "archive/5787/שמות/נר אהרן - שמות תשפ״ז (email-neraharon1_gmail.com_1a2c61a5edbfe143-0e0dd4481b).pdf"
   },
   {
    "id": "email-1a2bb3c6ebd7fcd5-1",
