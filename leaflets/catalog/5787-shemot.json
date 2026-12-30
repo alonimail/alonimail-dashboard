@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T11:19:52+02:00",
+ "generated_at": "2026-12-30T11:49:00+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 962,
+ "count": 963,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -19488,6 +19488,29 @@
    "source_url": "https://gilyoines.com/gilyon/162857-on-the-parsha-in-rhymes",
    "first_seen": "2026-12-30T03:50:18+02:00",
    "file": "archive/5787/שמות/ש מו ת - שמות תשפ״ז (gilyoines-162857-1738f92640).pdf"
+  },
+  {
+   "id": "ladaat-30514",
+   "title": "ש מו ת",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30514",
+   "pages": 4,
+   "size_bytes": 808490,
+   "sha256": "82ccc1e2ea8ef499718fd9fa37231aae3599ddb78ad2e0bc3f7419629fd22553",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A9%20%D7%9E%D7%95%20%D7%AA%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30514-b4137cc672%29.pdf",
+   "title_status": "corrected",
+   "title_source": "שבת בשבתו",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30514-b4137cc672.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30514-b4137cc672.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30514",
+   "first_seen": "2026-12-30T11:47:04+02:00",
+   "file": "archive/5787/שמות/ש מו ת - שמות תשפ״ז (ladaat-30514-b4137cc672).pdf"
   },
   {
    "id": "ladaat-29737",
