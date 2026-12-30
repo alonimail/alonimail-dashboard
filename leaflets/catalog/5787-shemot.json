@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T12:20:35+02:00",
+ "generated_at": "2026-12-30T12:33:35+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 969,
+ "count": 970,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -4906,6 +4906,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30491",
    "first_seen": "2026-12-30T09:47:11+02:00",
    "file": "archive/5787/שמות/בואי כלה - שמות תשפ״ז (ladaat-30491-85e71997be).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2c64ba26c5c242",
+   "title": "בטחון שבועי",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "hamaggid-1a2c64ba26c5c242",
+   "pages": 4,
+   "size_bytes": 2761790,
+   "sha256": "fee6c84414235cd809091d841caa67302b6d414cde9cf5f6a097454eaf200845",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%91%D7%98%D7%97%D7%95%D7%9F%20%D7%A9%D7%91%D7%95%D7%A2%D7%99%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2c64ba26c5c242-6a914cf8b6%29.pdf",
+   "title_status": "verified_visual",
+   "title_source": "בטחון שבועי",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c64ba26c5c242-6a914cf8b6.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c64ba26c5c242-6a914cf8b6.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-30T12:32:58+02:00",
+   "file": "archive/5787/שמות/בטחון שבועי - שמות תשפ״ז (email-hamaggid-1a2c64ba26c5c242-6a914cf8b6).pdf"
   },
   {
    "id": "alonolam-semot3:בטחון שבועי פרשת שמות תשפז.pdf",
