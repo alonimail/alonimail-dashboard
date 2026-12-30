@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T09:24:47+02:00",
+ "generated_at": "2026-12-30T09:32:57+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 932,
+ "count": 933,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -18269,6 +18269,29 @@
    "source_url": "https://gilyoines.com/gilyon/163089-tzadik-beemunasoy-yichye",
    "first_seen": "2026-12-29T02:19:44+02:00",
    "file": "archive/5787/שמות/צדיק באמונתו יחיה · Tzadik Be'emunasoy Yichye - שמות תשפ״ז (gilyoines-163089-a5241f457f).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2c5cdf5bb7fecd",
+   "title": "צידה לדרך",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "hamaggid-1a2c5cdf5bb7fecd",
+   "pages": 3,
+   "size_bytes": 784359,
+   "sha256": "b7c7396125afd072b1c7d9e8ef7650c4dd1249d1c7d9981472672c3421094ad6",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A6%D7%99%D7%93%D7%94%20%D7%9C%D7%93%D7%A8%D7%9A%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2c5cdf5bb7fecd-b842cec23f%29.pdf",
+   "title_status": "unverified",
+   "title_source": "צידה לדרך",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c5cdf5bb7fecd-b842cec23f.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c5cdf5bb7fecd-b842cec23f.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-30T09:32:35+02:00",
+   "file": "archive/5787/שמות/צידה לדרך - שמות תשפ״ז (email-hamaggid-1a2c5cdf5bb7fecd-b842cec23f).pdf"
   },
   {
    "id": "yiddishevinkel-447302",
