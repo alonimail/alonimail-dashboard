@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T17:20:20+02:00",
+ "generated_at": "2026-12-30T17:34:17+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1067,
+ "count": 1068,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -21443,6 +21443,29 @@
    "source_url": "https://gilyoines.com/gilyon/162516-rega-lehisboinen",
    "first_seen": "2026-12-30T17:17:32+02:00",
    "file": "archive/5787/שמות/רגע להתבונן · Rega Lehisboinen - שמות תשפ״ז (gilyoines-162516-a2147f081b).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2c7910f183a6e8",
+   "title": "רווח להתבונן",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "email",
+   "source_id": "hamaggid-1a2c7910f183a6e8",
+   "pages": 2,
+   "size_bytes": 745278,
+   "sha256": "cb45e785977a88854fd696883e414e865800a5dad22d5e4bbd71c1cf37e8e918",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A8%D7%95%D7%95%D7%97%20%D7%9C%D7%94%D7%AA%D7%91%D7%95%D7%A0%D7%9F%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2c7910f183a6e8-9602577eca%29.pdf",
+   "title_status": "unverified",
+   "title_source": "רווח להתבונן",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c7910f183a6e8-9602577eca.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c7910f183a6e8-9602577eca.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-30T17:33:54+02:00",
+   "file": "archive/5787/שמות/רווח להתבונן - שמות תשפ״ז (email-hamaggid-1a2c7910f183a6e8-9602577eca).pdf"
   },
   {
    "id": "gilyoines-169829",
