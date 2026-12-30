@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T19:02:30+00:00",
+ "generated_at": "2026-12-30T20:38:15+00:00",
  "source": "alonimail-muse-catalog",
  "channel": {
   "name": "עלונימייל | Alonimail",
@@ -8,9 +8,9 @@
   "url": "https://www.youtube.com/channel/UCHeAxJacbDyieXvrPhordDw/"
  },
  "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
- "count": 16,
+ "count": 17,
  "current_week_key": "shemot-5787",
- "current_week_count": 16,
+ "current_week_count": 17,
  "facets": {
   "rabbis": [
    "הרב אברהם ברוך",
@@ -22,6 +22,7 @@
    "הרב זמיר כהן",
    "הרב יגאל כהן",
    "הרב יהודה עמית",
+   "הרב יוסף יצחק ג'ייקובסון",
    "הרב יצחק יוסף",
    "הרב מאיר אבוחצירא",
    "הרב מאיר אליהו",
@@ -40,7 +41,7 @@
   "weeks": [
    {
     "week_key": "shemot-5787",
-    "count": 16,
+    "count": 17,
     "url": "https://alonimail.github.io/alonimail-dashboard/lessons/shemot-5787.json"
    }
   ]
@@ -111,10 +112,10 @@
     "faith and trust",
     "Parashat Shemot 2027"
    ],
-   "views": 101,
+   "views": 106,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 1
   },
@@ -185,7 +186,7 @@
    "views": 114,
    "likes": 3,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 2
   },
@@ -231,7 +232,7 @@
    "views": 19,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 5
   },
@@ -281,7 +282,7 @@
    "views": 15,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 6
   },
@@ -340,7 +341,7 @@
    "views": 60,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 3
   },
@@ -383,7 +384,7 @@
    "views": 33,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 4
   },
@@ -441,7 +442,7 @@
    "views": 26,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 7
   },
@@ -493,7 +494,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 8
   },
@@ -550,10 +551,10 @@
     "יהדות",
     "עלונימייל"
    ],
-   "views": 21,
+   "views": 22,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 19
   },
@@ -607,7 +608,7 @@
    "views": 12,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 13
   },
@@ -659,7 +660,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 11
   },
@@ -690,7 +691,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 12
   },
@@ -721,7 +722,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 15
   },
@@ -749,10 +750,10 @@
    "chapters": [],
    "hashtags": [],
    "tags": [],
-   "views": 1,
+   "views": 3,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 14
   },
@@ -805,7 +806,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 16
   },
@@ -852,12 +853,63 @@
     "עלונימייל",
     "קו ההלכה הספרדי"
    ],
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
+   "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
+   "sort_order": 10
+  },
+  {
+   "id": "FpNRO2vd4y0",
+   "video_id": "FpNRO2vd4y0",
+   "title": "הנס לא היה ביד - הוא היה בהחלטה ✋ הרב יוסף יצחק ג'ייקובסון • פרשת שמות תשפ״ז (2027) | עלונימייל",
+   "rabbi": "הרב יוסף יצחק ג'ייקובסון",
+   "parasha": "שמות",
+   "year_hebrew": "תשפ״ז",
+   "year_civil": 2027,
+   "week_key": "shemot-5787",
+   "status": "public",
+   "premiere_at": "2026-12-30T23:00:00+02:00",
+   "published_date": "2026-12-30",
+   "source_published_at": "2026-12-30T19:17:54+00:00",
+   "duration_seconds": 3310,
+   "description_short": "בשיעור זה הרב יוסף יצחק ג'ייקובסון חוזר לרגע שבו בת פרעה עמדה על שפת היאור, ראתה תיבה עם תינוק יהודי, והושיטה יד אל מה שנראה לגמרי מחוץ להישג ידה. להציל אותו פירושו היה למרוד באביה ולסכן את חייה, והמשרתות הזהירו אותה - ובכל זאת היא העיזה. כי האחריות שלנו היא לא להצליח, האחריות שלנו היא להושיט יד.",
+   "thumbnail_url": "https://i.ytimg.com/vi/FpNRO2vd4y0/maxresdefault.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/FpNRO2vd4y0/hqdefault.jpg",
+   "watch_url": "https://www.youtube.com/watch?v=FpNRO2vd4y0",
+   "embed_url": "https://www.youtube.com/embed/FpNRO2vd4y0",
+   "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/yosef-yitzchak-jacobson-shemot-5787.pdf",
+   "source_credit": "הרב יוסף יצחק ג׳ייקובסון",
+   "chapters": [],
+   "hashtags": [
+    "#הרב_יוסף_יצחק_גייקובסון",
+    "#פרשת_שמות",
+    "#שיעורי_תורה",
+    "#בת_פרעה",
+    "#אמונה",
+    "#פרשת_השבוע",
+    "#עלונימייל"
+   ],
+   "tags": [
+    "פרשת שמות",
+    "הרב יוסף יצחק ג'ייקובסון",
+    "ג'ייקובסון",
+    "בת פרעה",
+    "בתיה בת פרעה",
+    "משה רבנו",
+    "אמונה",
+    "חיזוק",
+    "שיעור תורה",
+    "עלונימייל",
+    "פרשת שמות תשפ״ז"
+   ],
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T19:02:13+00:00",
+   "stats_updated_at": "2026-12-30T20:37:44+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
-   "sort_order": 10
+   "sort_order": 9
   }
  ]
 }
