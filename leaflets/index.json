@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T09:32:57+02:00",
+ "generated_at": "2026-12-30T09:45:18+02:00",
  "count": 933,
  "catalog_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/catalog.json",
  "parashot": [
@@ -16,10 +16,10 @@
     "gilyoines": 273,
     "tashma": 116,
     "alonolam": 119,
-    "ladaat": 265,
+    "ladaat": 262,
     "yiddishevinkel": 58,
     "shimonyosef": 25,
-    "email": 57,
+    "email": 60,
     "telegram": 20
    },
    "languages": {
@@ -37,10 +37,10 @@
   "gilyoines": 273,
   "tashma": 116,
   "alonolam": 119,
-  "ladaat": 265,
+  "ladaat": 262,
   "yiddishevinkel": 58,
   "shimonyosef": 25,
-  "email": 57,
+  "email": 60,
   "telegram": 20
  },
  "languages": {
