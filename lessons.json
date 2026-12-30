@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T21:40:12+00:00",
+ "generated_at": "2026-12-30T22:35:29+00:00",
  "source": "alonimail-muse-catalog",
  "channel": {
   "name": "עלונימייל | Alonimail",
@@ -8,9 +8,9 @@
   "url": "https://www.youtube.com/channel/UCHeAxJacbDyieXvrPhordDw/"
  },
  "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
- "count": 18,
+ "count": 19,
  "current_week_key": "shemot-5787",
- "current_week_count": 18,
+ "current_week_count": 19,
  "facets": {
   "rabbis": [
    "הרב אברהם ברוך",
@@ -18,6 +18,7 @@
    "הרב אלימלך בידרמן",
    "הרב אשר וייס",
    "הרב בניהו שמואלי",
+   "הרב גואל אלקריף",
    "הרב דוד יוסף",
    "הרב זמיר כהן",
    "הרב יגאל כהן",
@@ -42,7 +43,7 @@
   "weeks": [
    {
     "week_key": "shemot-5787",
-    "count": 18,
+    "count": 19,
     "url": "https://alonimail.github.io/alonimail-dashboard/lessons/shemot-5787.json"
    }
   ]
@@ -113,10 +114,10 @@
     "faith and trust",
     "Parashat Shemot 2027"
    ],
-   "views": 106,
+   "views": 110,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 1
   },
@@ -187,7 +188,7 @@
    "views": 118,
    "likes": 5,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 2
   },
@@ -233,7 +234,7 @@
    "views": 19,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 5
   },
@@ -283,7 +284,7 @@
    "views": 16,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 6
   },
@@ -342,7 +343,7 @@
    "views": 62,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 3
   },
@@ -385,7 +386,7 @@
    "views": 33,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 4
   },
@@ -443,7 +444,7 @@
    "views": 26,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 7
   },
@@ -495,7 +496,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 8
   },
@@ -555,7 +556,7 @@
    "views": 22,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 19
   },
@@ -609,7 +610,7 @@
    "views": 16,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 13
   },
@@ -661,7 +662,7 @@
    "views": 7,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 11
   },
@@ -692,7 +693,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 12
   },
@@ -723,7 +724,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 15
   },
@@ -751,10 +752,10 @@
    "chapters": [],
    "hashtags": [],
    "tags": [],
-   "views": 3,
+   "views": 4,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 14
   },
@@ -807,7 +808,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 16
   },
@@ -854,10 +855,10 @@
     "עלונימייל",
     "קו ההלכה הספרדי"
    ],
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 10
   },
@@ -905,10 +906,10 @@
     "עלונימייל",
     "פרשת שמות תשפ״ז"
    ],
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 9
   },
@@ -959,9 +960,59 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-30T21:39:07+00:00",
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 21
+  },
+  {
+   "id": "c59QVcaTaRI",
+   "video_id": "c59QVcaTaRI",
+   "title": "הדיילת פרצה בבכי - מה היא ביקשה בליל שבת? 📖 הרב גואל אלקריף • פרשת שמות תשפ״ז (2027) | עלונימייל",
+   "rabbi": "הרב גואל אלקריף",
+   "parasha": "שמות",
+   "year_hebrew": "תשפ״ז",
+   "year_civil": 2027,
+   "week_key": "shemot-5787",
+   "status": "private",
+   "premiere_at": "2026-12-31T10:00:00+02:00",
+   "published_date": "2026-12-31",
+   "source_published_at": "2026-12-30T21:20:04+00:00",
+   "duration_seconds": 2248,
+   "description_short": "בשיעור זה הרב גואל אלקריף פותח את פרשת שמות מהפסוק ראה ראיתי את עוני עמי: גם כשהצעקה היא רק מהמכות, גם כשהאדם הוא סנה וקוץ בלי פרח, הקדוש ברוך הוא נמצא איתו ושומע אותו. דיילת בנמל התעופה בוכה בגלל ספר תהילים אחד, תרופה שלא ניתנה הצילה חיים במרוקו, ומרים עומדת מרחוק ומצטערת עם משה - וזוכה לבאר מים לארבעים שנה. ובסוף: הא…",
+   "thumbnail_url": "https://i.ytimg.com/vi/c59QVcaTaRI/maxresdefault.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/c59QVcaTaRI/hqdefault.jpg",
+   "watch_url": "https://www.youtube.com/watch?v=c59QVcaTaRI",
+   "embed_url": "https://www.youtube.com/embed/c59QVcaTaRI",
+   "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/goel-elkarif-shemot-5787.pdf",
+   "source_credit": "קו ההלכה הספרדי",
+   "chapters": [],
+   "hashtags": [
+    "#הרב_גואל_אלקריף",
+    "#פרשת_שמות",
+    "#שיעורי_תורה",
+    "#תהילים",
+    "#הסנה_הבוער",
+    "#פרשת_השבוע",
+    "#עלונימייל"
+   ],
+   "tags": [
+    "הרב גואל אלקריף",
+    "גואל אלקריף",
+    "פרשת שמות",
+    "פרשת שמות תשפז",
+    "שיעורי תורה",
+    "תהילים",
+    "הסנה הבוער",
+    "פרשת השבוע",
+    "עלונימייל",
+    "Rabbi Goel Elkarif"
+   ],
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "stats_updated_at": "2026-12-30T22:34:54+00:00",
+   "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
+   "sort_order": 22
   }
  ]
 }
