@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T13:49:58+02:00",
+ "generated_at": "2026-12-30T13:58:40+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 983,
+ "count": 984,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -9391,6 +9391,29 @@
    "source_url": "https://gilyoines.com/gilyon/160360-hashgacha-pratis",
    "first_seen": "2026-12-29T02:16:59+02:00",
    "file": "archive/5787/שמות/השגחה פרטית · Hashgacha Pratis - שמות תשפ״ז (gilyoines-160360-b6c85fc8bf).pdf"
+  },
+  {
+   "id": "email-1a2c6cc12ecd55f2",
+   "title": "השיעור השבועי",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "1a2c6cc12ecd55f2",
+   "pages": 4,
+   "size_bytes": 617817,
+   "sha256": "c017f8c4f5f13bad76bdfac4a3cfbde19165d1fd5eac7d2faec35d537fe07a50",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%94%D7%A9%D7%99%D7%A2%D7%95%D7%A8%20%D7%94%D7%A9%D7%91%D7%95%D7%A2%D7%99%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-1a2c6cc12ecd55f2-ccbc41d20f%29.pdf",
+   "title_status": "unverified",
+   "title_source": "השיעור השבועי",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2c6cc12ecd55f2-ccbc41d20f.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2c6cc12ecd55f2-ccbc41d20f.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-30T13:58:15+02:00",
+   "file": "archive/5787/שמות/השיעור השבועי - שמות תשפ״ז (email-1a2c6cc12ecd55f2-ccbc41d20f).pdf"
   },
   {
    "id": "ladaat-30277",
