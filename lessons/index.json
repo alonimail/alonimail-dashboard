@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T13:05:43+00:00",
- "count": 15,
+ "generated_at": "2026-12-30T18:59:23+00:00",
+ "count": 16,
  "current_week_key": "shemot-5787",
  "catalog_url": "https://alonimail.github.io/alonimail-dashboard/lessons.json",
  "weeks": [
   {
    "week_key": "shemot-5787",
-   "count": 15,
+   "count": 16,
    "url": "https://alonimail.github.io/alonimail-dashboard/lessons/shemot-5787.json"
   }
  ],
