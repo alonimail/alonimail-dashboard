@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T18:21:00+02:00",
+ "generated_at": "2026-12-30T18:33:09+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1093,
+ "count": 1094,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -15739,6 +15739,29 @@
    "source_url": "https://gilyoines.com/gilyon/162620-mitaamei-toras-chaim",
    "first_seen": "2026-12-29T02:18:15+02:00",
    "file": "archive/5787/שמות/מטעמי תורת חיים · Mita'amei Toras Chaim - שמות תשפ״ז (gilyoines-162620-7d79bc00d5).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2c7bd70d5d9d7d",
+   "title": "מי באר",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "hamaggid-1a2c7bd70d5d9d7d",
+   "pages": 2,
+   "size_bytes": 455547,
+   "sha256": "0dd9407f49a65ceb14d1742eeb6daa975da94cfbcd77e54668c69fc42f45bee4",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9E%D7%99%20%D7%91%D7%90%D7%A8%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2c7bd70d5d9d7d-9c02f97719%29.pdf",
+   "title_status": "unverified",
+   "title_source": "מי באר",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c7bd70d5d9d7d-9c02f97719.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c7bd70d5d9d7d-9c02f97719.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-30T18:32:58+02:00",
+   "file": "archive/5787/שמות/מי באר - שמות תשפ״ז (email-hamaggid-1a2c7bd70d5d9d7d-9c02f97719).pdf"
   },
   {
    "id": "telegram-alonim_le_shabat:11462",
