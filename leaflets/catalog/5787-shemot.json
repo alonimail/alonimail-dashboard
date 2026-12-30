@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T06:18:45+02:00",
+ "generated_at": "2026-12-30T06:49:18+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 878,
+ "count": 879,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -19281,6 +19281,29 @@
    "source_url": "https://gilyoines.com/gilyon/162925-torha-shebechtav",
    "first_seen": "2026-12-29T02:18:47+02:00",
    "file": "archive/5787/שמות/תורה שבכתב · Torha Shebechtav - שמות תשפ״ז (gilyoines-162925-2898bb7f3e).pdf"
+  },
+  {
+   "id": "ladaat-30479",
+   "title": "תורה תבלין",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "ladaat",
+   "source_id": "30479",
+   "pages": 2,
+   "size_bytes": 1115467,
+   "sha256": "c74e9bab461de9c19d90163582ef44623aff16724c33bd8cbe24fca2aeea5800",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%AA%D7%95%D7%A8%D7%94%20%D7%AA%D7%91%D7%9C%D7%99%D7%9F%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28ladaat-30479-d7e819885a%29.pdf",
+   "title_status": "unverified",
+   "title_source": "תורה תבלין",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30479-d7e819885a.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/ladaat-30479-d7e819885a.jpg",
+   "source_url": "https://ladaat.co/gilyonot/view/30479",
+   "first_seen": "2026-12-30T06:47:04+02:00",
+   "file": "archive/5787/שמות/תורה תבלין - שמות תשפ״ז (ladaat-30479-d7e819885a).pdf"
   },
   {
    "id": "ladaat-30416",
