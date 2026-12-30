@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T16:09:18+02:00",
+ "generated_at": "2026-12-30T16:15:16+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1025,
+ "count": 1026,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -20500,6 +20500,29 @@
    "source_url": "https://gilyoines.com/gilyon/163387-ketaim-misefer-ohr-hachaim",
    "first_seen": "2026-12-29T21:47:20+02:00",
    "file": "archive/5787/שמות/קטעים מספר אור החיים · Ketaim MiSefer Ohr Hachaim - שמות תשפ״ז (gilyoines-163387-aafd196113).pdf"
+  },
+  {
+   "id": "email-karvenu-shemot-693",
+   "title": "קרבנו לעבודתך",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "karvenu-shemot-693",
+   "pages": 4,
+   "size_bytes": 1666892,
+   "sha256": "1f098b16187956a41f34437cf1f6ad626c37b3f1c885ffbb5f6c40c5d5130874",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A7%D7%A8%D7%91%D7%A0%D7%95%20%D7%9C%D7%A2%D7%91%D7%95%D7%93%D7%AA%D7%9A%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-karvenu-shemot-693-06955d7103%29.pdf",
+   "title_status": "unverified",
+   "title_source": "קרבנו לעבודתך",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-karvenu-shemot-693-06955d7103.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-karvenu-shemot-693-06955d7103.jpg",
+   "source_url": "https://karvenu.co.il/עלונים/",
+   "first_seen": "2026-12-30T16:14:53+02:00",
+   "file": "archive/5787/שמות/קרבנו לעבודתך - שמות תשפ״ז (email-karvenu-shemot-693-06955d7103).pdf"
   },
   {
    "id": "ladaat-30419",
