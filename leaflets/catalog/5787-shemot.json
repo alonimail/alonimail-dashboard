@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T14:14:31+02:00",
+ "generated_at": "2026-12-30T14:16:18+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 984,
+ "count": 985,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -21535,6 +21535,29 @@
    "source_url": "https://gilyoines.com/gilyon/161996-shmasa-amikta",
    "first_seen": "2026-12-29T02:17:15+02:00",
    "file": "archive/5787/שמות/שמעתא עמיקתא · SHMASA AMIKTA - שמות תשפ״ז (gilyoines-161996-51c08131ea).pdf"
+  },
+  {
+   "id": "email-tehilaledavid-466-shemot-5787",
+   "title": "תהילה לדוד",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "tehilaledavid-466-shemot-5787",
+   "pages": 16,
+   "size_bytes": 8908062,
+   "sha256": "853daf9561e3579d3b30f77b50d91e841d048b836634a2e308ff58a34022fb67",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%AA%D7%94%D7%99%D7%9C%D7%94%20%D7%9C%D7%93%D7%95%D7%93%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-tehilaledavid-466-shemot-5787-f74d8f92e4%29.pdf",
+   "title_status": "unverified",
+   "title_source": "תהילה לדוד",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-tehilaledavid-466-shemot-5787-f74d8f92e4.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-tehilaledavid-466-shemot-5787-f74d8f92e4.jpg",
+   "source_url": "https://www.tehilaledavid.co.il",
+   "first_seen": "2026-12-30T14:15:46+02:00",
+   "file": "archive/5787/שמות/תהילה לדוד - שמות תשפ״ז (email-tehilaledavid-466-shemot-5787-f74d8f92e4).pdf"
   },
   {
    "id": "ladaat-30379",
