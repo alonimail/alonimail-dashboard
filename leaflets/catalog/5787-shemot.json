@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T16:22:33+02:00",
+ "generated_at": "2026-12-30T16:33:57+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1038,
+ "count": 1039,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -13508,6 +13508,29 @@
    "source_url": "https://yiddishevinkel.com/archives/weekly_newsletters/%d7%9c%d7%a9%d7%94%d7%a7-%d7%a9%d7%91%d7%aa-%d7%98%d7%99%d7%a9-%d7%9e%d7%a2%d7%a9%d7%94-5",
    "first_seen": "2026-12-28T02:13:57+02:00",
    "file": "archive/5787/שמות/לשה’ק – שבת טיש מעשה - שמות תשפ״ז (yiddishevinkel-447296-e6f420ac4a).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2c7589129fcf2b",
+   "title": "לשמע אל־הרנה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "אנגלית",
+   "source": "email",
+   "source_id": "hamaggid-1a2c7589129fcf2b",
+   "pages": 4,
+   "size_bytes": 375076,
+   "sha256": "ce10e2396b233cf439f2590d48f2eaf6f423eb0ca1fb6c6537001f3531ab581a",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9C%D7%A9%D7%9E%D7%A2%20%D7%90%D7%9C%D6%BE%D7%94%D7%A8%D7%A0%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2c7589129fcf2b-0427d09460%29.pdf",
+   "title_status": "verified_visual_head",
+   "title_source": "Lishmoa El HaRina",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c7589129fcf2b-0427d09460.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c7589129fcf2b-0427d09460.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-30T16:33:34+02:00",
+   "file": "archive/5787/שמות/לשמע אל־הרנה - שמות תשפ״ז (email-hamaggid-1a2c7589129fcf2b-0427d09460).pdf"
   },
   {
    "id": "tashma-106656",
