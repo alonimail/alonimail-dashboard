@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-30T14:58:45+02:00",
+ "generated_at": "2026-12-30T15:15:58+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1011,
+ "count": 1012,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -18959,6 +18959,29 @@
    "source_url": "",
    "first_seen": "2026-12-30T08:13:22+02:00",
    "file": "archive/5787/שמות/פנינים ופרפראות נבחרים לפרשת השבוע - גליון מורחב - שמות תשפ״ז (email-pninim16-2026-12-30-shemot-expanded-50a7f2f347).pdf"
+  },
+  {
+   "id": "email-1a2c70eb95cae2ba",
+   "title": "פסקים והלכות",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "1a2c70eb95cae2ba",
+   "pages": 4,
+   "size_bytes": 601714,
+   "sha256": "4f1348d3ce77bfd82d660019605904f1ba566facdc412cd3f7387b7ac8ad661c",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A4%D7%A1%D7%A7%D7%99%D7%9D%20%D7%95%D7%94%D7%9C%D7%9B%D7%95%D7%AA%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-1a2c70eb95cae2ba-773aa87d51%29.pdf",
+   "title_status": "verified",
+   "title_source": "פסקים והלכות גיליון 192",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2c70eb95cae2ba-773aa87d51.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2c70eb95cae2ba-773aa87d51.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-30T15:15:50+02:00",
+   "file": "archive/5787/שמות/פסקים והלכות - שמות תשפ״ז (email-1a2c70eb95cae2ba-773aa87d51).pdf"
   },
   {
    "id": "ladaat-30199",
