@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T03:48:33+02:00",
+ "generated_at": "2026-12-31T04:13:42+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1277,
+ "count": 1278,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -12496,6 +12496,29 @@
    "source_url": "https://gilyoines.com/gilyon/163132-hashiur-hashvuey-harav-yitzchok-yosef",
    "first_seen": "2026-12-30T14:48:00+02:00",
    "file": "archive/5787/שמות/השיעור השבועי - הרב יצחק יוסף · Hashiur Hashvu'ey - Harav Yitzchok Yosef - שמות תשפ״ז (gilyoines-163132-ffdd4cfd15).pdf"
+  },
+  {
+   "id": "email-1a2c9d35db5ec2bc",
+   "title": "השתדלות ובטחון",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "1a2c9d35db5ec2bc",
+   "pages": 2,
+   "size_bytes": 516727,
+   "sha256": "bd2dc2eb08b6ac7da1b2f276b07b90c4ad71b05ffea4116b36d4170fc890b343",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%94%D7%A9%D7%AA%D7%93%D7%9C%D7%95%D7%AA%20%D7%95%D7%91%D7%98%D7%97%D7%95%D7%9F%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-1a2c9d35db5ec2bc-a7e530ec9c%29.pdf",
+   "title_status": "corrected",
+   "title_source": "תורת הבטחון",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2c9d35db5ec2bc-a7e530ec9c.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2c9d35db5ec2bc-a7e530ec9c.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T04:13:26+02:00",
+   "file": "archive/5787/שמות/השתדלות ובטחון - שמות תשפ״ז (email-1a2c9d35db5ec2bc-a7e530ec9c).pdf"
   },
   {
    "id": "ladaat-30277",
