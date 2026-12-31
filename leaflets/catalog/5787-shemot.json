@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T09:24:57+02:00",
+ "generated_at": "2026-12-31T09:34:29+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1380,
+ "count": 1381,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -9506,6 +9506,29 @@
    "source_url": "https://tashma.co.il/gilyonot/new",
    "first_seen": "2026-12-30T22:47:16+02:00",
    "file": "archive/5787/שמות/גליון שמות - שמות תשפ״ז (tashma-106905-9f3dfbc4f7).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2caf5a892f7271",
+   "title": "גליוני בים דרך גיליון קסג",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "hamaggid-1a2caf5a892f7271",
+   "pages": 4,
+   "size_bytes": 884927,
+   "sha256": "aa8bbb189368ff13e98f3145d5c12e6783e4aae990ee2e01a5240de87615dc7f",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%92%D7%9C%D7%99%D7%95%D7%A0%D7%99%20%D7%91%D7%99%D7%9D%20%D7%93%D7%A8%D7%9A%20%D7%92%D7%99%D7%9C%D7%99%D7%95%D7%9F%20%D7%A7%D7%A1%D7%92%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2caf5a892f7271-b190130dbe%29.pdf",
+   "title_status": "unverified",
+   "title_source": "גליוני בים דרך גיליון קסג",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2caf5a892f7271-b190130dbe.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2caf5a892f7271-b190130dbe.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T09:34:22+02:00",
+   "file": "archive/5787/שמות/גליוני בים דרך גיליון קסג - שמות תשפ״ז (email-hamaggid-1a2caf5a892f7271-b190130dbe).pdf"
   },
   {
    "id": "tashma-106617",
