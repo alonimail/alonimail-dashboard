@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T08:19:39+02:00",
+ "generated_at": "2026-12-31T08:34:16+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1314,
+ "count": 1315,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -14313,6 +14313,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30221",
    "first_seen": "2026-12-26T23:27:54+02:00",
    "file": "archive/5787/שמות/חזק ואמץ - העצמה אישית - שמות תשפ״ז (ladaat-30221).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2cacb61dbb2a03",
+   "title": "חידודים לשולחן שבת גיליון 252",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "hamaggid-1a2cacb61dbb2a03",
+   "pages": 2,
+   "size_bytes": 3023872,
+   "sha256": "57315137887d4ebf4f76c0ef781f4f4b0a748e3aaeb625401ed23fcfd430e972",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%97%D7%99%D7%93%D7%95%D7%93%D7%99%D7%9D%20%D7%9C%D7%A9%D7%95%D7%9C%D7%97%D7%9F%20%D7%A9%D7%91%D7%AA%20%D7%92%D7%99%D7%9C%D7%99%D7%95%D7%9F%20252%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2cacb61dbb2a03-47ce22332a%29.pdf",
+   "title_status": "verified",
+   "title_source": "חידודים לשולחן שבת גיליון 252",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2cacb61dbb2a03-47ce22332a.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2cacb61dbb2a03-47ce22332a.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T08:33:58+02:00",
+   "file": "archive/5787/שמות/חידודים לשולחן שבת גיליון 252 - שמות תשפ״ז (email-hamaggid-1a2cacb61dbb2a03-47ce22332a).pdf"
   },
   {
    "id": "ladaat-30592",
