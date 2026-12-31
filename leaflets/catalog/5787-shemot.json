@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T02:18:49+02:00",
+ "generated_at": "2026-12-31T02:33:06+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
@@ -9393,7 +9393,7 @@
    "file": "archive/5787/שמות/דברי תורה לפרשת השבוע חוץ לארץ · Divrei Torah L'parshas Hashavua Chutz Laaretz - שמות תשפ״ז (gilyoines-163340-98af8c0d8e).pdf"
   },
   {
-   "id": "yiddishevinkel-447938",
+   "id": "email-hamaggid-1a2c9761de552ca3",
    "title": "דברי תורה קארלסבורג",
    "parasha": "שמות",
    "parasha_slug": "shemot",
@@ -9401,19 +9401,19 @@
    "year": "תשפ״ז",
    "year_num": 5787,
    "language": "עברית",
-   "source": "yiddishevinkel",
-   "source_id": "447938",
+   "source": "email",
+   "source_id": "hamaggid-1a2c9761de552ca3",
    "pages": 4,
    "size_bytes": 3250162,
    "sha256": "c93df54880416bcdc0a7dbc4746e6db786a88054ab933c19617c228beba1a39a",
-   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%93%D7%91%D7%A8%D7%99%20%D7%AA%D7%95%D7%A8%D7%94%20%D7%A7%D7%90%D7%A8%D7%9C%D7%A1%D7%91%D7%95%D7%A8%D7%92%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28yiddishevinkel-447938-e68d5d4747%29.pdf",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%93%D7%91%D7%A8%D7%99%20%D7%AA%D7%95%D7%A8%D7%94%20%D7%A7%D7%90%D7%A8%D7%9C%D7%A1%D7%91%D7%95%D7%A8%D7%92%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2c9761de552ca3-3ce030a563%29.pdf",
    "title_status": "unverified",
    "title_source": "דברי תורה קארלסבורג",
-   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/yiddishevinkel-447938-e68d5d4747.jpg",
-   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/yiddishevinkel-447938-e68d5d4747.jpg",
-   "source_url": "https://yiddishevinkel.com/archives/weekly_newsletters/%d7%93%d7%91%d7%a8%d7%99-%d7%aa%d7%95%d7%a8%d7%94-%d7%a7%d7%90%d7%a8%d7%9c%d7%a1%d7%91%d7%95%d7%a8%d7%92-7",
-   "first_seen": "2026-12-31T01:47:26+02:00",
-   "file": "archive/5787/שמות/דברי תורה קארלסבורג - שמות תשפ״ז (yiddishevinkel-447938-e68d5d4747).pdf"
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c9761de552ca3-3ce030a563.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2c9761de552ca3-3ce030a563.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T02:32:53+02:00",
+   "file": "archive/5787/שמות/דברי תורה קארלסבורג - שמות תשפ״ז (email-hamaggid-1a2c9761de552ca3-3ce030a563).pdf"
   },
   {
    "id": "ladaat-30248",
