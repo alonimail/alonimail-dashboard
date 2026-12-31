@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T12:01:50+00:00",
+ "generated_at": "2026-12-31T12:18:41+00:00",
  "source": "alonimail-muse-catalog",
  "channel": {
   "name": "עלונימייל | Alonimail",
@@ -8,13 +8,14 @@
   "url": "https://www.youtube.com/channel/UCHeAxJacbDyieXvrPhordDw/"
  },
  "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
- "count": 19,
+ "count": 20,
  "current_week_key": "shemot-5787",
- "current_week_count": 19,
+ "current_week_count": 20,
  "facets": {
   "rabbis": [
    "הרב אברהם ברוך",
    "הרב אהרן לוי",
+   "הרב אייל אונגר",
    "הרב אלימלך בידרמן",
    "הרב אשר וייס",
    "הרב בניהו שמואלי",
@@ -43,7 +44,7 @@
   "weeks": [
    {
     "week_key": "shemot-5787",
-    "count": 19,
+    "count": 20,
     "url": "https://alonimail.github.io/alonimail-dashboard/lessons/shemot-5787.json"
    }
   ]
@@ -114,10 +115,10 @@
     "faith and trust",
     "Parashat Shemot 2027"
    ],
-   "views": 117,
+   "views": 124,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 1
   },
@@ -185,10 +186,10 @@
     "Hidabroot",
     "Parashat Shemot 2027"
    ],
-   "views": 137,
+   "views": 138,
    "likes": 4,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 2
   },
@@ -234,7 +235,7 @@
    "views": 24,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 5
   },
@@ -284,7 +285,7 @@
    "views": 16,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 6
   },
@@ -343,7 +344,7 @@
    "views": 70,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 3
   },
@@ -386,7 +387,7 @@
    "views": 33,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 4
   },
@@ -444,7 +445,7 @@
    "views": 26,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 7
   },
@@ -496,7 +497,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 8
   },
@@ -556,7 +557,7 @@
    "views": 24,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 19
   },
@@ -610,7 +611,7 @@
    "views": 19,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 13
   },
@@ -662,7 +663,7 @@
    "views": 9,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 11
   },
@@ -693,7 +694,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 12
   },
@@ -724,7 +725,7 @@
    "views": 7,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 14
   },
@@ -774,7 +775,7 @@
    "views": 7,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 10
   },
@@ -825,7 +826,7 @@
    "views": 20,
    "likes": 2,
    "comments": 1,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 9
   },
@@ -876,7 +877,7 @@
    "views": 3,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 21
   },
@@ -926,10 +927,10 @@
     "עלונימייל",
     "Rabbi Aharon Levi"
    ],
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 16
   },
@@ -979,7 +980,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 22
   },
@@ -1022,9 +1023,69 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2026-12-31T12:00:55+00:00",
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 15
+  },
+  {
+   "id": "9igSIBLbKeU",
+   "video_id": "9igSIBLbKeU",
+   "title": "למה אנשים חזקים חיים בחרדה? הסוד בתיבת משה 🌊 הרב אייל אונגר • פרשת שמות תשפ״ז (2027) | עלונימייל",
+   "rabbi": "הרב אייל אונגר",
+   "parasha": "שמות",
+   "year_hebrew": "תשפ״ז",
+   "year_civil": 2027,
+   "week_key": "shemot-5787",
+   "status": "private",
+   "premiere_at": "2026-12-31T15:00:00+02:00",
+   "published_date": "2026-12-31",
+   "source_published_at": "2026-12-31T10:17:17+00:00",
+   "duration_seconds": 2906,
+   "description_short": "בשיעור זה הרב אייל אונגר פותח את פרשת שמות מהלב: למה דווקא האנשים המוכשרים, החרוצים והמצליחים ביותר מתקשים עם חרדות וחוסר אונים? כי מי שמאמין שהכול תלוי בו, נושא את העולם על הכתפיים. ומשם אל תיבת משה: יוכבד מניחה את התיבה על שפת היאור ולא בתוכו, בת פרעה יורדת לרחוץ מגילולי בית אביה, והיאור - מקור הכוח של מצרים - מתבטל.…",
+   "thumbnail_url": "https://i.ytimg.com/vi/9igSIBLbKeU/maxresdefault.jpg",
+   "thumbnail_fallback_url": "https://i.ytimg.com/vi/9igSIBLbKeU/hqdefault.jpg",
+   "watch_url": "https://www.youtube.com/watch?v=9igSIBLbKeU",
+   "embed_url": "https://www.youtube.com/embed/9igSIBLbKeU",
+   "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/eyal-unger-shemot-5787.pdf",
+   "source_credit": "הרב אייל אונגר",
+   "chapters": [],
+   "hashtags": [
+    "#הרב_אייל_אונגר",
+    "#פרשת_שמות",
+    "#שיעורי_תורה",
+    "#אשליית_השליטה",
+    "#חרדה",
+    "#פרשת_השבוע",
+    "#עלונימייל"
+   ],
+   "tags": [
+    "הרב אייל אונגר",
+    "אייל אונגר",
+    "פרשת שמות",
+    "פרשת שמות תשפ״ז",
+    "הרב אייל אונגר פרשת שמות",
+    "שיעור לפרשת שמות",
+    "אשליית השליטה",
+    "תיבת משה",
+    "היאור",
+    "חרדה",
+    "דיכאון",
+    "כוחי ועוצם ידי",
+    "אמונה",
+    "ביטחון",
+    "שיעורי תורה",
+    "שיעור שבועי",
+    "פרשת השבוע",
+    "יהדות",
+    "חיזוק",
+    "עלונימייל"
+   ],
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "stats_updated_at": "2026-12-31T12:18:35+00:00",
+   "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
+   "sort_order": 20
   }
  ]
 }
