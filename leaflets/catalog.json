@@ -1,10 +1,10 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T21:22:05+02:00",
- "generated": "2026-12-31T21:22:05+02:00",
+ "generated_at": "2026-12-31T21:34:03+02:00",
+ "generated": "2026-12-31T21:34:03+02:00",
  "parasha": "שמות",
  "year": "תשפ״ז",
- "count": 1667,
+ "count": 1668,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -16680,6 +16680,29 @@
    "source_url": "https://gilyoines.com/gilyon/163022-vortim-lparshas-hashavua-printable",
    "first_seen": "2026-12-30T17:17:33+02:00",
    "file": "archive/5787/שמות/ווארטים לפרשת השבוע - להדפסה · Vortim L'Parshas Hashavua - Printable - שמות תשפ״ז (gilyoines-163022-6a8768f13d).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2cd7eb79f50521-1",
+   "title": "וזאת ליהודה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "hamaggid-1a2cd7eb79f50521-1",
+   "pages": 3,
+   "size_bytes": 4450787,
+   "sha256": "474cc10a6886a909dd17bba9337b951a73d6cbfff729371989542fd0fbdaf857",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%95%D7%96%D7%90%D7%AA%20%D7%9C%D7%99%D7%94%D7%95%D7%93%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2cd7eb79f50521-1-fc0655fae0%29.pdf",
+   "title_status": "unverified",
+   "title_source": "וזאת ליהודה",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2cd7eb79f50521-1-fc0655fae0.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2cd7eb79f50521-1-fc0655fae0.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T21:33:53+02:00",
+   "file": "archive/5787/שמות/וזאת ליהודה - שמות תשפ״ז (email-hamaggid-1a2cd7eb79f50521-1-fc0655fae0).pdf"
   },
   {
    "id": "ladaat-30223",
