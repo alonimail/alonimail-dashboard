@@ -1,10 +1,10 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T17:52:16+02:00",
- "generated": "2026-12-31T17:52:16+02:00",
+ "generated_at": "2026-12-31T17:59:00+02:00",
+ "generated": "2026-12-31T17:59:00+02:00",
  "parasha": "שמות",
  "year": "תשפ״ז",
- "count": 1584,
+ "count": 1585,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -15829,6 +15829,29 @@
    "source_url": "https://gilyoines.com/gilyon/162085-ibuchartu-bachaim",
    "first_seen": "2026-12-29T02:17:19+02:00",
    "file": "archive/5787/שמות/ובחרת בחיים · Ibuchartu Bachaim - שמות תשפ״ז (gilyoines-162085-a4b77d898e).pdf"
+  },
+  {
+   "id": "email-1a2ccc676643f34b",
+   "title": "ובלכתך",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "1a2ccc676643f34b",
+   "pages": 4,
+   "size_bytes": 1174557,
+   "sha256": "cf0e89617c0ed186f88184cf4c7d74931b08461b851759b7ae634177bdea8b6e",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%95%D7%91%D7%9C%D7%9B%D7%AA%D7%9A%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-1a2ccc676643f34b-6ac7b6c894%29.pdf",
+   "title_status": "verified",
+   "title_source": "ובלכתך",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2ccc676643f34b-6ac7b6c894.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2ccc676643f34b-6ac7b6c894.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T17:58:44+02:00",
+   "file": "archive/5787/שמות/ובלכתך - שמות תשפ״ז (email-1a2ccc676643f34b-6ac7b6c894).pdf"
   },
   {
    "id": "yiddishevinkel-448003",
