@@ -1,10 +1,10 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T17:43:50+02:00",
- "generated": "2026-12-31T17:43:50+02:00",
+ "generated_at": "2026-12-31T17:52:16+02:00",
+ "generated": "2026-12-31T17:52:16+02:00",
  "parasha": "שמות",
  "year": "תשפ״ז",
- "count": 1583,
+ "count": 1584,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -373,6 +373,29 @@
    "source_url": "https://alonolam.com/%d7%a4%d7%a8%d7%a9%d7%aa-%d7%a9%d7%9e%d7%95%d7%aa-%d7%9b%d7%9c-%d7%94%d7%a2%d7%9c%d7%95%d7%a0%d7%99%d7%9d-%d7%95%d7%92%d7%9c%d7%99%d7%95%d7%a0%d7%95%d7%aa-%d7%94%d7%a9%d7%91%d7%aa-%d7%9c%d7%94%d7%95/",
    "first_seen": "2026-12-31T09:20:47+02:00",
    "file": "archive/5787/שמות/1שיחה מתיקות ז' כסליו פז - שמות תשפ״ז (alonolam-semot5_1_.pdf-e6edf4e6d6).pdf"
+  },
+  {
+   "id": "tashma-106993",
+   "title": "244שמות",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "tashma",
+   "source_id": "106993",
+   "pages": 10,
+   "size_bytes": 945357,
+   "sha256": "53121b2d85f9d6ed577b74d9703dceb10d7c472c52726e2988b5229ffba905ef",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/244%D7%A9%D7%9E%D7%95%D7%AA%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28tashma-106993-e84ca3476e%29.pdf",
+   "title_status": "unverified",
+   "title_source": "244שמות",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106993-e84ca3476e.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/tashma-106993-e84ca3476e.jpg",
+   "source_url": "https://tashma.co.il/gilyonot/new",
+   "first_seen": "2026-12-31T17:47:13+02:00",
+   "file": "archive/5787/שמות/244שמות - שמות תשפ״ז (tashma-106993-e84ca3476e).pdf"
   },
   {
    "id": "tashma-106724",
