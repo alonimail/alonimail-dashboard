@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T17:22:53+02:00",
+ "generated_at": "2026-12-31T17:33:22+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1581,
+ "count": 1582,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -24364,6 +24364,29 @@
    "source_url": "https://t.me/Alonim/54173",
    "first_seen": "2026-12-26T19:08:07+00:00",
    "file": "archive/5787/שמות/מראי מקומות לסוגיות הנלמדות - שמות תשפ״ז (telegram-Alonim_54173).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2cc8f327164660-1",
+   "title": "מראי מקומות לפרשת השבוע",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "email",
+   "source_id": "hamaggid-1a2cc8f327164660-1",
+   "pages": 83,
+   "size_bytes": 815590,
+   "sha256": "1637929acb7ba1d81e18f2927dfeedae38bf60962c28c509844781600b3db84a",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9E%D7%A8%D7%90%D7%99%20%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA%20%D7%9C%D7%A4%D7%A8%D7%A9%D7%AA%20%D7%94%D7%A9%D7%91%D7%95%D7%A2%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2cc8f327164660-1-170158a063%29.pdf",
+   "title_status": "unverified",
+   "title_source": "מראי מקומות לפרשת השבוע",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2cc8f327164660-1-170158a063.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2cc8f327164660-1-170158a063.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T17:33:17+02:00",
+   "file": "archive/5787/שמות/מראי מקומות לפרשת השבוע - שמות תשפ״ז (email-hamaggid-1a2cc8f327164660-1-170158a063).pdf"
   },
   {
    "id": "tashma-106834",
