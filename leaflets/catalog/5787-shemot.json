@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T11:49:58+02:00",
+ "generated_at": "2026-12-31T11:58:53+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1429,
+ "count": 1430,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -30597,6 +30597,29 @@
    "source_url": "https://gilyoines.com/gilyon/162977-shlaach-laachmecha",
    "first_seen": "2026-12-29T02:19:36+02:00",
    "file": "archive/5787/שמות/שלח לחמך · Shlaach Laachmecha - שמות תשפ״ז (gilyoines-162977-76b1286f68).pdf"
+  },
+  {
+   "id": "email-1a2cb7f5d8506264",
+   "title": "שלימות התורה 277",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "1a2cb7f5d8506264",
+   "pages": 2,
+   "size_bytes": 1137816,
+   "sha256": "f99c0625235d8285a3e9ca697065c0757920de0fd7fa3ce5b28801013037bb74",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A9%D7%9C%D7%99%D7%9E%D7%95%D7%AA%20%D7%94%D7%AA%D7%95%D7%A8%D7%94%20277%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-1a2cb7f5d8506264-f0ef9bee44%29.pdf",
+   "title_status": "unverified",
+   "title_source": "שלימות התורה 277",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2cb7f5d8506264-f0ef9bee44.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2cb7f5d8506264-f0ef9bee44.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T11:58:48+02:00",
+   "file": "archive/5787/שמות/שלימות התורה 277 - שמות תשפ״ז (email-1a2cb7f5d8506264-f0ef9bee44).pdf"
   },
   {
    "id": "telegram-Alonim:54266",
