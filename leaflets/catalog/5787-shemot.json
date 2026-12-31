@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T17:33:22+02:00",
+ "generated_at": "2026-12-31T17:43:50+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1582,
+ "count": 1583,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -13761,6 +13761,29 @@
    "source_url": "https://tashma.co.il/gilyonot/new",
    "first_seen": "2026-12-27T01:28:04+02:00",
    "file": "archive/5787/שמות/החיזוק היומי פרשת שמות תשפו - שמות תשפ״ז (tashma-106631).pdf"
+  },
+  {
+   "id": "email-1a2ccc4ab7ee4ac0",
+   "title": "החיים בדרך התורה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "1a2ccc4ab7ee4ac0",
+   "pages": 2,
+   "size_bytes": 2174313,
+   "sha256": "37741d8142aca30c642d73fdccfe3d4a67c8d1adc8dc9ae380a18418b070781a",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%94%D7%97%D7%99%D7%99%D7%9D%20%D7%91%D7%93%D7%A8%D7%9A%20%D7%94%D7%AA%D7%95%D7%A8%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-1a2ccc4ab7ee4ac0-739d7c2767%29.pdf",
+   "title_status": "unverified",
+   "title_source": "החיים בדרך התורה",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2ccc4ab7ee4ac0-739d7c2767.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2ccc4ab7ee4ac0-739d7c2767.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T17:43:36+02:00",
+   "file": "archive/5787/שמות/החיים בדרך התורה - שמות תשפ״ז (email-1a2ccc4ab7ee4ac0-739d7c2767).pdf"
   },
   {
    "id": "yiddishevinkel-447694",
