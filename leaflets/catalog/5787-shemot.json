@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T11:22:38+02:00",
+ "generated_at": "2026-12-31T11:32:40+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1415,
+ "count": 1416,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -7436,6 +7436,29 @@
    "source_url": "https://drive.google.com/file/d/1LRlVHk0EIBvZ0e4fzDIRguZbHWS1n6WE/view",
    "first_seen": "2026-12-31T00:29:38+02:00",
    "file": "archive/5787/שמות/בונוס 590 שמות - שמות תשפ״ז (email-shoshan-1LRlVHk0EIBvZ0e4fzDIRguZbHWS1n6WE-d2a17d47fb).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2cb6f68acb1539",
+   "title": "בטאון כנסת ישראל",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "email",
+   "source_id": "hamaggid-1a2cb6f68acb1539",
+   "pages": 4,
+   "size_bytes": 3226242,
+   "sha256": "00aacc8c91828433c1bc054742a17b30cb66b16bd49135eaeff1c81a7d826444",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%91%D7%98%D7%90%D7%95%D7%9F%20%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2cb6f68acb1539-c1ac253678%29.pdf",
+   "title_status": "unverified",
+   "title_source": "בטאון כנסת ישראל",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2cb6f68acb1539-c1ac253678.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2cb6f68acb1539-c1ac253678.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T11:32:40+02:00",
+   "file": "archive/5787/שמות/בטאון כנסת ישראל - שמות תשפ״ז (email-hamaggid-1a2cb6f68acb1539-c1ac253678).pdf"
   },
   {
    "id": "email-hamaggid-1a2c64ba26c5c242",
