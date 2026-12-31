@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T15:53:04+02:00",
+ "generated_at": "2026-12-31T16:14:26+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1534,
+ "count": 1535,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -26365,6 +26365,29 @@
    "source_url": "https://tashma.co.il/gilyonot/new",
    "first_seen": "2026-12-31T01:47:50+02:00",
    "file": "archive/5787/שמות/עברית_Hebrew - זרע שמשון המבואר פרשת שמות 355 - שמות תשפ״ז (tashma-106916-3f933ab635).pdf"
+  },
+  {
+   "id": "email-gmail-1a2cc6705d9ff6d5",
+   "title": "עוזי וזמרת י\"ה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "gmail-1a2cc6705d9ff6d5",
+   "pages": 2,
+   "size_bytes": 642319,
+   "sha256": "648a76daaa241eef210ad30f58d5548e267fb13a09b8dfb9ef4e26eaf8dbf46e",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%A2%D7%95%D7%96%D7%99%20%D7%95%D7%96%D7%9E%D7%A8%D7%AA%20%D7%99%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-gmail-1a2cc6705d9ff6d5-f681e245b1%29.pdf",
+   "title_status": "unverified",
+   "title_source": "עוזי וזמרת י\"ה",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-gmail-1a2cc6705d9ff6d5-f681e245b1.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-gmail-1a2cc6705d9ff6d5-f681e245b1.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T16:13:55+02:00",
+   "file": "archive/5787/שמות/עוזי וזמרת יה - שמות תשפ״ז (email-gmail-1a2cc6705d9ff6d5-f681e245b1).pdf"
   },
   {
    "id": "alonolam-semot1:עומק דעת 293 ויחי.pdf",
