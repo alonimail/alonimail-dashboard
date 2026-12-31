@@ -1,10 +1,10 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-31T20:22:34+02:00",
- "generated": "2026-12-31T20:22:34+02:00",
+ "generated_at": "2026-12-31T20:29:26+02:00",
+ "generated": "2026-12-31T20:29:26+02:00",
  "parasha": "שמות",
  "year": "תשפ״ז",
- "count": 1640,
+ "count": 1641,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -15829,6 +15829,29 @@
    "source_url": "https://gilyoines.com/gilyon/160360-hashgacha-pratis",
    "first_seen": "2026-12-29T02:16:59+02:00",
    "file": "archive/5787/שמות/השגחה פרטית · Hashgacha Pratis - שמות תשפ״ז (gilyoines-160360-b6c85fc8bf).pdf"
+  },
+  {
+   "id": "email-1a2cd563442237d3",
+   "title": "השיחה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "he",
+   "source": "email",
+   "source_id": "1a2cd563442237d3",
+   "pages": 4,
+   "size_bytes": 748058,
+   "sha256": "2ad25931c6d9dfd39f40ee530b673e1b60ced60d72fde4f556a361c7956bee00",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%94%D7%A9%D7%99%D7%97%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-1a2cd563442237d3-053f3efcc8%29.pdf",
+   "title_status": "unverified",
+   "title_source": "השיחה",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2cd563442237d3-053f3efcc8.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-1a2cd563442237d3-053f3efcc8.jpg",
+   "source_url": "",
+   "first_seen": "2026-12-31T20:29:02+02:00",
+   "file": "archive/5787/שמות/השיחה - שמות תשפ״ז (email-1a2cd563442237d3-053f3efcc8).pdf"
   },
   {
    "id": "email-1a2c6cc12ecd55f2",
