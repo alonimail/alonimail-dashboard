@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2027-01-01T11:23:36+02:00",
+ "generated_at": "2027-01-01T11:33:50+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1976,
+ "count": 1977,
  "items": [
   {
    "id": "email-yosef-tirer-1a2d06103bdf741a-1",
@@ -29516,6 +29516,29 @@
    "source_url": "https://gilyoines.com/gilyon/162595-maiseh-shel-parnuseh",
    "first_seen": "2026-12-30T20:18:31+02:00",
    "file": "archive/5787/שמות/מעשה של פרנסה · Maiseh Shel Parnuseh - שמות תשפ״ז (gilyoines-162595-f24fb8e088).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2d06e84f6457bc-1",
+   "title": "מפי השמועה",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "email",
+   "source_id": "hamaggid-1a2d06e84f6457bc-1",
+   "pages": 2,
+   "size_bytes": 275691,
+   "sha256": "4ae75e9b25d92172c2089aac7b0d4df7118905fa7b7af360d37cee64e5dd5759",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%9E%D7%A4%D7%99%20%D7%94%D7%A9%D7%9E%D7%95%D7%A2%D7%94%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2d06e84f6457bc-1-7edd2484f0%29.pdf",
+   "title_status": "verified",
+   "title_source": "מפי השמועה",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2d06e84f6457bc-1-7edd2484f0.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2d06e84f6457bc-1-7edd2484f0.jpg",
+   "source_url": "",
+   "first_seen": "2027-01-01T11:33:38+02:00",
+   "file": "archive/5787/שמות/מפי השמועה - שמות תשפ״ז (email-hamaggid-1a2d06e84f6457bc-1-7edd2484f0).pdf"
   },
   {
    "id": "shimonyosef-2164",
