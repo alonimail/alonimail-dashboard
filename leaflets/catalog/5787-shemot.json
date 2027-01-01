@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2027-01-01T08:23:00+02:00",
+ "generated_at": "2027-01-01T08:33:15+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1874,
+ "count": 1875,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -10702,6 +10702,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30757",
    "first_seen": "2027-01-01T00:47:10+02:00",
    "file": "archive/5787/שמות/בעלבתיש - שמות תשפ״ז (ladaat-30757-b387f7415a).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2cfd5d04282cd7-1",
+   "title": "בעמק איילון",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "email",
+   "source_id": "hamaggid-1a2cfd5d04282cd7-1",
+   "pages": 16,
+   "size_bytes": 450920,
+   "sha256": "d87d49546feb365ff0f5e94235304e35246d36428af740e2270822a96909a33a",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%91%D7%A2%D7%9E%D7%A7%20%D7%90%D7%99%D7%99%D7%9C%D7%95%D7%9F%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2cfd5d04282cd7-1-cf008fcca8%29.pdf",
+   "title_status": "unverified",
+   "title_source": "בעמק איילון",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2cfd5d04282cd7-1-cf008fcca8.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2cfd5d04282cd7-1-cf008fcca8.jpg",
+   "source_url": "",
+   "first_seen": "2027-01-01T08:32:59+02:00",
+   "file": "archive/5787/שמות/בעמק איילון - שמות תשפ״ז (email-hamaggid-1a2cfd5d04282cd7-1-cf008fcca8).pdf"
   },
   {
    "id": "tashma-106653",
