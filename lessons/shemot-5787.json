@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T18:01:35+00:00",
+ "generated_at": "2027-01-01T18:58:30+00:00",
  "week_key": "shemot-5787",
  "count": 27,
  "lessons": [
@@ -115,7 +115,7 @@
    "views": 324,
    "likes": 4,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 1
   },
@@ -265,7 +265,7 @@
    "views": 212,
    "likes": 4,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 2
   },
@@ -396,7 +396,7 @@
    "views": 26,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 5
   },
@@ -537,7 +537,7 @@
    "views": 18,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 6
   },
@@ -690,10 +690,10 @@
     "אמונה",
     "עלונימייל"
    ],
-   "views": 153,
+   "views": 163,
    "likes": 2,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 3
   },
@@ -809,7 +809,7 @@
    "views": 34,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 4
   },
@@ -940,7 +940,7 @@
    "views": 32,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 7
   },
@@ -1065,7 +1065,7 @@
    "views": 15,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 8
   },
@@ -1174,7 +1174,7 @@
    "views": 28,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 19
   },
@@ -1331,7 +1331,7 @@
    "views": 21,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 13
   },
@@ -1456,7 +1456,7 @@
    "views": 16,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 11
   },
@@ -1487,7 +1487,7 @@
    "views": 10,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 12
   },
@@ -1518,7 +1518,7 @@
    "views": 10,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 14
   },
@@ -1755,7 +1755,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 10
   },
@@ -1912,10 +1912,10 @@
     "עלונימייל",
     "פרשת שמות תשפ״ז"
    ],
-   "views": 81,
+   "views": 91,
    "likes": 2,
    "comments": 1,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 9
   },
@@ -2069,7 +2069,7 @@
    "views": 7,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 21
   },
@@ -2255,7 +2255,7 @@
    "views": 27,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 16
   },
@@ -2390,7 +2390,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 22
   },
@@ -2571,7 +2571,7 @@
    "views": 17,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 20
   },
@@ -2721,7 +2721,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 35
   },
@@ -2906,7 +2906,7 @@
    "views": 8,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 18
   },
@@ -3093,7 +3093,7 @@
    "views": 5,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 23
   },
@@ -3283,7 +3283,7 @@
    "views": 14,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 25
   },
@@ -3616,7 +3616,7 @@
    "views": 17,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 24
   },
@@ -3846,7 +3846,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 15
   },
@@ -3953,7 +3953,7 @@
    "views": 12,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 26
   },
@@ -4084,7 +4084,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T18:00:26+00:00",
+   "stats_updated_at": "2027-01-01T18:58:04+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 17
   }
