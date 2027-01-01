@@ -1,10 +1,10 @@
 {
  "schema_version": 2,
- "generated_at": "2027-01-01T13:33:18+02:00",
- "generated": "2027-01-01T13:33:18+02:00",
+ "generated_at": "2027-01-01T13:37:10+02:00",
+ "generated": "2027-01-01T13:37:10+02:00",
  "parasha": "שמות",
  "year": "תשפ״ז",
- "count": 2014,
+ "count": 2015,
  "items": [
   {
    "id": "email-yosef-tirer-1a2d06103bdf741a-1",
@@ -15208,6 +15208,29 @@
    "source_url": "https://gilyoines.com/gilyon/162377-dorshei-yechidchu",
    "first_seen": "2026-12-30T17:48:16+02:00",
    "file": "archive/5787/שמות/דורשי יחודך רימש · Dorshei Yechidchu - שמות תשפ״ז (gilyoines-162377-e76f21ce63).pdf"
+  },
+  {
+   "id": "telegram-Alonim:54341",
+   "title": "די ברכה אין",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "telegram",
+   "source_id": "Alonim:54341",
+   "pages": 22,
+   "size_bytes": 680899,
+   "sha256": "b1cc5a3ce7fa55d4b117c358529cccfb68372a851fb8fc964a1e746e3442cf23",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%93%D7%99%20%D7%91%D7%A8%D7%9B%D7%94%20%D7%90%D7%99%D7%9F%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28telegram-Alonim_54341-ff9f6004a3%29.pdf",
+   "title_status": "unverified",
+   "title_source": "די ברכה אין שמות",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/telegram-Alonim_54341-ff9f6004a3.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/telegram-Alonim_54341-ff9f6004a3.jpg",
+   "source_url": "https://t.me/Alonim/54341",
+   "first_seen": "2027-01-01T13:37:06+02:00",
+   "file": "archive/5787/שמות/די ברכה אין - שמות תשפ״ז (telegram-Alonim_54341-ff9f6004a3).pdf"
   },
   {
    "id": "gilyoines-161979",
