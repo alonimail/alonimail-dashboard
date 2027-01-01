@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T16:01:07+00:00",
+ "generated_at": "2027-01-01T18:01:35+00:00",
  "week_key": "shemot-5787",
  "count": 27,
  "lessons": [
@@ -25,7 +25,50 @@
    "embed_url": "https://www.youtube.com/embed/BeOlvTuxuCU",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/biderman-shemot-5787.pdf",
    "source_credit": "חיזוק און אמונה",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "שני אולמות וטעות אחת",
+     "title": "המריבה בבני ברק",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "פיצויים ושדרוגים",
+     "title": "הכול מוצע - ושום דבר לא מרגיע",
+     "timestamp": "01:57",
+     "start_seconds": 117
+    },
+    {
+     "label": "\"יש לך הזדמנות למצווה נדירה\"",
+     "title": "הוויתור",
+     "timestamp": "04:00",
+     "start_seconds": 240
+    },
+    {
+     "label": "הזכות מוקדשת",
+     "title": "לרפואת האב",
+     "timestamp": "05:01",
+     "start_seconds": 301
+    },
+    {
+     "label": "הבשורה המפתיעה",
+     "title": "בבית החולים",
+     "timestamp": "06:02",
+     "start_seconds": 362
+    },
+    {
+     "label": "סיפור שני",
+     "title": "האיחור שהציל חיים",
+     "timestamp": "07:57",
+     "start_seconds": 477
+    },
+    {
+     "label": "\"ויכולו השמיים\"",
+     "title": "אמונה על כל הבלבולים",
+     "timestamp": "12:00",
+     "start_seconds": 720
+    }
+   ],
    "hashtags": [
     "#הרב_אלימלך_בידרמן",
     "#פרשת_שמות",
@@ -69,10 +112,10 @@
     "faith and trust",
     "Parashat Shemot 2027"
    ],
-   "views": 297,
-   "likes": 3,
+   "views": 324,
+   "likes": 4,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 1
   },
@@ -97,7 +140,86 @@
    "embed_url": "https://www.youtube.com/embed/IYoWu6GymMs",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/zamir-cohen-shemot-5787.pdf",
    "source_credit": "הרב זמיר כהן - הערוץ הרשמי",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "\"בכל מקום עיני ה' צופות\" - רוגע ותקווה",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "גם לתוספתן יש תפקיד",
+     "title": "שום דבר בבריאה לא מיותר",
+     "timestamp": "04:13",
+     "start_seconds": 253
+    },
+    {
+     "label": "במקומך יושיבוך",
+     "title": "אף אחד לא נוגע במוכן לחברו",
+     "timestamp": "08:26",
+     "start_seconds": 506
+    },
+    {
+     "label": "גדול העצה ורב העליליה",
+     "title": "איך הקב\"ה רוקם את המציאות",
+     "timestamp": "12:00",
+     "start_seconds": 720
+    },
+    {
+     "label": "פרשת שמות",
+     "title": "הגזרה שהפכה לגאולה",
+     "timestamp": "14:20",
+     "start_seconds": 860
+    },
+    {
+     "label": "סיפור אמיתי על יושר",
+     "title": "בעל המקצוע שסירב לרמות",
+     "timestamp": "20:00",
+     "start_seconds": 1200
+    },
+    {
+     "label": "יוסף הצדיק בכלא",
+     "title": "כשהטוב נראה כמו הפסד",
+     "timestamp": "24:14",
+     "start_seconds": 1454
+    },
+    {
+     "label": "המסר השני",
+     "title": "אחריות - עין רואה ואוזן שומעת",
+     "timestamp": "25:16",
+     "start_seconds": 1516
+    },
+    {
+     "label": "חזקיהו המלך וישעיהו",
+     "title": "גם גזרה יכולה להתהפך בתפילה",
+     "timestamp": "29:39",
+     "start_seconds": 1779
+    },
+    {
+     "label": "שלוש שאלות",
+     "title": "לפני כל מעשה",
+     "timestamp": "32:14",
+     "start_seconds": 1934
+    },
+    {
+     "label": "הגאון מווילנה",
+     "title": "הקב\"ה צופה למרחק",
+     "timestamp": "39:36",
+     "start_seconds": 2376
+    },
+    {
+     "label": "שאלות ותשובות",
+     "title": "התחזקות, שבת וחינוך",
+     "timestamp": "43:03",
+     "start_seconds": 2583
+    },
+    {
+     "label": "שוויון בין ילדים",
+     "title": "איך לא לעורר קנאה בין אחים",
+     "timestamp": "48:05",
+     "start_seconds": 2885
+    }
+   ],
    "hashtags": [
     "#הרב_זמיר_כהן",
     "#פרשת_שמות",
@@ -140,10 +262,10 @@
     "Hidabroot",
     "Parashat Shemot 2027"
    ],
-   "views": 209,
+   "views": 212,
    "likes": 4,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 2
   },
@@ -168,7 +290,92 @@
    "embed_url": "https://www.youtube.com/embed/ZgHJFElzQpw",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/yitzchak-yosef-vayechi-5787.pdf",
    "source_credit": "Maran's satellite",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "ברכת הרב הראשי של פריז - אהבת תלמידי חכמים",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "סיפור פריז",
+     "title": "קופסת שימורים מתחממת - חומר כימי בלי אש",
+     "timestamp": "01:12",
+     "start_seconds": 72
+    },
+    {
+     "label": "בישול במשכן",
+     "title": "בישלו באש - לומדים מהקמת המשכן",
+     "timestamp": "03:48",
+     "start_seconds": 228
+    },
+    {
+     "label": "בישול בחמה",
+     "title": "קריית ספר - מה שלא היה במשכן",
+     "timestamp": "08:45",
+     "start_seconds": 525
+    },
+    {
+     "label": "מיקרוגל ובן דרוסאי",
+     "title": "תבשיל שלא נגמר - רש\"י מול הרמב\"ם",
+     "timestamp": "11:10",
+     "start_seconds": 670
+    },
+    {
+     "label": "מעשה שבת",
+     "title": "אוכל שהובא ברכב - רש\"י מפרש ולא פוסק",
+     "timestamp": "18:25",
+     "start_seconds": 1105
+    },
+    {
+     "label": "חזרה לקופסה",
+     "title": "חולה מסוכן - נולד או בישול בחמה",
+     "timestamp": "25:26",
+     "start_seconds": 1526
+    },
+    {
+     "label": "פתיחת הקופסה",
+     "title": "חכם שלום והפקק - קידוש על הלחם",
+     "timestamp": "29:14",
+     "start_seconds": 1754
+    },
+    {
+     "label": "היתר הפתיחה",
+     "title": "יביע אומר - עשוי לזריקה, אין עושה כלי",
+     "timestamp": "32:42",
+     "start_seconds": 1962
+    },
+    {
+     "label": "הלכה למעשה",
+     "title": "כל הפוסקים מתירים - גם למחמיר",
+     "timestamp": "40:22",
+     "start_seconds": 2422
+    },
+    {
+     "label": "מזלג חשמלי",
+     "title": "בתי חולים וחיילים - הצעת הרב אוירבך",
+     "timestamp": "43:09",
+     "start_seconds": 2589
+    },
+    {
+     "label": "עיבור של אש",
+     "title": "החזון איש והמאירי - ספק דאורייתא",
+     "timestamp": "46:01",
+     "start_seconds": 2761
+    },
+    {
+     "label": "מרן בכולל",
+     "title": "כולל הרב פרנק - מרן ורוזובסקי",
+     "timestamp": "52:07",
+     "start_seconds": 3127
+    },
+    {
+     "label": "סיום",
+     "title": "ראש עקום וברית בחברון - קדיש ומי שברך",
+     "timestamp": "58:07",
+     "start_seconds": 3487
+    }
+   ],
    "hashtags": [
     "#הרב_יצחק_יוסף",
     "#פרשת_ויחי",
@@ -189,7 +396,7 @@
    "views": 26,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 5
   },
@@ -214,7 +421,98 @@
    "embed_url": "https://www.youtube.com/embed/uYmi2J-Lyn0",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/david-yosef-vayechi-5787.pdf",
    "source_credit": "יחוה דעת Yechave Daat",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "הפשרת מאכלים בשבת",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "יד סולדת בו",
+     "title": "45 או 80 מעלות?",
+     "timestamp": "00:38",
+     "start_seconds": 38
+    },
+    {
+     "label": "מים קפואים",
+     "title": "הפשרה על הפלטה",
+     "timestamp": "04:21",
+     "start_seconds": 261
+    },
+    {
+     "label": "בדיעבד",
+     "title": "משקה שהופשר בשבת",
+     "timestamp": "09:45",
+     "start_seconds": 585
+    },
+    {
+     "label": "גוי",
+     "title": "הפשרה על ידי נכרי",
+     "timestamp": "11:54",
+     "start_seconds": 714
+    },
+    {
+     "label": "בורר",
+     "title": "אמירה לגוי ואדעתא דנפשיה",
+     "timestamp": "12:50",
+     "start_seconds": 770
+    },
+    {
+     "label": "כמות גדולה",
+     "title": "מים שלא יגיעו ליד סולדת",
+     "timestamp": "16:55",
+     "start_seconds": 1015
+    },
+    {
+     "label": "קרפצ'יו",
+     "title": "מאכל שנאכל חי בשבת",
+     "timestamp": "19:19",
+     "start_seconds": 1159
+    },
+    {
+     "label": "מרק קר",
+     "title": "לח מבושל על הפלטה",
+     "timestamp": "23:53",
+     "start_seconds": 1433
+    },
+    {
+     "label": "מים מבושלים",
+     "title": "מצטמק ורע לו",
+     "timestamp": "29:00",
+     "start_seconds": 1740
+    },
+    {
+     "label": "כיסא רחמים",
+     "title": "שבח למרן מאיר מזוז",
+     "timestamp": "33:24",
+     "start_seconds": 2004
+    },
+    {
+     "label": "ראובן",
+     "title": "חזר בתשובה ואיבד מלוכה",
+     "timestamp": "36:32",
+     "start_seconds": 2192
+    },
+    {
+     "label": "שאול ודוד",
+     "title": "חטא אחד ואיבד הכול",
+     "timestamp": "41:10",
+     "start_seconds": 2470
+    },
+    {
+     "label": "חזקיהו",
+     "title": "בהדי כבשי דרחמנא",
+     "timestamp": "46:10",
+     "start_seconds": 2770
+    },
+    {
+     "label": "חתימה",
+     "title": "עבדות ה' בלי התחכמויות",
+     "timestamp": "51:15",
+     "start_seconds": 3075
+    }
+   ],
    "hashtags": [
     "#הרב_דוד_יוסף",
     "#פרשת_ויחי",
@@ -239,7 +537,7 @@
    "views": 18,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 6
   },
@@ -264,7 +562,104 @@
    "embed_url": "https://www.youtube.com/embed/-Gz-3GZs8TM",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/snir-gueta-shemot-5787.pdf",
    "source_credit": "הרב שניר גואטה",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "לפני כל מתנה יש ניסיון",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "כשחשוך",
+     "title": "\"עשיתי הכול ואני לא רואה אור\"",
+     "timestamp": "02:20",
+     "start_seconds": 140
+    },
+    {
+     "label": "יוסף הצדיק",
+     "title": "בור, מכירה וכלא, ועדיין נאמן",
+     "timestamp": "03:03",
+     "start_seconds": 183
+    },
+    {
+     "label": "חסד עם בורא עולם",
+     "title": "להחזיק מעמד בימים החשוכים",
+     "timestamp": "04:30",
+     "start_seconds": 270
+    },
+    {
+     "label": "חסד נעורייך",
+     "title": "\"זכרתי לך חסד נעורייך\"",
+     "timestamp": "06:37",
+     "start_seconds": 397
+    },
+    {
+     "label": "סיפור בית החולים",
+     "title": "\"קח הכול, רק תחזיר לי את הילדה\"",
+     "timestamp": "08:42",
+     "start_seconds": 522
+    },
+    {
+     "label": "מי הכי גדול",
+     "title": "מי באמת הכי גדול בעיני שמיים?",
+     "timestamp": "12:19",
+     "start_seconds": 739
+    },
+    {
+     "label": "גדולה אמיתית",
+     "title": "מי שגדל במקום בלי תורה",
+     "timestamp": "16:41",
+     "start_seconds": 1001
+    },
+    {
+     "label": "כוח הסביבה",
+     "title": "הסביבה חזקה מהיצר הרע",
+     "timestamp": "17:55",
+     "start_seconds": 1075
+    },
+    {
+     "label": "שפע בלי גבולות",
+     "title": "התורה ושפע בלי גבולות",
+     "timestamp": "21:01",
+     "start_seconds": 1261
+    },
+    {
+     "label": "צמא למים",
+     "title": "הצמא של הדג למים",
+     "timestamp": "24:48",
+     "start_seconds": 1488
+    },
+    {
+     "label": "סיפורו של גבע",
+     "title": "ממכון כושר לבית המדרש",
+     "timestamp": "26:11",
+     "start_seconds": 1571
+    },
+    {
+     "label": "משל האריה",
+     "title": "הילד והאריה בגן החיות",
+     "timestamp": "35:14",
+     "start_seconds": 2114
+    },
+    {
+     "label": "רשב\"י והמערה",
+     "title": "אין הצלחה בלי מאבק",
+     "timestamp": "38:16",
+     "start_seconds": 2296
+    },
+    {
+     "label": "הדרך שלי",
+     "title": "\"הייתי שחקן כדורגל\" - הרב מספר",
+     "timestamp": "41:49",
+     "start_seconds": 2509
+    },
+    {
+     "label": "קבלות מעשיות",
+     "title": "שבת, ברכות, שמירת הברית וצניעות",
+     "timestamp": "43:48",
+     "start_seconds": 2628
+    }
+   ],
    "hashtags": [
     "#הרב_שניר_גואטה",
     "#פרשת_שמות",
@@ -298,7 +693,7 @@
    "views": 153,
    "likes": 2,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 3
   },
@@ -323,7 +718,80 @@
    "embed_url": "https://www.youtube.com/embed/AHx00gpMH6k",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/abuhatzeira-vayechi-5787.pdf",
    "source_credit": "הרב מאיר אבוחצירא - הערוץ הרשמי",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "חזק חזק ונתחזק - פרשה סתומה וכוח התורה",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "שובבים",
+     "title": "שלוש תחנות דלק - אלול, שובבים וספירת העומר",
+     "timestamp": "06:23",
+     "start_seconds": 383
+    },
+    {
+     "label": "תשובה בעצמך",
+     "title": "הגביר שרצה לשלם על צום",
+     "timestamp": "11:48",
+     "start_seconds": 708
+    },
+    {
+     "label": "אין פטנטים",
+     "title": "מברכות לא צומחים גדולים - חייבים ללמוד",
+     "timestamp": "15:35",
+     "start_seconds": 935
+    },
+    {
+     "label": "לימוד מכבס",
+     "title": "רב חיים קנייבסקי והשידוך",
+     "timestamp": "18:28",
+     "start_seconds": 1108
+    },
+    {
+     "label": "זכירת הלימוד",
+     "title": "תורה בכיס ולא בכספת - לחזור ולשנן",
+     "timestamp": "25:22",
+     "start_seconds": 1522
+    },
+    {
+     "label": "המלבין שיניים",
+     "title": "גדול המחייך לחברו - קודם בבית",
+     "timestamp": "29:48",
+     "start_seconds": 1788
+    },
+    {
+     "label": "מקרבים במילה",
+     "title": "לא במקלות - מילה טובה והארת פנים",
+     "timestamp": "34:03",
+     "start_seconds": 2043
+    },
+    {
+     "label": "אמונה והודאה",
+     "title": "שלמה זלמן אוירבך - אודך כי עניתני",
+     "timestamp": "45:45",
+     "start_seconds": 2745
+    },
+    {
+     "label": "שמש ורוח",
+     "title": "חום ממיס ורוח סוגרת - לשון רכה",
+     "timestamp": "51:52",
+     "start_seconds": 3112
+    },
+    {
+     "label": "הקדיחה תבשילו",
+     "title": "רב מאיר שפירא והגביר",
+     "timestamp": "56:27",
+     "start_seconds": 3387
+    },
+    {
+     "label": "ישכר וזבולון",
+     "title": "הדודאים נתנו ריח - המחזיק והלומד",
+     "timestamp": "64:53",
+     "start_seconds": 3893
+    }
+   ],
    "hashtags": [
     "#הרב_מאיר_אבוחצירא",
     "#פרשת_ויחי"
@@ -341,7 +809,7 @@
    "views": 34,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 4
   },
@@ -366,7 +834,80 @@
    "embed_url": "https://www.youtube.com/embed/gCVDrZ6RgY8",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/neugershel-shemot-5787.pdf",
    "source_credit": "הרב מרדכי נויגרשל הערוץ הרשמי",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "פרשה מלאה ברכות - למה נקברה רחל בדרך",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "השאלה",
+     "title": "\"המלאך הגואל אותי\" - מותר לפנות למלאך?",
+     "timestamp": "03:21",
+     "start_seconds": 201
+    },
+    {
+     "label": "האיסור",
+     "title": "לא מבקשים ממתים ומלאכים - וסיפור המגילה",
+     "timestamp": "05:51",
+     "start_seconds": 351
+    },
+    {
+     "label": "מליצי יושר",
+     "title": "שיבקשו עלינו רחמים - גמרא בתענית והרקנאטי",
+     "timestamp": "14:22",
+     "start_seconds": 862
+    },
+    {
+     "label": "המהר\"ל",
+     "title": "\"מכניסי רחמים יכניסו\" - פונים רק לקב\"ה",
+     "timestamp": "18:33",
+     "start_seconds": 1113
+    },
+    {
+     "label": "התשובה",
+     "title": "\"יברך\" בלשון נסתר - והאור החיים: זה לא מלאך",
+     "timestamp": "24:42",
+     "start_seconds": 1482
+    },
+    {
+     "label": "ברכות צדיקים",
+     "title": "תפילה או הגדת עתידות? - שאלת העיקרים",
+     "timestamp": "26:50",
+     "start_seconds": 1610
+    },
+    {
+     "label": "שורש ב-ר-ך",
+     "title": "ברכה, ברכיים ובריכה - דרך העובר ברחם",
+     "timestamp": "31:45",
+     "start_seconds": 1905
+    },
+    {
+     "label": "הברכיים",
+     "title": "מי שלא מתכופף לא מתקדם - ידיים מונחות דעת",
+     "timestamp": "40:27",
+     "start_seconds": 2427
+    },
+    {
+     "label": "ראשו בין ברכיו",
+     "title": "אלעזר בן דורדיא ואליהו - פנקס נקי",
+     "timestamp": "43:56",
+     "start_seconds": 2636
+    },
+    {
+     "label": "ענווה ומלכות",
+     "title": "שבת המלכה ומלך עניו - צינור נקי לברכה",
+     "timestamp": "51:25",
+     "start_seconds": 3085
+    },
+    {
+     "label": "סיום",
+     "title": "המלאך הוא צינור, לא כתובת - הברכה מהקב\"ה",
+     "timestamp": "57:52",
+     "start_seconds": 3472
+    }
+   ],
    "hashtags": [
     "#הרב_מרדכי_נויגרשל",
     "#פרשת_שמות",
@@ -399,7 +940,7 @@
    "views": 32,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 7
   },
@@ -424,7 +965,80 @@
    "embed_url": "https://www.youtube.com/embed/L7vlr8BsdZ4",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/benayahu-shmueli-shemot-5787.pdf",
    "source_credit": "ידידי ישיבת נהר שלום-המקובל הרב בניהו שמואלי",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "ימי השובבי״ם - מסיום ויחי וסימני הגאולה",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "אחדות",
+     "title": "לא לדבר אחד על השני - נפתלי ומידת השלום",
+     "timestamp": "03:42",
+     "start_seconds": 222
+    },
+    {
+     "label": "שמות",
+     "title": "לכולם בשם יקרא - לכל אדם תפקיד כמו לכוכבים",
+     "timestamp": "13:36",
+     "start_seconds": 816
+    },
+    {
+     "label": "ספר שמות",
+     "title": "שלושה חלקים - שעבוד, מתן תורה והמשכן",
+     "timestamp": "26:15",
+     "start_seconds": 1575
+    },
+    {
+     "label": "שובבי״ם",
+     "title": "שובו בנים שובבים - להוציא ניצוצות מהשבי",
+     "timestamp": "31:27",
+     "start_seconds": 1887
+    },
+    {
+     "label": "תיקון",
+     "title": "תיקון יום חמישי - קריאת שמע על המיטה",
+     "timestamp": "35:35",
+     "start_seconds": 2135
+    },
+    {
+     "label": "שמירת הפה",
+     "title": "ברית הלשון וברית המעור - תענית דיבור",
+     "timestamp": "39:02",
+     "start_seconds": 2342
+    },
+    {
+     "label": "תהילים",
+     "title": "אותיות תיקון המילה - כל התהילים בכל שבוע",
+     "timestamp": "43:44",
+     "start_seconds": 2624
+    },
+    {
+     "label": "שניים מקרא",
+     "title": "משלים פרשיותיו - שניים מקרא ואחד תרגום",
+     "timestamp": "52:34",
+     "start_seconds": 3154
+    },
+    {
+     "label": "פרו ורבו",
+     "title": "בני ישראל פרו וישרצו - שפרה ופועה",
+     "timestamp": "55:53",
+     "start_seconds": 3353
+    },
+    {
+     "label": "צדיקים",
+     "title": "פטירת הרמב״ם ורבי יעקב אבוחצירא",
+     "timestamp": "1:15:21",
+     "start_seconds": 4521
+    },
+    {
+     "label": "סיום",
+     "title": "עכשיו זה הזמן - צום, תיקון היסוד וברכה",
+     "timestamp": "1:21:53",
+     "start_seconds": 4913
+    }
+   ],
    "hashtags": [
     "#הרב_בניהו_שמואלי",
     "#פרשת_שמות",
@@ -451,7 +1065,7 @@
    "views": 15,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 8
   },
@@ -476,7 +1090,56 @@
    "embed_url": "https://www.youtube.com/embed/PsElNE6iapw",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/asher-weiss-shemot-5787.pdf",
    "source_credit": "הרב אשר וייס - Rav Asher Weiss Clips",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "\"וידע אלוקים\" - השאלה שפותחת הכול",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "בית הלוי",
+     "title": "חידוש על הפסוק - מה הוא ידע?",
+     "timestamp": "01:10",
+     "start_seconds": 70
+    },
+    {
+     "label": "אונס ורצון",
+     "title": "מתי מעשה נחשב באונס?",
+     "timestamp": "03:30",
+     "start_seconds": 210
+    },
+    {
+     "label": "פיקוח נפש",
+     "title": "ההבחנה בין אונס לפיקוח נפש",
+     "timestamp": "15:30",
+     "start_seconds": 930
+    },
+    {
+     "label": "כוונה בהצלה",
+     "title": "תינוק בים, דגים ועצים בשבת",
+     "timestamp": "19:30",
+     "start_seconds": 1170
+    },
+    {
+     "label": "נבואת משה",
+     "title": "במה נתייחדה נבואתו מכל הנביאים?",
+     "timestamp": "39:30",
+     "start_seconds": 2370
+    },
+    {
+     "label": "הרועה הנאמן",
+     "title": "משה הרועה - כך נבחר מנהיג",
+     "timestamp": "43:00",
+     "start_seconds": 2580
+    },
+    {
+     "label": "שובבי\"ם",
+     "title": "ימי התיקון - איך חוזרים באמת?",
+     "timestamp": "47:00",
+     "start_seconds": 2820
+    }
+   ],
    "hashtags": [
     "#הרב_אשר_וייס",
     "#פרשת_שמות",
@@ -511,7 +1174,7 @@
    "views": 28,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 19
   },
@@ -536,7 +1199,110 @@
    "embed_url": "https://www.youtube.com/embed/GRmi5t29F-U",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/yehuda-amit-shemot-5787.pdf",
    "source_credit": "ישיבת קרית מלאכי - מערכת השיעורים",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "ממשפחה לעם - שבעים נפש במצרים",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "קופה של שרצים",
+     "title": "למה מנהיג חייב לזכור מאין בא",
+     "timestamp": "01:46",
+     "start_seconds": 106
+    },
+    {
+     "label": "ויקם מלך חדש",
+     "title": "פרעה שסירב לגזור על ישראל",
+     "timestamp": "04:42",
+     "start_seconds": 282
+    },
+    {
+     "label": "שלושה חודשים בלי כסא",
+     "title": "המחיר שפרעה שילם על סירובו",
+     "timestamp": "05:39",
+     "start_seconds": 339
+    },
+    {
+     "label": "אדם יכול להשתנות",
+     "title": "מהתהפכות פרעה אל הדרך הטובה",
+     "timestamp": "06:51",
+     "start_seconds": 411
+    },
+    {
+     "label": "ימי השובבי״ם",
+     "title": "חורף אחד יכול לבנות אדם",
+     "timestamp": "07:54",
+     "start_seconds": 474
+    },
+    {
+     "label": "רצון ה' לא ישתנה",
+     "title": "אשליית הבריחה מהשליחות",
+     "timestamp": "09:42",
+     "start_seconds": 582
+    },
+    {
+     "label": "למה יונה ביום כיפור",
+     "title": "השער הציון על כוח התיקון",
+     "timestamp": "12:05",
+     "start_seconds": 725
+    },
+    {
+     "label": "פרעה גידל את משה",
+     "title": "מי שנלחם ברצון ה' משרת אותו",
+     "timestamp": "14:03",
+     "start_seconds": 843
+    },
+    {
+     "label": "רגלי האדם ערבים בו",
+     "title": "שלמה המלך, מלאך המוות ולוז",
+     "timestamp": "16:27",
+     "start_seconds": 987
+    },
+    {
+     "label": "סגירת וולוז'ין",
+     "title": "מסירות נפש על דרך התורה",
+     "timestamp": "18:34",
+     "start_seconds": 1114
+    },
+    {
+     "label": "הישיבות בארץ ישראל",
+     "title": "ההסדר שנועד לסגור ופתח עולם תורה",
+     "timestamp": "23:40",
+     "start_seconds": 1420
+    },
+    {
+     "label": "רצון השם לא ישונה",
+     "title": "היסוד הגדול של רבי שמחה זיסל",
+     "timestamp": "28:03",
+     "start_seconds": 1683
+    },
+    {
+     "label": "למה נבחר משה",
+     "title": "וירא בסבלותם ונשיאה בעול",
+     "timestamp": "29:24",
+     "start_seconds": 1764
+    },
+    {
+     "label": "חיוך שמחיה אדם",
+     "title": "גדול המלבין שיניים לחברו",
+     "timestamp": "34:42",
+     "start_seconds": 2082
+    },
+    {
+     "label": "מילה טובה",
+     "title": "שבח שמחזיק אדם כל החיים",
+     "timestamp": "38:06",
+     "start_seconds": 2286
+    },
+    {
+     "label": "לסיום",
+     "title": "להשתנות באמת בימי השובבי״ם",
+     "timestamp": "41:22",
+     "start_seconds": 2482
+    }
+   ],
    "hashtags": [
     "#הרב_יהודה_עמית",
     "#פרשת_שמות",
@@ -565,7 +1331,7 @@
    "views": 21,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 13
   },
@@ -590,7 +1356,80 @@
    "embed_url": "https://www.youtube.com/embed/KMpwTxeSvXE",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/michael-lasri-shemot-5787.pdf",
    "source_credit": "קו ההלכה הספרדי",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "ספר הבנים - יוסף גם אב וגם בן",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "ואלה שמות",
+     "title": "השמות מגלים כמה יוצאים ממצרים",
+     "timestamp": "01:47",
+     "start_seconds": 107
+    },
+    {
+     "label": "הזריעה",
+     "title": "נרקבים במצרים כדי לצמוח",
+     "timestamp": "04:59",
+     "start_seconds": 299
+    },
+    {
+     "label": "אין יציאה?",
+     "title": "מי שנכנס למצרים - איך יוצא",
+     "timestamp": "08:44",
+     "start_seconds": 524
+    },
+    {
+     "label": "עץ החיים",
+     "title": "מצה, לחם ומערכת הזמן",
+     "timestamp": "12:20",
+     "start_seconds": 740
+    },
+    {
+     "label": "מצות בחפזון",
+     "title": "לאכול מעץ החיים ולחיות לעולם",
+     "timestamp": "17:26",
+     "start_seconds": 1046
+    },
+    {
+     "label": "ספירת העומר",
+     "title": "עוד יום ועוד יום להגיד אבא",
+     "timestamp": "19:57",
+     "start_seconds": 1197
+    },
+    {
+     "label": "למה לא חיים לעולם?",
+     "title": "הערב רב והעגל",
+     "timestamp": "21:12",
+     "start_seconds": 1272
+    },
+    {
+     "label": "ארבע המלכויות",
+     "title": "תהו ובהו - להשכיח את השם",
+     "timestamp": "23:58",
+     "start_seconds": 1438
+    },
+    {
+     "label": "עשר המכות",
+     "title": "עשרה מאמרות, הבריאה מתחדשת",
+     "timestamp": "28:53",
+     "start_seconds": 1733
+    },
+    {
+     "label": "הסכנה במצרים",
+     "title": "איך לא ייטמעו בריקבון",
+     "timestamp": "32:14",
+     "start_seconds": 1934
+    },
+    {
+     "label": "שרה ופרעה",
+     "title": "שמירת בנות ישראל במצרים",
+     "timestamp": "35:13",
+     "start_seconds": 2113
+    }
+   ],
    "hashtags": [
     "#הרב_מיכאל_לסרי",
     "#פרשת_שמות",
@@ -614,10 +1453,10 @@
     "פרשת השבוע",
     "עלונימייל"
    ],
-   "views": 15,
+   "views": 16,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 11
   },
@@ -648,7 +1487,7 @@
    "views": 10,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 12
   },
@@ -679,7 +1518,7 @@
    "views": 10,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 14
   },
@@ -704,7 +1543,194 @@
    "embed_url": "https://www.youtube.com/embed/6vg-JvPQkRI",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/menachem-stein-shemot-5787.pdf",
    "source_credit": "קו ההלכה הספרדי",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "עצמות שלא נרקבו - סיפורי הצדיקים",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "עצמות יוסף",
+     "title": "למה יוסף ביקש דווקא את עצמותיו",
+     "timestamp": "05:58",
+     "start_seconds": 358
+    },
+    {
+     "label": "יוסף וקנאה",
+     "title": "תיקון מידת הקנאה ואין ריקבון",
+     "timestamp": "07:53",
+     "start_seconds": 473
+    },
+    {
+     "label": "80 שנה מלך",
+     "title": "מגיל 17 עד 110 במצרים",
+     "timestamp": "09:30",
+     "start_seconds": 570
+    },
+    {
+     "label": "אשת פוטיפר",
+     "title": "כל השנים הטרידה אותו",
+     "timestamp": "12:40",
+     "start_seconds": 760
+    },
+    {
+     "label": "אוסנת",
+     "title": "בת דינה ושכם",
+     "timestamp": "13:33",
+     "start_seconds": 813
+    },
+    {
+     "label": "חצי שבט מנשה",
+     "title": "הרבע שלא נכנס לארץ",
+     "timestamp": "14:40",
+     "start_seconds": 880
+    },
+    {
+     "label": "ציון",
+     "title": "מה זה ציוני אמיתי",
+     "timestamp": "17:36",
+     "start_seconds": 1056
+    },
+    {
+     "label": "ציון מול יוון",
+     "title": "עוררתי בנייך ציון",
+     "timestamp": "19:50",
+     "start_seconds": 1190
+    },
+    {
+     "label": "צדיק יסוד עולם",
+     "title": "שמירת הברית והקדושה",
+     "timestamp": "20:52",
+     "start_seconds": 1252
+    },
+    {
+     "label": "ארבע יפהפיות",
+     "title": "היופי והצניעות",
+     "timestamp": "21:43",
+     "start_seconds": 1303
+    },
+    {
+     "label": "יופי אצל גבר",
+     "title": "מסוכן - הראי והתסרוקת",
+     "timestamp": "23:53",
+     "start_seconds": 1433
+    },
+    {
+     "label": "כל כבודה בת מלך",
+     "title": "פנימה - לא לרחובות",
+     "timestamp": "25:40",
+     "start_seconds": 1540
+    },
+    {
+     "label": "תרבות הפרסום",
+     "title": "אישה בתמונה למכירה",
+     "timestamp": "27:06",
+     "start_seconds": 1626
+    },
+    {
+     "label": "מלכת היופי",
+     "title": "מודדים כמו בהמות",
+     "timestamp": "29:19",
+     "start_seconds": 1759
+    },
+    {
+     "label": "הסתרת פנים",
+     "title": "המחיר של הפריצות",
+     "timestamp": "31:52",
+     "start_seconds": 1912
+    },
+    {
+     "label": "הרב הראשי",
+     "title": "סיפור הרב הרצוג",
+     "timestamp": "35:32",
+     "start_seconds": 2132
+    },
+    {
+     "label": "חוזרים לנושא",
+     "title": "לא מספיק להיות ניטרלי",
+     "timestamp": "39:21",
+     "start_seconds": 2361
+    },
+    {
+     "label": "93 שנה שומר",
+     "title": "ולכן אין ריקבון עצמות",
+     "timestamp": "40:34",
+     "start_seconds": 2434
+    },
+    {
+     "label": "ציוני אמיתי",
+     "title": "מובדל - לא שינו שמם ולשונם",
+     "timestamp": "42:09",
+     "start_seconds": 2529
+    },
+    {
+     "label": "הן עם לבדד",
+     "title": "ובגויים לא יתחשב",
+     "timestamp": "44:15",
+     "start_seconds": 2655
+    },
+    {
+     "label": "הנך יפה רעייתי",
+     "title": "הייחודיות של ישראל",
+     "timestamp": "48:32",
+     "start_seconds": 2912
+    },
+    {
+     "label": "מתקרבים לגויים",
+     "title": "הגויים מבדילים בכוח",
+     "timestamp": "50:26",
+     "start_seconds": 3026
+    },
+    {
+     "label": "עושה קידוש",
+     "title": "מקדש את עצמו",
+     "timestamp": "52:36",
+     "start_seconds": 3156
+    },
+    {
+     "label": "למסור נפש",
+     "title": "כבוד לבורא",
+     "timestamp": "54:56",
+     "start_seconds": 3296
+    },
+    {
+     "label": "מצרים שטופי זימה",
+     "title": "ויוסף שמר על עצמו",
+     "timestamp": "57:15",
+     "start_seconds": 3435
+    },
+    {
+     "label": "בן פורת יוסף",
+     "title": "בנות צעדה עלי שור",
+     "timestamp": "58:28",
+     "start_seconds": 3508
+    },
+    {
+     "label": "לא הרים את הראש",
+     "title": "לא הסתכל מעבר לגבול",
+     "timestamp": "59:32",
+     "start_seconds": 3572
+    },
+    {
+     "label": "מנשה",
+     "title": "לא קינא באפרים",
+     "timestamp": "61:25",
+     "start_seconds": 3685
+    },
+    {
+     "label": "אחרי המוות",
+     "title": "העצמות מעידות",
+     "timestamp": "65:28",
+     "start_seconds": 3928
+    },
+    {
+     "label": "סיום",
+     "title": "אל תסתכל בדבר שאינו שלך",
+     "timestamp": "67:02",
+     "start_seconds": 4022
+    }
+   ],
    "hashtags": [
     "#פרשתשמות",
     "#מנחםשטיין",
@@ -729,7 +1755,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 10
   },
@@ -754,7 +1780,116 @@
    "embed_url": "https://www.youtube.com/embed/FpNRO2vd4y0",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/yosef-yitzchak-jacobson-shemot-5787.pdf",
    "source_credit": "הרב יוסף יצחק ג׳ייקובסון",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "זה גדול עליך - הלב מול השכל",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "בוקר במצרים",
+     "title": "בת פרעה על שפת היאור",
+     "timestamp": "02:52",
+     "start_seconds": 172
+    },
+    {
+     "label": "ההחלטה",
+     "title": "מושיטה יד נגד כל היגיון",
+     "timestamp": "05:43",
+     "start_seconds": 343
+    },
+    {
+     "label": "הנס",
+     "title": "ותשלח את אמתה - היד מתארכת",
+     "timestamp": "07:09",
+     "start_seconds": 429
+    },
+    {
+     "label": "השאלה",
+     "title": "למה צריך נס בסיפור מדהים",
+     "timestamp": "09:01",
+     "start_seconds": 541
+    },
+    {
+     "label": "ההרמוניה",
+     "title": "המדרש מגלה את מוזיקת התורה",
+     "timestamp": "15:29",
+     "start_seconds": 929
+    },
+    {
+     "label": "הרמוניית הסיפור",
+     "title": "מה חז\"ל באמת אומרים לנו",
+     "timestamp": "19:41",
+     "start_seconds": 1181
+    },
+    {
+     "label": "הלא יאומן קרה",
+     "title": "היד השיגה מעבר ליכולת",
+     "timestamp": "25:53",
+     "start_seconds": 1553
+    },
+    {
+     "label": "זרוע נטויה",
+     "title": "בת פרעה התחילה את יציאת מצרים",
+     "timestamp": "27:14",
+     "start_seconds": 1634
+    },
+    {
+     "label": "הנס האמיתי",
+     "title": "שהיא העיזה להושיט אותה",
+     "timestamp": "28:23",
+     "start_seconds": 1703
+    },
+    {
+     "label": "משה למד ממנה",
+     "title": "המצרי מכה את היהודי",
+     "timestamp": "30:22",
+     "start_seconds": 1822
+    },
+    {
+     "label": "בנות מדיין",
+     "title": "שוב מושיט יד נגד החשבון",
+     "timestamp": "34:07",
+     "start_seconds": 2047
+    },
+    {
+     "label": "להושיט יד היום",
+     "title": "בבית, בלימוד ובקהילה",
+     "timestamp": "36:34",
+     "start_seconds": 2194
+    },
+    {
+     "label": "הלב החם",
+     "title": "מחולל את מה שההיגיון לא יכול",
+     "timestamp": "42:14",
+     "start_seconds": 2534
+    },
+    {
+     "label": "צעד קטן",
+     "title": "של תקווה בזמן הכי חשוך",
+     "timestamp": "47:52",
+     "start_seconds": 2872
+    },
+    {
+     "label": "על מי להישען",
+     "title": "על אבינו שבשמיים",
+     "timestamp": "49:47",
+     "start_seconds": 2987
+    },
+    {
+     "label": "ההיגיון",
+     "title": "לא תמיד צודק",
+     "timestamp": "52:56",
+     "start_seconds": 3176
+    },
+    {
+     "label": "סיום",
+     "title": "אורך של יד מושטת",
+     "timestamp": "54:56",
+     "start_seconds": 3296
+    }
+   ],
    "hashtags": [
     "#הרב_יוסף_יצחק_גייקובסון",
     "#פרשת_שמות",
@@ -777,10 +1912,10 @@
     "עלונימייל",
     "פרשת שמות תשפ״ז"
    ],
-   "views": 80,
+   "views": 81,
    "likes": 2,
    "comments": 1,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 9
   },
@@ -805,7 +1940,110 @@
    "embed_url": "https://www.youtube.com/embed/gxF0aYZBAEo",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/yehuda-yosfi-shemot-5787.pdf",
    "source_credit": "ענפים",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "אפרים ומנשה נהיו שבטים",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "שבעים נפש",
+     "title": "מי ירד למצרים ומי השלים",
+     "timestamp": "05:00",
+     "start_seconds": 300
+    },
+    {
+     "label": "הנין של יעקב",
+     "title": "הקשר המפתיע של משה",
+     "timestamp": "06:33",
+     "start_seconds": 393
+    },
+    {
+     "label": "מיליונים במצרים",
+     "title": "שישה בכרס אחת",
+     "timestamp": "08:28",
+     "start_seconds": 508
+    },
+    {
+     "label": "המיילדות",
+     "title": "שפרה ופועה מול פרעה",
+     "timestamp": "11:36",
+     "start_seconds": 696
+    },
+    {
+     "label": "האריה והחתול",
+     "title": "סוד יראת שמיים",
+     "timestamp": "13:22",
+     "start_seconds": 802
+    },
+    {
+     "label": "משפחת עמרם",
+     "title": "מרים אהרן ומשה",
+     "timestamp": "16:59",
+     "start_seconds": 1019
+    },
+    {
+     "label": "עמרם מגרש",
+     "title": "ומרים מחזירה את כולם",
+     "timestamp": "20:00",
+     "start_seconds": 1200
+    },
+    {
+     "label": "תינוק שמת",
+     "title": "זוכה לעולם הבא",
+     "timestamp": "22:14",
+     "start_seconds": 1334
+    },
+    {
+     "label": "משה נולד",
+     "title": "הבית נתמלא אורה",
+     "timestamp": "25:42",
+     "start_seconds": 1542
+    },
+    {
+     "label": "שלושה ירחים",
+     "title": "החשבון המדויק של ההצפנה",
+     "timestamp": "27:55",
+     "start_seconds": 1675
+    },
+    {
+     "label": "בת פרעה",
+     "title": "היד נתארכה שישים אמה",
+     "timestamp": "30:19",
+     "start_seconds": 1819
+    },
+    {
+     "label": "מה שאתה יכול",
+     "title": "הלימוד לכל החיים",
+     "timestamp": "33:22",
+     "start_seconds": 2002
+    },
+    {
+     "label": "נגד הזרם",
+     "title": "בתיה נכנסה לגן עדן",
+     "timestamp": "38:01",
+     "start_seconds": 2281
+    },
+    {
+     "label": "האותות",
+     "title": "המטה נחש והיד מצורעת",
+     "timestamp": "44:31",
+     "start_seconds": 2671
+    },
+    {
+     "label": "החפץ חיים",
+     "title": "כל רגע של שמירת הפה",
+     "timestamp": "48:39",
+     "start_seconds": 2919
+    },
+    {
+     "label": "סיום",
+     "title": "ישועות ושמירת הפה",
+     "timestamp": "51:05",
+     "start_seconds": 3065
+    }
+   ],
    "hashtags": [
     "#הרב_יהודה_יוספי",
     "#פרשת_שמות",
@@ -831,7 +2069,7 @@
    "views": 7,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 21
   },
@@ -856,7 +2094,140 @@
    "embed_url": "https://www.youtube.com/embed/xSBFq0BwaCQ",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/aharon-levy-shemot-5787.pdf",
    "source_credit": "Rabbi Aharon Levi",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "הסינר במסגרת בחנות הפיצה",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "ילד ממורמר",
+     "title": "בן 12 על הכיסא בפתח החנות",
+     "timestamp": "01:09",
+     "start_seconds": 69
+    },
+    {
+     "label": "עם מי אתה מתעסק",
+     "title": "החוצפה של ליאור",
+     "timestamp": "02:19",
+     "start_seconds": 139
+    },
+    {
+     "label": "משולש כל יום",
+     "title": "ומילה אחת חדשה - תודה",
+     "timestamp": "03:19",
+     "start_seconds": 199
+    },
+    {
+     "label": "יום עומס",
+     "title": "שים סינר ותתחיל לעבוד",
+     "timestamp": "04:19",
+     "start_seconds": 259
+    },
+    {
+     "label": "זיתים במקום פטריות",
+     "title": "הסינר נזרק על הדלפק",
+     "timestamp": "05:49",
+     "start_seconds": 349
+    },
+    {
+     "label": "יושב לידו",
+     "title": "היד שרעדה והפתק",
+     "timestamp": "06:44",
+     "start_seconds": 404
+    },
+    {
+     "label": "הסוד מתגלה",
+     "title": "האותיות זזות לי מכיתה ג׳",
+     "timestamp": "07:44",
+     "start_seconds": 464
+    },
+    {
+     "label": "קובי בוכה",
+     "title": "מה עשיתי לילד הזה",
+     "timestamp": "10:09",
+     "start_seconds": 609
+    },
+    {
+     "label": "אל תמלא אותי בתקוות",
+     "title": "אין כוח לעוד אכזבות",
+     "timestamp": "11:19",
+     "start_seconds": 679
+    },
+    {
+     "label": "אצל אבא",
+     "title": "גם אצלו האותיות זזו",
+     "timestamp": "11:49",
+     "start_seconds": 709
+    },
+    {
+     "label": "יום שלישי",
+     "title": "קוראים ביחד את התפריט",
+     "timestamp": "13:09",
+     "start_seconds": 789
+    },
+    {
+     "label": "החלקה",
+     "title": "מגש הפיצה וההקדשה על הסינר",
+     "timestamp": "15:09",
+     "start_seconds": 909
+    },
+    {
+     "label": "מה כתוב על הסינר",
+     "title": "נלחמת עליי וניצחת",
+     "timestamp": "16:49",
+     "start_seconds": 1009
+    },
+    {
+     "label": "למה השאלה עבדה",
+     "title": "חודש פיצות מול שאלה אחת",
+     "timestamp": "18:19",
+     "start_seconds": 1099
+    },
+    {
+     "label": "מלטשת יהלומים",
+     "title": "לחנך ילד זה ללטש יהלום",
+     "timestamp": "19:54",
+     "start_seconds": 1194
+    },
+    {
+     "label": "יד או לב",
+     "title": "רעב פותח את היד, לא את הלב",
+     "timestamp": "22:19",
+     "start_seconds": 1339
+    },
+    {
+     "label": "פרוטה ופיוס",
+     "title": "שש ברכות מול אחת עשרה",
+     "timestamp": "23:54",
+     "start_seconds": 1434
+    },
+    {
+     "label": "שפרה ופועה",
+     "title": "לא רק ולא עשו, גם ותחיינה",
+     "timestamp": "25:14",
+     "start_seconds": 1514
+    },
+    {
+     "label": "בתי כהונה ולוויה",
+     "title": "שליח ציבור אמיתי",
+     "timestamp": "28:09",
+     "start_seconds": 1689
+    },
+    {
+     "label": "נפתחים לזרים",
+     "title": "למה ילדים לא נפתחים להורים",
+     "timestamp": "29:54",
+     "start_seconds": 1794
+    },
+    {
+     "label": "סיום",
+     "title": "בחיים אל תוריד את הסינר מהקיר",
+     "timestamp": "32:04",
+     "start_seconds": 1924
+    }
+   ],
    "hashtags": [
     "#הרב_אהרן_לוי",
     "#פרשת_שמות",
@@ -884,7 +2255,7 @@
    "views": 27,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 16
   },
@@ -909,7 +2280,92 @@
    "embed_url": "https://www.youtube.com/embed/c59QVcaTaRI",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/goel-elkarif-shemot-5787.pdf",
    "source_credit": "קו ההלכה הספרדי",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "ראה ראיתי את עוני עמי",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "הדלטוריה",
+     "title": "האנחה שפתחה את התפילה",
+     "timestamp": "01:49",
+     "start_seconds": 109
+    },
+    {
+     "label": "פרעה מוותר",
+     "title": "רק שלא יתפללו",
+     "timestamp": "03:14",
+     "start_seconds": 194
+    },
+    {
+     "label": "הדיילת בכתה",
+     "title": "120 ספרי תהילים",
+     "timestamp": "05:26",
+     "start_seconds": 326
+    },
+    {
+     "label": "הסנה בוער",
+     "title": "גם קוץ מקבל אש",
+     "timestamp": "09:25",
+     "start_seconds": 565
+    },
+    {
+     "label": "המלאך רפאל",
+     "title": "התרופה שלא ניתנה",
+     "timestamp": "10:56",
+     "start_seconds": 656
+    },
+    {
+     "label": "גשם בליל רביעי",
+     "title": "ברכה בתוך החושך",
+     "timestamp": "14:06",
+     "start_seconds": 846
+    },
+    {
+     "label": "פיתום ורעמסס",
+     "title": "פרעה והכישופים",
+     "timestamp": "19:19",
+     "start_seconds": 1159
+    },
+    {
+     "label": "התפלל על הפוגע",
+     "title": "ונענה תחילה",
+     "timestamp": "21:04",
+     "start_seconds": 1264
+    },
+    {
+     "label": "מרים ניצבת",
+     "title": "להצטער עם משה",
+     "timestamp": "23:22",
+     "start_seconds": 1402
+    },
+    {
+     "label": "מפות מוכתמות",
+     "title": "להרגיש את השני",
+     "timestamp": "27:34",
+     "start_seconds": 1654
+    },
+    {
+     "label": "מכונת הכביסה",
+     "title": "ברבע מחיר",
+     "timestamp": "30:52",
+     "start_seconds": 1852
+    },
+    {
+     "label": "הפתק במגירה",
+     "title": "שלושים שנה",
+     "timestamp": "34:03",
+     "start_seconds": 2043
+    },
+    {
+     "label": "סיום",
+     "title": "האבנים הן יהלומים",
+     "timestamp": "35:45",
+     "start_seconds": 2145
+    }
+   ],
    "hashtags": [
     "#הרב_גואל_אלקריף",
     "#פרשת_שמות",
@@ -934,7 +2390,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 22
   },
@@ -959,7 +2415,128 @@
    "embed_url": "https://www.youtube.com/embed/9igSIBLbKeU",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/eyal-unger-shemot-5787.pdf",
    "source_credit": "הרב אייל אונגר",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "גלות מצרים - לא קושי אלא מנוף לגאולה",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "אשליית השליטה",
+     "title": "למה החזקים והמצליחים חיים בחרדה",
+     "timestamp": "00:28",
+     "start_seconds": 28
+    },
+    {
+     "label": "תיבת משה",
+     "title": "יוכבד מניחה על שפת היאור, לא בתוכו",
+     "timestamp": "01:23",
+     "start_seconds": 83
+    },
+    {
+     "label": "שאלת הרוגוצ'ובר",
+     "title": "אסור להינצל בכוחה של עבודה זרה",
+     "timestamp": "02:46",
+     "start_seconds": 166
+    },
+    {
+     "label": "היאור הפרטי",
+     "title": "בנק, קריירה, כבוד ושליטה בילדים",
+     "timestamp": "04:35",
+     "start_seconds": 275
+    },
+    {
+     "label": "גזירת פרעה",
+     "title": "להטביע את האדם בעולם החומר",
+     "timestamp": "06:43",
+     "start_seconds": 403
+    },
+    {
+     "label": "בת פרעה",
+     "title": "ירדה לרחוץ מגילולי בית אביה וביטלה היאור",
+     "timestamp": "07:27",
+     "start_seconds": 447
+    },
+    {
+     "label": "למה דווקא היאור",
+     "title": "לא רק הגוף - גם הזהות והתודעה",
+     "timestamp": "10:30",
+     "start_seconds": 630
+    },
+    {
+     "label": "מקור או צינור",
+     "title": "הטעות: להפוך את האמצעי למקור השפע",
+     "timestamp": "12:44",
+     "start_seconds": 764
+    },
+    {
+     "label": "כוחי ועוצם ידי",
+     "title": "השתדלות כן, כוח עצמאי לא",
+     "timestamp": "13:52",
+     "start_seconds": 832
+    },
+    {
+     "label": "למטר השמיים",
+     "title": "ארץ ישראל מול מצרים בהשגחה",
+     "timestamp": "17:11",
+     "start_seconds": 1031
+    },
+    {
+     "label": "לא הטבע",
+     "title": "הבעיה היא ייחוס עצמאות לטבע",
+     "timestamp": "20:36",
+     "start_seconds": 1236
+    },
+    {
+     "label": "וימת יוסף",
+     "title": "למה הגזירה רק אחרי אותו הדור",
+     "timestamp": "24:26",
+     "start_seconds": 1466
+    },
+    {
+     "label": "סוד הנס",
+     "title": "הנס משנה את ההכרה, לא רק מציאות",
+     "timestamp": "27:23",
+     "start_seconds": 1643
+    },
+    {
+     "label": "ברכת יעקב",
+     "title": "הנילוס עצמו תלוי בברכה האלוקית",
+     "timestamp": "31:57",
+     "start_seconds": 1917
+    },
+    {
+     "label": "חרדה ודיכאון",
+     "title": "שני צדדים של הכול תלוי בי",
+     "timestamp": "37:10",
+     "start_seconds": 2230
+    },
+    {
+     "label": "גבולות האחריות",
+     "title": "אחראי להשתדלות, התוצאה בידי ה'",
+     "timestamp": "39:55",
+     "start_seconds": 2395
+    },
+    {
+     "label": "מאשמה לאחריות",
+     "title": "מה אני יכול לעשות היום",
+     "timestamp": "42:38",
+     "start_seconds": 2558
+    },
+    {
+     "label": "לא מנהל העולם",
+     "title": "מותר להיות מוגבל בלי להיות מיותר",
+     "timestamp": "44:37",
+     "start_seconds": 2677
+    },
+    {
+     "label": "סיום",
+     "title": "ענווה, שמחה והאלף בתוך הגולה",
+     "timestamp": "47:29",
+     "start_seconds": 2849
+    }
+   ],
    "hashtags": [
     "#הרב_אייל_אונגר",
     "#פרשת_שמות",
@@ -994,7 +2571,7 @@
    "views": 17,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 20
   },
@@ -1019,7 +2596,98 @@
    "embed_url": "https://www.youtube.com/embed/9xuj7uhkICs",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/rafael-rubin-shemot-5787.pdf",
    "source_credit": "הרב רפאל רובין",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "ספר גלות וגאולה - איך אדם גדל",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "שישה בכרס אחד",
+     "title": "כגודל העינוי, גודל הפריצה",
+     "timestamp": "00:32",
+     "start_seconds": 32
+    },
+    {
+     "label": "משה בארמון",
+     "title": "לצאת מעולמך אל עולם הזולת",
+     "timestamp": "02:43",
+     "start_seconds": 163
+    },
+    {
+     "label": "שבת גיבוש",
+     "title": "השוטרים באו באמצע הלילה",
+     "timestamp": "04:42",
+     "start_seconds": 282
+    },
+    {
+     "label": "ויגדל האיש משה",
+     "title": "ויצא אל אחיו וירא בסבלותם",
+     "timestamp": "08:52",
+     "start_seconds": 532
+    },
+    {
+     "label": "סוסי הקוזקים",
+     "title": "מבחן החזרה לנהר הדניפר",
+     "timestamp": "09:15",
+     "start_seconds": 555
+    },
+    {
+     "label": "אין אדם שלא יכול לתת",
+     "title": "תרומה זה לא רק כסף",
+     "timestamp": "11:49",
+     "start_seconds": 709
+    },
+    {
+     "label": "כיסא לחבר",
+     "title": "הרווחתם שיעור, פספסתם חסד",
+     "timestamp": "12:32",
+     "start_seconds": 752
+    },
+    {
+     "label": "רבי ישראל קליים",
+     "title": "חיבוק במקום פרוסת לחם",
+     "timestamp": "13:48",
+     "start_seconds": 828
+    },
+    {
+     "label": "חברי איוב",
+     "title": "רק לבוא, לשתוק ולהכיל",
+     "timestamp": "15:32",
+     "start_seconds": 932
+    },
+    {
+     "label": "משה בוכה על כולם",
+     "title": "מי ייתן מותי תחתכם",
+     "timestamp": "20:54",
+     "start_seconds": 1254
+    },
+    {
+     "label": "הרב שך והאופניים",
+     "title": "וגם הרב עובדיה והילד היתום",
+     "timestamp": "21:18",
+     "start_seconds": 1278
+    },
+    {
+     "label": "צדיק אמיתי",
+     "title": "נון כפופה נושא יהודי על הגב",
+     "timestamp": "23:05",
+     "start_seconds": 1385
+    },
+    {
+     "label": "רגע לפני הגאולה",
+     "title": "לתפוס את המומנטום בזמן",
+     "timestamp": "25:51",
+     "start_seconds": 1551
+    },
+    {
+     "label": "שיר לכבוד שבת",
+     "title": "בואי בשלום עם גיטרה",
+     "timestamp": "29:37",
+     "start_seconds": 1777
+    }
+   ],
    "hashtags": [
     "#הרב_רפאל_רובין",
     "#פרשת_שמות",
@@ -1053,7 +2721,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 35
   },
@@ -1078,7 +2746,134 @@
    "embed_url": "https://www.youtube.com/embed/Gz3Cwc9n09I",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/asher-druk-shemot-5787.pdf",
    "source_credit": "הרב אשר דרוק שליט\"א",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "רחמי ה' על ישראל במצרים",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "געגוע בשיר השירים",
+     "title": "חיבה כבר בתוך השעבוד",
+     "timestamp": "01:38",
+     "start_seconds": 98
+    },
+    {
+     "label": "לבנת הספיר",
+     "title": "זכר לצרתם של ישראל",
+     "timestamp": "02:41",
+     "start_seconds": 161
+    },
+    {
+     "label": "ויזעקו",
+     "title": "התעוררות מלמטה מעוררת למעלה",
+     "timestamp": "03:12",
+     "start_seconds": 192
+    },
+    {
+     "label": "תיאטרון הבובות",
+     "title": "מי באמת מנהל את העולם?",
+     "timestamp": "04:15",
+     "start_seconds": 255
+    },
+    {
+     "label": "ישראל בטח בה'",
+     "title": "ביטחון שמשנה גזרות",
+     "timestamp": "05:50",
+     "start_seconds": 350
+    },
+    {
+     "label": "תפילה וביטחון",
+     "title": "לא מבקשים ממי שלא ייתן",
+     "timestamp": "06:54",
+     "start_seconds": 414
+    },
+    {
+     "label": "והן לא יאמינו לי",
+     "title": "למה זו בעיה?",
+     "timestamp": "07:25",
+     "start_seconds": 445
+    },
+    {
+     "label": "תנאי השפע",
+     "title": "האמונה פותחת את השער",
+     "timestamp": "07:58",
+     "start_seconds": 478
+    },
+    {
+     "label": "דבר אל בני ישראל ויסעו",
+     "title": "האור החיים הקדוש",
+     "timestamp": "09:00",
+     "start_seconds": 540
+    },
+    {
+     "label": "פרעה מייאש",
+     "title": "הכבדת העבודה כנשק",
+     "timestamp": "10:04",
+     "start_seconds": 604
+    },
+    {
+     "label": "אחשוורוש וטורנוסרופוס",
+     "title": "להרוג את התקווה",
+     "timestamp": "10:35",
+     "start_seconds": 635
+    },
+    {
+     "label": "האותות",
+     "title": "אם לא יאמינו, יאמינו אחר כך",
+     "timestamp": "11:36",
+     "start_seconds": 696
+    },
+    {
+     "label": "רבי עקיבא והאבן",
+     "title": "סוד הטיפה הראשונה",
+     "timestamp": "12:07",
+     "start_seconds": 727
+    },
+    {
+     "label": "רצון ואמונה",
+     "title": "לפתוח את הפתח לשפע",
+     "timestamp": "13:38",
+     "start_seconds": 818
+    },
+    {
+     "label": "ויצא אל אחיו",
+     "title": "משה נושא בעול אחיו",
+     "timestamp": "15:09",
+     "start_seconds": 909
+    },
+    {
+     "label": "הגדי על הכתפיים",
+     "title": "רועה ישראל האמיתי",
+     "timestamp": "16:14",
+     "start_seconds": 974
+    },
+    {
+     "label": "הסנה",
+     "title": "ויתר על סודות הבריאה",
+     "timestamp": "16:46",
+     "start_seconds": 1006
+    },
+    {
+     "label": "לראות את הזולת",
+     "title": "כך מעוררים רחמים",
+     "timestamp": "17:49",
+     "start_seconds": 1069
+    },
+    {
+     "label": "אגודה אחת",
+     "title": "תנאי הגאולה השלמה",
+     "timestamp": "18:50",
+     "start_seconds": 1130
+    },
+    {
+     "label": "סיכום",
+     "title": "שני המפתחות לגאולה",
+     "timestamp": "19:56",
+     "start_seconds": 1196
+    }
+   ],
    "hashtags": [
     "#הרב_אשר_דרוק",
     "#פרשת_שמות",
@@ -1108,10 +2903,10 @@
     "\"חיזוק\"",
     "\"עלונימייל\"]"
    ],
-   "views": 9,
+   "views": 8,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 18
   },
@@ -1136,7 +2931,134 @@
    "embed_url": "https://www.youtube.com/embed/hQ0NQkRTHPE",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/reuven-elbaz-shemot-5787.pdf",
    "source_credit": "מוסדות אור החיים",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "חומש חדש, יסודות האומה",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "ואלה שמות",
+     "title": "גזירת בין הבתרים",
+     "timestamp": "00:54",
+     "start_seconds": 54
+    },
+    {
+     "label": "גלות אחר גלות",
+     "title": "בבל, פרס, יוון ורומא",
+     "timestamp": "02:24",
+     "start_seconds": 144
+    },
+    {
+     "label": "הנאצים הארורים",
+     "title": "ולא נטשו את האמונה",
+     "timestamp": "05:55",
+     "start_seconds": 355
+    },
+    {
+     "label": "ואת יעקב איש וביתו",
+     "title": "יעקב בכל בית",
+     "timestamp": "08:35",
+     "start_seconds": 515
+    },
+    {
+     "label": "הסנה בוער באש",
+     "title": "והסנה איננו אוכל",
+     "timestamp": "11:58",
+     "start_seconds": 718
+    },
+    {
+     "label": "אני מתוך הסנה",
+     "title": "זה עם ישראל",
+     "timestamp": "14:32",
+     "start_seconds": 872
+    },
+    {
+     "label": "וייאמן העם",
+     "title": "מאמינים בני מאמינים",
+     "timestamp": "16:53",
+     "start_seconds": 1013
+    },
+    {
+     "label": "ידו מצורעת כשלג",
+     "title": "לא לדבר על ישראל",
+     "timestamp": "19:30",
+     "start_seconds": 1170
+    },
+    {
+     "label": "בונים בארץ",
+     "title": "הכול מוכן למשיח",
+     "timestamp": "21:33",
+     "start_seconds": 1293
+    },
+    {
+     "label": "סיפור האלמנה",
+     "title": "פיטורים ובית בקריית יובל",
+     "timestamp": "24:29",
+     "start_seconds": 1469
+    },
+    {
+     "label": "במה אדע כי אירשנה",
+     "title": "החישול של מצרים",
+     "timestamp": "29:28",
+     "start_seconds": 1768
+    },
+    {
+     "label": "מלך חדש על מצרים",
+     "title": "אשר לא ידע את יוסף",
+     "timestamp": "30:33",
+     "start_seconds": 1833
+    },
+    {
+     "label": "כאשר יענו אותו",
+     "title": "כן ירבה וכן יפרוץ",
+     "timestamp": "32:58",
+     "start_seconds": 1978
+    },
+    {
+     "label": "ויעבידו בפרך",
+     "title": "כל הבן הילוד היאורה",
+     "timestamp": "36:45",
+     "start_seconds": 2205
+    },
+    {
+     "label": "יוכבד בת מאה ושלושים",
+     "title": "שישה בכרס אחד",
+     "timestamp": "38:00",
+     "start_seconds": 2280
+    },
+    {
+     "label": "מרים מתנבאה",
+     "title": "עתידה אמי ללדת גואל",
+     "timestamp": "41:59",
+     "start_seconds": 2519
+    },
+    {
+     "label": "תיבת גומא",
+     "title": "מרים מתייצבת מרחוק",
+     "timestamp": "44:43",
+     "start_seconds": 2683
+    },
+    {
+     "label": "בתיה בת פרעה",
+     "title": "היד התארכה שישים אמות",
+     "timestamp": "46:59",
+     "start_seconds": 2819
+    },
+    {
+     "label": "מרים ויוכבד",
+     "title": "שכר ממשלתי מפרעה",
+     "timestamp": "50:02",
+     "start_seconds": 3002
+    },
+    {
+     "label": "משה גדל בבית פרעה",
+     "title": "חייב לעזור לזולת",
+     "timestamp": "52:58",
+     "start_seconds": 3178
+    }
+   ],
    "hashtags": [
     "#הרב_ראובן_אלבז",
     "#פרשת_שמות",
@@ -1171,7 +3093,7 @@
    "views": 5,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 23
   },
@@ -1196,7 +3118,140 @@
    "embed_url": "https://www.youtube.com/embed/5KOg8_J8IEQ",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/yitzchak-panger-shemot-5787.pdf",
    "source_credit": "ענפים",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "שש מילים - לא נעים, לא נורא, זה יעבור",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "אלה שמות",
+     "title": "כל אחד והמצרים שלו",
+     "timestamp": "00:53",
+     "start_seconds": 53
+    },
+    {
+     "label": "באמצע",
+     "title": "כשהמוטיבציה נחלשת",
+     "timestamp": "02:42",
+     "start_seconds": 162
+    },
+    {
+     "label": "מה מחבר אותנו",
+     "title": "מה שאין לנו, לא מה שיש",
+     "timestamp": "05:40",
+     "start_seconds": 340
+    },
+    {
+     "label": "דבר איתי",
+     "title": "תפילה היא קשר, לא דיווח",
+     "timestamp": "07:45",
+     "start_seconds": 465
+    },
+    {
+     "label": "ברכת אשר יצר",
+     "title": "רופא כל בשר ומפליא לעשות",
+     "timestamp": "09:49",
+     "start_seconds": 589
+    },
+    {
+     "label": "ויוסף היה במצרים",
+     "title": "יציבות בכל מצב",
+     "timestamp": "11:15",
+     "start_seconds": 675
+    },
+    {
+     "label": "סיפור",
+     "title": "החייל שאיבד שתי רגליים ועומד יציב",
+     "timestamp": "12:18",
+     "start_seconds": 738
+    },
+    {
+     "label": "מצרים",
+     "title": "גולם שהופך לפרפר",
+     "timestamp": "15:23",
+     "start_seconds": 923
+    },
+    {
+     "label": "משה רבנו",
+     "title": "הפסל והיהלום שבפנים",
+     "timestamp": "19:13",
+     "start_seconds": 1153
+    },
+    {
+     "label": "לא נורא",
+     "title": "המילים שאתה אומר לעצמך",
+     "timestamp": "23:01",
+     "start_seconds": 1381
+    },
+    {
+     "label": "המטה והנחש",
+     "title": "לתפוס בזנב, לא בראש",
+     "timestamp": "25:15",
+     "start_seconds": 1515
+    },
+    {
+     "label": "נס נסתר",
+     "title": "משה מול פרעה",
+     "timestamp": "27:40",
+     "start_seconds": 1660
+    },
+    {
+     "label": "בתיה",
+     "title": "כי מן המים משיתיהו",
+     "timestamp": "30:25",
+     "start_seconds": 1825
+    },
+    {
+     "label": "מי שנמשה",
+     "title": "חייב למשות אחרים",
+     "timestamp": "33:17",
+     "start_seconds": 1997
+    },
+    {
+     "label": "מחשבה",
+     "title": "לא יוצרת מציאות, מאפשרת אותה",
+     "timestamp": "35:00",
+     "start_seconds": 2100
+    },
+    {
+     "label": "ציפייה",
+     "title": "לצפות לישועה שלך",
+     "timestamp": "36:50",
+     "start_seconds": 2210
+    },
+    {
+     "label": "ביקורת",
+     "title": "להפוך ביקורת להזדמנות לשינוי",
+     "timestamp": "38:19",
+     "start_seconds": 2299
+    },
+    {
+     "label": "תודה רבה",
+     "title": "אם מישהו מעיר לך, הוא צודק במשהו",
+     "timestamp": "45:48",
+     "start_seconds": 2748
+    },
+    {
+     "label": "סיפור",
+     "title": "נפתלי ולא יירא רע כי אתה עמדי",
+     "timestamp": "49:54",
+     "start_seconds": 2994
+    },
+    {
+     "label": "משה ויתרו",
+     "title": "מי שמציל, ניצל",
+     "timestamp": "54:34",
+     "start_seconds": 3274
+    },
+    {
+     "label": "סיום",
+     "title": "לא נעים, לא נורא, זה יעבור",
+     "timestamp": "56:36",
+     "start_seconds": 3396
+    }
+   ],
    "hashtags": [
     "#הרב_יצחק_פנגר",
     "#פרשת_שמות",
@@ -1225,10 +3280,10 @@
     "\"יהדות\"",
     "\"עלונימייל\"]"
    ],
-   "views": 12,
+   "views": 14,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 25
   },
@@ -1253,7 +3308,284 @@
    "embed_url": "https://www.youtube.com/embed/eJR-5pYqIhs",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/baruch-rosenblum-shemot-5787.pdf",
    "source_credit": "הידברות",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "חומש בלי שם בגמרא",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "חמש פעמים אור",
+     "title": "שמות החומשים",
+     "timestamp": "00:51",
+     "start_seconds": 51
+    },
+    {
+     "label": "ספר הישר",
+     "title": "תורת כהנים וחומש הפקודים",
+     "timestamp": "02:13",
+     "start_seconds": 133
+    },
+    {
+     "label": "למה אין שם",
+     "title": "שאלת הנצי\"ב מוולוז'ין",
+     "timestamp": "04:08",
+     "start_seconds": 248
+    },
+    {
+     "label": "האלשיך הקדוש",
+     "title": "בשביל מה ירדנו למצרים",
+     "timestamp": "05:04",
+     "start_seconds": 304
+    },
+    {
+     "label": "הרכוש הגדול",
+     "title": "זו התורה הקדושה",
+     "timestamp": "06:34",
+     "start_seconds": 394
+    },
+    {
+     "label": "בראשית ב'",
+     "title": "ואלה שמות מוסיף על הראשונים",
+     "timestamp": "08:57",
+     "start_seconds": 537
+    },
+    {
+     "label": "הנצי\"ב מוולוז'ין",
+     "title": "בשביל ישראל ובשביל התורה",
+     "timestamp": "11:29",
+     "start_seconds": 689
+    },
+    {
+     "label": "וימת יוסף",
+     "title": "שלושה שלבים בירידת הדורות",
+     "timestamp": "12:33",
+     "start_seconds": 753
+    },
+    {
+     "label": "הספורנו",
+     "title": "השמות המנויים כאן",
+     "timestamp": "16:42",
+     "start_seconds": 1002
+    },
+    {
+     "label": "מלך חדש",
+     "title": "אשר לא ידע את יוסף",
+     "timestamp": "20:53",
+     "start_seconds": 1253
+    },
+    {
+     "label": "כפוי טובה",
+     "title": "סופו לכפור בטובתו של מקום",
+     "timestamp": "22:17",
+     "start_seconds": 1337
+    },
+    {
+     "label": "הכלי יקר",
+     "title": "אם היה יודע את יוסף",
+     "timestamp": "23:34",
+     "start_seconds": 1414
+    },
+    {
+     "label": "האחים הקדושים",
+     "title": "לבטל את החלומות",
+     "timestamp": "24:13",
+     "start_seconds": 1453
+    },
+    {
+     "label": "בן עזאי",
+     "title": "בשמך יקראוך ובמקומך יושיבוך",
+     "timestamp": "25:37",
+     "start_seconds": 1537
+    },
+    {
+     "label": "עשרה שמות",
+     "title": "כמה שמות היה למשה רבנו",
+     "timestamp": "28:36",
+     "start_seconds": 1716
+    },
+    {
+     "label": "משה",
+     "title": "כי מן המים משיתיהו",
+     "timestamp": "31:30",
+     "start_seconds": 1890
+    },
+    {
+     "label": "במקומך יושיבוך",
+     "title": "לא אתה קובע את המקום",
+     "timestamp": "34:02",
+     "start_seconds": 2042
+    },
+    {
+     "label": "מעמק חברון",
+     "title": "גבריאל שולח את יוסף למצרים",
+     "timestamp": "35:24",
+     "start_seconds": 2124
+    },
+    {
+     "label": "אורחת ישמעאלים",
+     "title": "דווקא לכיוון מצרים",
+     "timestamp": "38:33",
+     "start_seconds": 2313
+    },
+    {
+     "label": "אם היית יודע",
+     "title": "לא היית גוזר גזירות",
+     "timestamp": "40:08",
+     "start_seconds": 2408
+    },
+    {
+     "label": "החפץ חיים",
+     "title": "ויוסף ישית ידו על עיניך",
+     "timestamp": "41:19",
+     "start_seconds": 2479
+    },
+    {
+     "label": "עצב המקלל",
+     "title": "האסיר שנהיה מלך",
+     "timestamp": "43:40",
+     "start_seconds": 2620
+    },
+    {
+     "label": "כל המצרים למול",
+     "title": "מי שולט במצרים",
+     "timestamp": "47:40",
+     "start_seconds": 2860
+    },
+    {
+     "label": "וילך איש מבית לוי",
+     "title": "לידת משה רבנו",
+     "timestamp": "49:04",
+     "start_seconds": 2944
+    },
+    {
+     "label": "ותתצב אחותו מרחוק",
+     "title": "מרים עומדת ומתפללת",
+     "timestamp": "50:26",
+     "start_seconds": 3026
+    },
+    {
+     "label": "מרים הנביאה",
+     "title": "גזירתך קשה מגזירת פרעה",
+     "timestamp": "52:00",
+     "start_seconds": 3120
+    },
+    {
+     "label": "תיבת גומא",
+     "title": "שמים אותו ביאור",
+     "timestamp": "55:00",
+     "start_seconds": 3300
+    },
+    {
+     "label": "בתיה בת פרעה",
+     "title": "מגיעה בדיוק למקום",
+     "timestamp": "56:28",
+     "start_seconds": 3388
+    },
+    {
+     "label": "שישים אמה",
+     "title": "היד מתארכת אל התיבה",
+     "timestamp": "58:25",
+     "start_seconds": 3505
+    },
+    {
+     "label": "והנה נער בוכה",
+     "title": "גבריאל נותן סטירה",
+     "timestamp": "60:00",
+     "start_seconds": 3600
+    },
+    {
+     "label": "בתיה המצורעת",
+     "title": "נרפאה כשנגעה במשה",
+     "timestamp": "62:27",
+     "start_seconds": 3747
+    },
+    {
+     "label": "האלך וקראתי לך",
+     "title": "מרים מסכנת את חייה",
+     "timestamp": "63:19",
+     "start_seconds": 3799
+    },
+    {
+     "label": "שערי דמעות",
+     "title": "משה ואהרן והמלאך בוכים",
+     "timestamp": "64:23",
+     "start_seconds": 3863
+    },
+    {
+     "label": "פרעה מגדל את משה",
+     "title": "בביתו של הגוזר",
+     "timestamp": "65:41",
+     "start_seconds": 3941
+    },
+    {
+     "label": "ברכת פרץ",
+     "title": "עוד דרך על אותו מסלול",
+     "timestamp": "67:43",
+     "start_seconds": 4063
+    },
+    {
+     "label": "אחשוורוש וושתי",
+     "title": "איך נולדה הגזירה",
+     "timestamp": "68:02",
+     "start_seconds": 4082
+    },
+    {
+     "label": "גבריאל דוחף",
+     "title": "המן נופל על המטה",
+     "timestamp": "72:42",
+     "start_seconds": 4362
+    },
+    {
+     "label": "איך מתפללים",
+     "title": "אל תגיד לו איך להושיע",
+     "timestamp": "74:34",
+     "start_seconds": 4474
+    },
+    {
+     "label": "יוסף מוקיר שבת",
+     "title": "היהודי והשכן המיליארדר",
+     "timestamp": "75:34",
+     "start_seconds": 4534
+    },
+    {
+     "label": "הענף יוסף",
+     "title": "למה צריך את כל הסיפור",
+     "timestamp": "80:04",
+     "start_seconds": 4804
+    },
+    {
+     "label": "כי ידע שמי",
+     "title": "שלושת הדברים שמלמדים",
+     "timestamp": "81:28",
+     "start_seconds": 4888
+    },
+    {
+     "label": "שם משה",
+     "title": "התפקיד שלו - למשות את ישראל",
+     "timestamp": "83:03",
+     "start_seconds": 4983
+    },
+    {
+     "label": "היד הגדולה",
+     "title": "היד של בתיה בת פרעה",
+     "timestamp": "85:42",
+     "start_seconds": 5142
+    },
+    {
+     "label": "מרחוק השם נראה לי",
+     "title": "אהבת עולם אהבתיך",
+     "timestamp": "88:01",
+     "start_seconds": 5281
+    },
+    {
+     "label": "תוף מרים",
+     "title": "חכה לסוף, הכול יתברר",
+     "timestamp": "90:23",
+     "start_seconds": 5423
+    }
+   ],
    "hashtags": [
     "#הרב_ברוך_רוזנבלום",
     "#פרשת_שמות",
@@ -1284,7 +3616,7 @@
    "views": 17,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 24
   },
@@ -1309,7 +3641,194 @@
    "embed_url": "https://www.youtube.com/embed/rNs_eU-j5l0",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/meir-eliyahu-shemot-5787.pdf",
    "source_credit": "הרב מאיר אליהו",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "ספר הגלות והגאולה",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "הבאים מצרימה",
+     "title": "המזוודות ארוזות",
+     "timestamp": "00:48",
+     "start_seconds": 48
+    },
+    {
+     "label": "ויוסף היה במצרים",
+     "title": "למה נקבר שם?",
+     "timestamp": "01:58",
+     "start_seconds": 118
+    },
+    {
+     "label": "מערת המכפלה",
+     "title": "פרעה בקושי הסכים",
+     "timestamp": "03:17",
+     "start_seconds": 197
+    },
+    {
+     "label": "ארון יוסף",
+     "title": "משה מחפש, סרח מגלה",
+     "timestamp": "05:11",
+     "start_seconds": 311
+    },
+    {
+     "label": "בתוך הנילוס",
+     "title": "ארון מתכת מולחם",
+     "timestamp": "06:21",
+     "start_seconds": 381
+    },
+    {
+     "label": "הרבי מליובאוויטש",
+     "title": "צדיק שנשאר בחוץ לארץ",
+     "timestamp": "07:42",
+     "start_seconds": 462
+    },
+    {
+     "label": "יוסף יוסף",
+     "title": "והארון צף בנס",
+     "timestamp": "08:58",
+     "start_seconds": 538
+    },
+    {
+     "label": "סוד הזוהר",
+     "title": "יוסף היסוד והקליטה",
+     "timestamp": "09:26",
+     "start_seconds": 566
+    },
+    {
+     "label": "מלך חדש",
+     "title": "פרעה שלא ידע את יוסף",
+     "timestamp": "12:07",
+     "start_seconds": 727
+    },
+    {
+     "label": "המומיה",
+     "title": "הלב הכבד של פרעה",
+     "timestamp": "12:25",
+     "start_seconds": 745
+    },
+    {
+     "label": "הארכיאולוגיה מאשרת",
+     "title": "מגילות ומדע",
+     "timestamp": "13:13",
+     "start_seconds": 793
+    },
+    {
+     "label": "תורת אמת",
+     "title": "אין כמו עם ישראל",
+     "timestamp": "14:07",
+     "start_seconds": 847
+    },
+    {
+     "label": "שמירת העיניים",
+     "title": "בדיוק מה שאתה אוהב",
+     "timestamp": "16:37",
+     "start_seconds": 997
+    },
+    {
+     "label": "חזרה למומיה",
+     "title": "לכו תבדקו בעצמכם",
+     "timestamp": "18:30",
+     "start_seconds": 1110
+    },
+    {
+     "label": "הבינה המלאכותית",
+     "title": "יש בורא לעולם",
+     "timestamp": "18:58",
+     "start_seconds": 1138
+    },
+    {
+     "label": "רק שוטה",
+     "title": "מחלל שבת ופוגם בברית",
+     "timestamp": "20:27",
+     "start_seconds": 1227
+    },
+    {
+     "label": "בעל שאלה",
+     "title": "אין חוזר בשאלה",
+     "timestamp": "21:03",
+     "start_seconds": 1263
+    },
+    {
+     "label": "עצמות בית שמאי",
+     "title": "לפני שזלזלת, תקשיב",
+     "timestamp": "22:11",
+     "start_seconds": 1331
+    },
+    {
+     "label": "יש תשובות",
+     "title": "בוא לבית המדרש",
+     "timestamp": "23:46",
+     "start_seconds": 1426
+    },
+    {
+     "label": "רווק שומר ברית",
+     "title": "בקש ממנו ברכה",
+     "timestamp": "24:37",
+     "start_seconds": 1477
+    },
+    {
+     "label": "וירבו ויעצמו",
+     "title": "קושי השעבוד",
+     "timestamp": "25:39",
+     "start_seconds": 1539
+    },
+    {
+     "label": "בן שבעים",
+     "title": "רבי אלעזר בן עזריה",
+     "timestamp": "25:51",
+     "start_seconds": 1551
+    },
+    {
+     "label": "רב צעיר",
+     "title": "ניו יורק, גיל עשרים וארבע",
+     "timestamp": "28:04",
+     "start_seconds": 1684
+    },
+    {
+     "label": "גדולתו של רבי עקיבא",
+     "title": "קוצי האותיות",
+     "timestamp": "29:39",
+     "start_seconds": 1779
+    },
+    {
+     "label": "למה דווקא הוא",
+     "title": "ייחוס לעזרא הסופר",
+     "timestamp": "31:37",
+     "start_seconds": 1897
+    },
+    {
+     "label": "שערות לבנות",
+     "title": "נס בגיל שמונה עשרה",
+     "timestamp": "32:56",
+     "start_seconds": 1976
+    },
+    {
+     "label": "קושי השעבוד",
+     "title": "משלים את החשבון",
+     "timestamp": "34:21",
+     "start_seconds": 2061
+    },
+    {
+     "label": "תורה בלי שינה",
+     "title": "הרמב״ם והכתר",
+     "timestamp": "35:03",
+     "start_seconds": 2103
+    },
+    {
+     "label": "סיפורי גאונים",
+     "title": "רבי בן ציון והרמב״ם",
+     "timestamp": "36:00",
+     "start_seconds": 2160
+    },
+    {
+     "label": "רוצה לקפוץ?",
+     "title": "שעבד את עצמך להשם",
+     "timestamp": "37:41",
+     "start_seconds": 2261
+    }
+   ],
    "hashtags": [],
    "tags": [
     "[\"הרב מאיר אליהו\"",
@@ -1324,10 +3843,10 @@
     "\"פרשת השבוע\"",
     "\"עלונימייל\"]"
    ],
-   "views": 10,
+   "views": 12,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 15
   },
@@ -1352,7 +3871,62 @@
    "embed_url": "https://www.youtube.com/embed/bQjutDlAR04",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/lior-glazer-shemot-5787.pdf",
    "source_credit": "הרב ליאור גלזר הערוץ הרשמי",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "לחץ, צחוק וכניסה לשיעור",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "שלום בית",
+     "title": "לא מלחמה בבית",
+     "timestamp": "05:52",
+     "start_seconds": 352
+    },
+    {
+     "label": "אין שם רב?!",
+     "title": "אז מי מנהל פה",
+     "timestamp": "07:13",
+     "start_seconds": 433
+    },
+    {
+     "label": "מלחמה",
+     "title": "כשהכול לוחץ מבחוץ",
+     "timestamp": "14:47",
+     "start_seconds": 887
+    },
+    {
+     "label": "החבורה",
+     "title": "גלידה, חברים והשפעה",
+     "timestamp": "22:40",
+     "start_seconds": 1360
+    },
+    {
+     "label": "חינוך",
+     "title": "דוגמה אישית לפני מילים",
+     "timestamp": "27:46",
+     "start_seconds": 1666
+    },
+    {
+     "label": "ספק ספקא",
+     "title": "לא להיתקע בספקות",
+     "timestamp": "33:49",
+     "start_seconds": 2029
+    },
+    {
+     "label": "נושא היום",
+     "title": "כל הניסיונות",
+     "timestamp": "39:44",
+     "start_seconds": 2384
+    },
+    {
+     "label": "היצר של היום",
+     "title": "הוא לא נח לרגע",
+     "timestamp": "42:53",
+     "start_seconds": 2573
+    }
+   ],
    "hashtags": [
     "#הרב_ליאור_גלזר",
     "#פרשת_שמות",
@@ -1376,10 +3950,10 @@
     "\"משה רבנו\"",
     "\"עלונימייל\"]"
    ],
-   "views": 8,
+   "views": 12,
    "likes": 1,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 26
   },
@@ -1404,7 +3978,80 @@
    "embed_url": "https://www.youtube.com/embed/ptGteO5hY_8",
    "summary_pdf_url": "https://alonimail.github.io/alonimail-dashboard/summaries/gamliel-rabinovich-shemot-5787.pdf",
    "source_credit": "הרב גמליאל רבינוביץ Rabbi Gamliel Rabinovitch",
-   "chapters": [],
+   "chapters": [
+    {
+     "label": "פתיחה",
+     "title": "ויגדל משה - איך נהיה גדול?",
+     "timestamp": "00:00",
+     "start_seconds": 0
+    },
+    {
+     "label": "כוח התורה",
+     "title": "תלמוד תורה כנגד כולם",
+     "timestamp": "01:58",
+     "start_seconds": 118
+    },
+    {
+     "label": "ימי השובבי\"ם",
+     "title": "שבועות התיקון והקדושה",
+     "timestamp": "03:03",
+     "start_seconds": 183
+    },
+    {
+     "label": "סיפור",
+     "title": "מהי קדושה ומה היא נותנת?",
+     "timestamp": "04:17",
+     "start_seconds": 257
+    },
+    {
+     "label": "חסד",
+     "title": "סיפורים מהטיש השבועי",
+     "timestamp": "10:12",
+     "start_seconds": 612
+    },
+    {
+     "label": "דברי תורה בטיש",
+     "title": "רש\"י פעמיים בפרשה",
+     "timestamp": "16:43",
+     "start_seconds": 1003
+    },
+    {
+     "label": "התעוררות מלמטה",
+     "title": "רחמים מעוררים רחמים",
+     "timestamp": "18:21",
+     "start_seconds": 1101
+    },
+    {
+     "label": "זוכרים",
+     "title": "סיפורי הרב שמחה",
+     "timestamp": "22:40",
+     "start_seconds": 1360
+    },
+    {
+     "label": "דוגמה אישית",
+     "title": "חינוך וראיית כל אדם",
+     "timestamp": "32:22",
+     "start_seconds": 1942
+    },
+    {
+     "label": "עוד מהטיש",
+     "title": "חסד לכל אחד ואחד",
+     "timestamp": "42:56",
+     "start_seconds": 2576
+    },
+    {
+     "label": "יוסף הצדיק",
+     "title": "לדעת לברוח כשצריך",
+     "timestamp": "44:27",
+     "start_seconds": 2667
+    },
+    {
+     "label": "סיום",
+     "title": "שובו בנים שובבים - חוץ מאחר",
+     "timestamp": "49:22",
+     "start_seconds": 2962
+    }
+   ],
    "hashtags": [
     "#הרב_גמליאל_רבינוביץ",
     "#פרשת_שמות",
@@ -1437,7 +4084,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "stats_updated_at": "2027-01-01T16:00:35+00:00",
+   "stats_updated_at": "2027-01-01T18:00:26+00:00",
    "playlist_id": "PLTqY89TXwOOmS5WLPcjAD9VzqKhUs60HM",
    "sort_order": 17
   }
