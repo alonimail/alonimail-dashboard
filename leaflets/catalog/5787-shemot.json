@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
- "generated_at": "2027-01-01T10:32:08+02:00",
+ "generated_at": "2027-01-01T10:34:57+02:00",
  "year_num": 5787,
  "year": "תשפ״ז",
  "parasha": "שמות",
  "parasha_slug": "shemot",
  "chumash": "שמות",
- "count": 1957,
+ "count": 1958,
  "items": [
   {
    "id": "gilyoines-163092",
@@ -6792,6 +6792,29 @@
    "source_url": "https://ladaat.co/gilyonot/view/30624",
    "first_seen": "2026-12-31T07:17:06+02:00",
    "file": "archive/5787/שמות/אוצרות חזל - שמות תשפ״ז (ladaat-30624-cc034c0517).pdf"
+  },
+  {
+   "id": "email-hamaggid-1a2d05895f9cc530-1",
+   "title": "אוצרות קאמארנא",
+   "parasha": "שמות",
+   "parasha_slug": "shemot",
+   "chumash": "שמות",
+   "year": "תשפ״ז",
+   "year_num": 5787,
+   "language": "עברית",
+   "source": "email",
+   "source_id": "hamaggid-1a2d05895f9cc530-1",
+   "pages": 4,
+   "size_bytes": 4953439,
+   "sha256": "fd6e2445570b655d9f34e7f870bd03b07bdba27a6b7ab64f9131d81eeb09fe7f",
+   "download_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/files/%D7%90%D7%95%D7%A6%D7%A8%D7%95%D7%AA%20%D7%A7%D7%90%D7%9E%D7%90%D7%A8%D7%A0%D7%90%20-%20%D7%A9%D7%9E%D7%95%D7%AA%20%D7%AA%D7%A9%D7%A4%D7%B4%D7%96%20%28email-hamaggid-1a2d05895f9cc530-1-e013824415%29.pdf",
+   "title_status": "unverified",
+   "title_source": "אוצרות קאמארנא",
+   "thumbnail_url": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2d05895f9cc530-1-e013824415.jpg",
+   "thumb": "https://alonimail.github.io/alonimail-dashboard/leaflets/thumbs/email-hamaggid-1a2d05895f9cc530-1-e013824415.jpg",
+   "source_url": "",
+   "first_seen": "2027-01-01T10:34:47+02:00",
+   "file": "archive/5787/שמות/אוצרות קאמארנא - שמות תשפ״ז (email-hamaggid-1a2d05895f9cc530-1-e013824415).pdf"
   },
   {
    "id": "ladaat-30804",
